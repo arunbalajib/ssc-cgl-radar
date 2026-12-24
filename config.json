@@ -145,6 +145,6 @@
   "history_file": "history.json",
   "output_dir": "generated_assets",
   "export_mock_to_pages": true,
-  "github_pages_url": "",
+  "github_pages_url": "https://arunbalajib.github.io/ssc-cgl-radar/",
   "daily_cache_file": "daily_cache.json"
 }
