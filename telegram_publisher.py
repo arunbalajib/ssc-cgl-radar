@@ -66,8 +66,9 @@ class TelegramPublisher:
                     print(f"[TELEGRAM 429] Sleeping {retry_after + 1}s before retry...")
                     time.sleep(retry_after + 1)
                     continue
-                print(f"[TELEGRAM ERROR] {method} HTTP {e.code}: {body[:200]}")
-                return None
+                msg = f"[TELEGRAM ERROR] {method} HTTP {e.code}: {body[:200]}"
+                print(msg)
+                raise RuntimeError(msg) from e
             except Exception as exc:
                 print(f"[TELEGRAM ERROR] {method} attempt {attempt + 1}: {exc}")
                 time.sleep(3)

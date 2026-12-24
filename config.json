@@ -20,27 +20,27 @@
     "topics": {
       "quant_maths": {
         "label": "Quant & Advance Maths",
-        "message_thread_id": 5
+        "message_thread_id": 4
       },
       "reasoning_gi": {
         "label": "Reasoning & GI",
-        "message_thread_id": 8
+        "message_thread_id": 7
       },
       "english_ssc": {
         "label": "English (SSC)",
-        "message_thread_id": 10
+        "message_thread_id": 9
       },
       "general_awareness": {
         "label": "General Awareness & CA",
-        "message_thread_id": 12
+        "message_thread_id": 11
       },
       "computer_tier2": {
         "label": "Computer (Tier 2)",
-        "message_thread_id": 14
+        "message_thread_id": 13
       },
       "mocks_and_revision": {
         "label": "Mocks & Revision PDFs",
-        "message_thread_id": 16
+        "message_thread_id": 15
       }
     }
   },
