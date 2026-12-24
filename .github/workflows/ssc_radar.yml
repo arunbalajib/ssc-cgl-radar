@@ -1,0 +1,99 @@
+name: SSC CGL Prep Radar
+
+on:
+  schedule:
+    # 7:30 AM IST (Mon-Sat) -> 02:00 UTC
+    - cron: '0 2 * * 1-6'
+    # 1:30 PM IST (Mon-Sat) -> 08:00 UTC
+    - cron: '0 8 * * 1-6'
+    # 8:30 PM IST (Mon-Sat) -> 15:00 UTC
+    - cron: '0 15 * * 1-6'
+    # Sunday 10:00 AM IST -> 04:30 UTC
+    - cron: '30 4 * * 0'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Which slot to run'
+        required: true
+        default: 'pilot'
+        type: choice
+        options:
+          - pilot
+          - morning
+          - midday
+          - evening
+          - sunday
+          - deep_dive
+      count:
+        description: 'Optional question count override'
+        required: false
+        default: ''
+        type: string
+      dry_run:
+        description: 'Dry run (do not post to Telegram)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  run-ssc-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Determine scheduled slot
+        id: resolve_slot
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "slot=${{ github.event.inputs.slot }}" >> "$GITHUB_OUTPUT"
+          else
+            case "${{ github.event.schedule }}" in
+              '0 2 * * 1-6')  echo "slot=morning" >> "$GITHUB_OUTPUT" ;;
+              '0 8 * * 1-6')  echo "slot=midday"  >> "$GITHUB_OUTPUT" ;;
+              '0 15 * * 1-6') echo "slot=evening" >> "$GITHUB_OUTPUT" ;;
+              '30 4 * * 0')   echo "slot=sunday"  >> "$GITHUB_OUTPUT" ;;
+              *)              echo "slot=morning" >> "$GITHUB_OUTPUT" ;;
+            esac
+          fi
+
+      - name: Run SSC CGL Prep Radar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          CMD="python main.py --slot ${{ steps.resolve_slot.outputs.slot }}"
+          if [ -n "${{ github.event.inputs.count }}" ]; then
+            CMD="$CMD --count ${{ github.event.inputs.count }}"
+          fi
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            CMD="$CMD --dry-run"
+          fi
+          echo "Executing: $CMD"
+          eval "$CMD"
+
+      - name: Commit updated history, daily cache, and timed mock
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain history.json daily_cache.json docs/latest_mock.json docs/assets)" ]; then
+            git add history.json daily_cache.json docs/latest_mock.json
+            git add -A docs/assets
+            git commit -m "chore: update SSC CGL history, cache & timed mock [skip ci]"
+            git push
+          fi

@@ -1,0 +1,840 @@
+{
+  "description": "Full 90-day date-triggered SSC CGL syllabus calendar (Tier 1 & Tier 2) from 2026-12-22 to 2027-03-21 across Foundation, PYQ Speed, and Tier 2 Level phases.",
+  "start_date": "2026-12-22",
+  "end_date": "2027-03-21",
+  "total_days": 90,
+  "sunday_mocks": 13,
+  "phases": [
+    {
+      "name": "Foundation",
+      "day_range": [
+        1,
+        30
+      ],
+      "difficulty": "Easy to Moderate (Tier 1 Base)"
+    },
+    {
+      "name": "PYQ Speed",
+      "day_range": [
+        31,
+        60
+      ],
+      "difficulty": "Moderate (TCS PYQ Pattern)"
+    },
+    {
+      "name": "Tier 2 Level",
+      "day_range": [
+        61,
+        90
+      ],
+      "difficulty": "Moderate to Hard (Tier 2 Ready)"
+    }
+  ],
+  "exact_dates": {
+    "2026-12-22": {
+      "phase": "Foundation",
+      "day": 1,
+      "quant_maths": "Percentages Basics & Fraction-to-Percent Conversions",
+      "reasoning_gi": "Number Series (Addition/Subtraction/Multiply Patterns)",
+      "english_ssc": "Subject-Verb Agreement + Top 20 Idioms & Phrases",
+      "general_awareness": "Polity: Constitution Making, Preamble & Schedules + Live CA",
+      "computer_tier2": "Computer Basics: Generations, Characteristics & Block Diagram"
+    },
+    "2026-12-23": {
+      "phase": "Foundation",
+      "day": 2,
+      "quant_maths": "Ratio & Proportion + Direct/Inverse Variation",
+      "reasoning_gi": "Alphabet & Letter Series (Position Values A=1..Z=26)",
+      "english_ssc": "Tenses & Time Markers + One-Word Substitution (Set 1)",
+      "general_awareness": "Polity: Fundamental Rights & Duties (Articles 12–51A) + Live CA",
+      "computer_tier2": "CPU Architecture: ALU, CU, Registers & System Buses"
+    },
+    "2026-12-24": {
+      "phase": "Foundation",
+      "day": 3,
+      "quant_maths": "Profit, Loss & Marked Price Basics",
+      "reasoning_gi": "Word & Number Analogy Basics",
+      "english_ssc": "Active/Passive Voice (Simple & Continuous Tenses)",
+      "general_awareness": "Polity: DPSP, President & Vice President + Live CA",
+      "computer_tier2": "Memory Hierarchy: RAM, ROM, SRAM, DRAM, Cache & Virtual"
+    },
+    "2026-12-25": {
+      "phase": "Foundation",
+      "day": 4,
+      "quant_maths": "Simple Interest & Principal/Rate Formulas",
+      "reasoning_gi": "Odd-One-Out (Classification: Words/Numbers/Letters)",
+      "english_ssc": "Direct/Indirect Narration (Assertive Sentences)",
+      "general_awareness": "Polity: Parliament (Lok Sabha, Rajya Sabha, Bills) + Live CA",
+      "computer_tier2": "Input/Output Devices & Hardware Ports (USB, HDMI, VGA)"
+    },
+    "2026-12-26": {
+      "phase": "Foundation",
+      "day": 5,
+      "quant_maths": "Compound Interest (2-Year Tree & CI-SI Diff)",
+      "reasoning_gi": "Coding-Decoding (Letter Shifting & Direct Substitution)",
+      "english_ssc": "Articles (A, An, The) + Synonyms/Antonyms (Set 1)",
+      "general_awareness": "Polity: Supreme Court, High Courts & Writs + Live CA",
+      "computer_tier2": "Number Systems: Binary, Decimal, Octal & Hex Basics"
+    },
+    "2026-12-27": {
+      "phase": "Foundation",
+      "day": 6,
+      "mocks_and_revision": "Sunday Mock #1 — Foundation 60-Q Mixed Sprint (Tier 1 Base across all 5 subjects)"
+    },
+    "2026-12-28": {
+      "phase": "Foundation",
+      "day": 7,
+      "quant_maths": "Average & Age Word Problems",
+      "reasoning_gi": "Blood Relations (Family Tree & Pointing Questions)",
+      "english_ssc": "Prepositions (In/On/At/By/With) + Spelling Check (Set 1)",
+      "general_awareness": "Polity: Constitutional Amendments (42nd, 44th, 73rd, 86th, 101st) + Live CA",
+      "computer_tier2": "Operating Systems: Functions, Types & Booting Process"
+    },
+    "2026-12-29": {
+      "phase": "Foundation",
+      "day": 8,
+      "quant_maths": "Time & Work (Efficiency & Combined Work)",
+      "reasoning_gi": "Direction Sense & Shadow/Turn Problems",
+      "english_ssc": "Pronouns & Case Rules + Idioms & Phrases (Set 2)",
+      "general_awareness": "History: Indus Valley, Vedic Age & Buddhism/Jainism + Live CA",
+      "computer_tier2": "Software Types: System, Application, Open-Source & Compilers"
+    },
+    "2026-12-30": {
+      "phase": "Foundation",
+      "day": 9,
+      "quant_maths": "Pipes & Cisterns (Inlet/Outlet Basics)",
+      "reasoning_gi": "Order, Ranking & Sitting in a Row",
+      "english_ssc": "Adjectives & Degrees of Comparison + OWS (Set 2)",
+      "general_awareness": "History: Mauryan, Gupta & Sangam Dynasties + Live CA",
+      "computer_tier2": "Networking Basics: LAN, MAN, WAN, PAN & Topologies"
+    },
+    "2026-12-31": {
+      "phase": "Foundation",
+      "day": 10,
+      "quant_maths": "Time, Speed & Distance (Unit Conversion & Average Speed)",
+      "reasoning_gi": "Syllogisms (Basic Venn Method: All/Some/No)",
+      "english_ssc": "Adverbs & Inversion Basics + Synonyms/Antonyms (Set 2)",
+      "general_awareness": "History: Delhi Sultanate (Battles, Reforms, Architecture) + Live CA",
+      "computer_tier2": "Network Devices: Hub, Switch, Router, Gateway, Repeater, Modem"
+    },
+    "2027-01-01": {
+      "phase": "Foundation",
+      "day": 11,
+      "quant_maths": "Trains & Relative Speed Basics",
+      "reasoning_gi": "Logical Venn Diagrams (3-Circle Inclusion/Exclusion)",
+      "english_ssc": "Active/Passive Voice (Perfect & Modal Verbs)",
+      "general_awareness": "History: Mughal Empire & Bhakti/Sufi Movements + Live CA",
+      "computer_tier2": "OSI 7-Layer Model & Key Protocols (TCP/IP, HTTP, FTP, DNS)"
+    },
+    "2027-01-02": {
+      "phase": "Foundation",
+      "day": 12,
+      "quant_maths": "Boats & Streams (Upstream/Downstream)",
+      "reasoning_gi": "Missing Number 3×3 Matrix Basics",
+      "english_ssc": "Direct/Indirect Narration (Interrogative Sentences)",
+      "general_awareness": "History: 1857 Revolt & Social Reform Movements + Live CA",
+      "computer_tier2": "IP Addressing (IPv4 vs IPv6), MAC Address & Ports"
+    },
+    "2027-01-03": {
+      "phase": "Foundation",
+      "day": 13,
+      "mocks_and_revision": "Sunday Mock #2 — Foundation 60-Q Mixed Sprint (Tier 1 Base across all 5 subjects)"
+    },
+    "2027-01-04": {
+      "phase": "Foundation",
+      "day": 14,
+      "quant_maths": "Number System (Divisibility Rules 3, 4, 8, 9, 11)",
+      "reasoning_gi": "Mathematical Operations (BODMAS Symbol Swap)",
+      "english_ssc": "Conjunctions (Correlative Pairs) + Spelling Check (Set 2)",
+      "general_awareness": "History: INC Sessions, Gandhian Era (1915–1947) + Live CA",
+      "computer_tier2": "Internet Basics: URL, Browsers, Cookies, Cache & Search"
+    },
+    "2027-01-05": {
+      "phase": "Foundation",
+      "day": 15,
+      "quant_maths": "HCF, LCM & Remainder Basics",
+      "reasoning_gi": "Dice & Cubes (Single Common Face Rule)",
+      "english_ssc": "Conditionals (Zero/1st/2nd/3rd) + Idioms (Set 3)",
+      "general_awareness": "Geography: Solar System, Earth Lat/Long & Atmosphere + Live CA",
+      "computer_tier2": "Email Essentials: SMTP, IMAP, POP3, CC/BCC & Attachments"
+    },
+    "2027-01-06": {
+      "phase": "Foundation",
+      "day": 16,
+      "quant_maths": "Simplification & BODMAS Drill",
+      "reasoning_gi": "Mirror & Water Images (Letters & Figures)",
+      "english_ssc": "Non-Finite Verbs (Gerund/Infinitive/Participle) + OWS (Set 3)",
+      "general_awareness": "Geography: Indian Physiography (Himalayas, Passes, Plateaus) + Live CA",
+      "computer_tier2": "Cyber Security Basics: Virus, Worm, Trojan, Ransomware, Spyware"
+    },
+    "2027-01-07": {
+      "phase": "Foundation",
+      "day": 17,
+      "quant_maths": "Algebraic Identities (x + 1/x, x² + 1/x², x³ + 1/x³)",
+      "reasoning_gi": "Paper Folding & Cutting Concepts",
+      "english_ssc": "Active/Passive Voice (Imperative & Let-Sentences)",
+      "general_awareness": "Geography: Himalayan & Peninsular Rivers + Dams + Live CA",
+      "computer_tier2": "Cyber Threats: Phishing, Spoofing, DDoS, SQL Injection, Firewall"
+    },
+    "2027-01-08": {
+      "phase": "Foundation",
+      "day": 18,
+      "quant_maths": "Linear & Quadratic Equations Basics",
+      "reasoning_gi": "Dictionary Order & Logical Word Sequence",
+      "english_ssc": "Direct/Indirect Narration (Imperative & Exclamatory)",
+      "general_awareness": "Geography: Soils, Monsoon, Crops & Natural Vegetation + Live CA",
+      "computer_tier2": "MS Word: Interface, Ribbon, Formatting & Core Shortcuts"
+    },
+    "2027-01-09": {
+      "phase": "Foundation",
+      "day": 19,
+      "quant_maths": "Trigonometry Ratios (sin, cos, tan) & Standard Angles",
+      "reasoning_gi": "Calendar Basics (Odd Days & Leap Year)",
+      "english_ssc": "Error Spotting Drill (Mixed Grammar Rules)",
+      "general_awareness": "Geography: National Parks, Biosphere Reserves & Ramsar Sites + Live CA",
+      "computer_tier2": "MS Excel: Workbooks, Cells, Absolute/Relative References ($)"
+    },
+    "2027-01-10": {
+      "phase": "Foundation",
+      "day": 20,
+      "mocks_and_revision": "Sunday Mock #3 — Foundation 60-Q Mixed Sprint (Tier 1 Base across all 5 subjects)"
+    },
+    "2027-01-11": {
+      "phase": "Foundation",
+      "day": 21,
+      "quant_maths": "Trigonometric Identities (sin²θ + cos²θ, sec²θ - tan²θ)",
+      "reasoning_gi": "Clock Basics (Angle Between Hands)",
+      "english_ssc": "Cloze Test (Short Narrative Passage) + Vocab (Set 3)",
+      "general_awareness": "Economics: Five-Year Plans, NITI Aayog & National Income + Live CA",
+      "computer_tier2": "MS Excel: Core Functions (SUM, AVERAGE, COUNT, IF, VLOOKUP)"
+    },
+    "2027-01-12": {
+      "phase": "Foundation",
+      "day": 22,
+      "quant_maths": "Geometry: Lines, Angles & Parallel Lines",
+      "reasoning_gi": "Number Set Analogy (x, y, z Triplets)",
+      "english_ssc": "Para Jumbles (PQRS Basics: Pronoun/Connector Links)",
+      "general_awareness": "Economics: RBI, Monetary Policy (CRR/SLR/Repo) & Banking + Live CA",
+      "computer_tier2": "MS PowerPoint: Slide Views, Transitions, Animations & Shortcuts"
+    },
+    "2027-01-13": {
+      "phase": "Foundation",
+      "day": 23,
+      "quant_maths": "Geometry: Triangle Properties & Pythagoras Theorem",
+      "reasoning_gi": "Embedded Figures & Figure Counting (Triangles)",
+      "english_ssc": "Sentence Improvement (Phrase Replacement Basics)",
+      "general_awareness": "Physics: SI Units, Motion, Laws of Force & Work/Energy + Live CA",
+      "computer_tier2": "DBMS Basics: Keys (Primary/Foreign), Tables & Normalization"
+    },
+    "2027-01-14": {
+      "phase": "Foundation",
+      "day": 24,
+      "quant_maths": "Geometry: Triangle Congruence & Similarity Basics",
+      "reasoning_gi": "Coding-Decoding (Number/Symbol Chinese Coding)",
+      "english_ssc": "Fixed Prepositions (High-Frequency SSC Verbs) + OWS (Set 4)",
+      "general_awareness": "Physics: Optics (Mirrors/Lenses), Sound & Electricity + Live CA",
+      "computer_tier2": "File Extensions (.docx, .xlsx, .pptx, .pdf, .csv, .png)"
+    },
+    "2027-01-15": {
+      "phase": "Foundation",
+      "day": 25,
+      "quant_maths": "Geometry: Circle Chords, Tangents & Arcs",
+      "reasoning_gi": "Blood Relations (Coded Symbols A+B, A×B)",
+      "english_ssc": "Synonyms/Antonyms (PYQ Root Words) + Idioms (Set 4)",
+      "general_awareness": "Chemistry: Periodic Table, Atomic Structure & Acids/Bases/Salts + Live CA",
+      "computer_tier2": "Windows OS Shortcuts (Win+D, Win+L, Alt+Tab, Ctrl+Shift+Esc)"
+    },
+    "2027-01-16": {
+      "phase": "Foundation",
+      "day": 26,
+      "quant_maths": "Mensuration 2D: Squares, Rectangles & Triangles",
+      "reasoning_gi": "Syllogisms (Either-Or & Possibility Basics)",
+      "english_ssc": "Misspelt Words High-Yield Drill + Voice Review",
+      "general_awareness": "Chemistry: Metals/Non-Metals, Alloys & Everyday Compounds + Live CA",
+      "computer_tier2": "Cloud Computing Basics (IaaS, PaaS, SaaS) & Digital Payments"
+    },
+    "2027-01-17": {
+      "phase": "Foundation",
+      "day": 27,
+      "mocks_and_revision": "Sunday Mock #4 — Foundation 60-Q Mixed Sprint (Tier 1 Base across all 5 subjects)"
+    },
+    "2027-01-18": {
+      "phase": "Foundation",
+      "day": 28,
+      "quant_maths": "Mensuration 2D: Circles, Sectors & Rhombus/Trapezium",
+      "reasoning_gi": "Dice & Cubes (Open Dice Unfolded Net)",
+      "english_ssc": "Homonyms & Confusing Word Pairs + Narration Review",
+      "general_awareness": "Biology: Cell Biology, Human Digestive/Circulatory Systems + Live CA",
+      "computer_tier2": "E-Banking, UPI, Digital Signatures & Encryption Basics"
+    },
+    "2027-01-19": {
+      "phase": "Foundation",
+      "day": 29,
+      "quant_maths": "Mensuration 3D: Cube, Cuboid & Cylinder (CSA/TSA/Volume)",
+      "reasoning_gi": "Missing Number Grids & Circles",
+      "english_ssc": "Reading Comprehension (Factual Short Passage)",
+      "general_awareness": "Biology: Vitamins, Deficiency Diseases, Hormones & Plants + Live CA",
+      "computer_tier2": "High-Yield Abbreviations (HTTP, BIOS, UEFI, ASCII, SMTP, SSL)"
+    },
+    "2027-01-20": {
+      "phase": "Foundation",
+      "day": 30,
+      "quant_maths": "Mensuration 3D: Cone, Sphere & Hemisphere Basics",
+      "reasoning_gi": "Foundation Mixed Reasoning Drill (All Topics)",
+      "english_ssc": "Foundation Mixed English Drill (All Pillars)",
+      "general_awareness": "Static GK: Classical Dances, Musical Instruments & Folk Arts + Live CA",
+      "computer_tier2": "Foundation Mixed Computer Awareness Drill"
+    },
+    "2027-01-21": {
+      "phase": "PYQ Speed",
+      "day": 31,
+      "quant_maths": "PYQ Mix: Successive Discounts & Dishonest Dealer",
+      "reasoning_gi": "PYQ: Double-Difference & Alternating Number Series",
+      "english_ssc": "PYQ: Idioms & Phrases (Color/Animal/Body Idioms)",
+      "general_awareness": "PYQ Polity: Constitutional Bodies (EC, CAG, UPSC, FC) + Live CA",
+      "computer_tier2": "PYQ: CPU, Cache Levels (L1/L2/L3) & Register Functions"
+    },
+    "2027-01-22": {
+      "phase": "PYQ Speed",
+      "day": 32,
+      "quant_maths": "PYQ Mix: Mixture & Alligation (Replacement Formula)",
+      "reasoning_gi": "PYQ: Hard Set Analogy (Square/Cube/Multiply Rules)",
+      "english_ssc": "PYQ: One-Word Substitution (Phobias, Manias, Goverments)",
+      "general_awareness": "PYQ Polity: Panchayati Raj, Governor & State Legislature + Live CA",
+      "computer_tier2": "PYQ: RAM/ROM Variants & Secondary Storage (SSD/HDD)"
+    },
+    "2027-01-23": {
+      "phase": "PYQ Speed",
+      "day": 33,
+      "quant_maths": "PYQ Mix: Partnership & Investment Ratio",
+      "reasoning_gi": "PYQ: Mixed Letter-Cluster Coding-Decoding",
+      "english_ssc": "PYQ: Active/Passive Voice (Double Object & Prepositional)",
+      "general_awareness": "PYQ History: Governor-Generals & Viceroys Acts + Live CA",
+      "computer_tier2": "PYQ: OSI Layers & Protocol-to-Port Matching"
+    },
+    "2027-01-24": {
+      "phase": "PYQ Speed",
+      "day": 34,
+      "mocks_and_revision": "Sunday Mock #5 — TCS PYQ 60-Q Speed Sprint (+2 / -0.50 simulation)"
+    },
+    "2027-01-25": {
+      "phase": "PYQ Speed",
+      "day": 35,
+      "quant_maths": "PYQ Mix: Installments (SI & CI Annual)",
+      "reasoning_gi": "PYQ: Syllogisms (Only a Few & Negative Conclusions)",
+      "english_ssc": "PYQ: Direct/Indirect Narration (Optative & Mixed Tenses)",
+      "general_awareness": "PYQ History: Ancient Books, Inscriptions & Travelers + Live CA",
+      "computer_tier2": "PYQ: Network Devices & Topology Fault Tolerance"
+    },
+    "2027-01-26": {
+      "phase": "PYQ Speed",
+      "day": 36,
+      "quant_maths": "PYQ Mix: Alternate-Day Time & Work + Wages",
+      "reasoning_gi": "PYQ: Statement & Assumptions / Conclusions",
+      "english_ssc": "PYQ: Error Spotting (Tense + Subject-Verb Traps)",
+      "general_awareness": "PYQ History: Freedom Fighters, Newspapers & Slogans + Live CA",
+      "computer_tier2": "PYQ: Email Protocols (SMTP vs IMAP vs POP3) & Headers"
+    },
+    "2027-01-27": {
+      "phase": "PYQ Speed",
+      "day": 37,
+      "quant_maths": "PYQ Mix: Races, Circular Track & Thief-Police Chase",
+      "reasoning_gi": "PYQ: Seating Arrangement (Linear & Facing North/South)",
+      "english_ssc": "PYQ: Error Spotting (Preposition + Conjunction Traps)",
+      "general_awareness": "PYQ Geography: Minerals, Industries, Ports & Transport + Live CA",
+      "computer_tier2": "PYQ: Malware Distinctions & Antivirus Mechanisms"
+    },
+    "2027-01-28": {
+      "phase": "PYQ Speed",
+      "day": 38,
+      "quant_maths": "PYQ Mix: Unit Digit, Trailing Zeroes & Factors",
+      "reasoning_gi": "PYQ: Circular Seating Arrangement (6–8 Persons)",
+      "english_ssc": "PYQ: Cloze Test (Economy/Social Theme, 5 Blanks)",
+      "general_awareness": "PYQ Geography: World Straits, Deserts, Grasslands & Capitals + Live CA",
+      "computer_tier2": "PYQ: MS Word Shortcuts (Ctrl+K, Ctrl+E, Ctrl+J, Ctrl+H)"
+    },
+    "2027-01-29": {
+      "phase": "PYQ Speed",
+      "day": 39,
+      "quant_maths": "PYQ Mix: Surds, Indices & Rationalization",
+      "reasoning_gi": "PYQ: Mathematical Operations (Interchange Two Signs & Numbers)",
+      "english_ssc": "PYQ: Para Jumbles (4-Sentence PQRS Speed Drill)",
+      "general_awareness": "PYQ Economics: Budget Terms, Fiscal Deficit, GST & Taxes + Live CA",
+      "computer_tier2": "PYQ: MS Excel Formula Evaluation & Error Codes (#REF!, #DIV/0!)"
+    },
+    "2027-01-30": {
+      "phase": "PYQ Speed",
+      "day": 40,
+      "quant_maths": "PYQ Mix: Algebra (a³+b³+c³-3abc=0 & Symmetric Equations)",
+      "reasoning_gi": "PYQ: Missing Number 3×3 Matrix (Row/Column Traps)",
+      "english_ssc": "PYQ: Synonyms & Antonyms (TCS 2022–2025 Repeat List)",
+      "general_awareness": "PYQ Economics: Poverty, Unemployment & Inflation Curves + Live CA",
+      "computer_tier2": "PYQ: MS Excel Chart Types & Pivot Tables Basics"
+    },
+    "2027-01-31": {
+      "phase": "PYQ Speed",
+      "day": 41,
+      "mocks_and_revision": "Sunday Mock #6 — TCS PYQ 60-Q Speed Sprint (+2 / -0.50 simulation)"
+    },
+    "2027-02-01": {
+      "phase": "PYQ Speed",
+      "day": 42,
+      "quant_maths": "PYQ Mix: Trigonometry Max/Min Values & Complementary Angles",
+      "reasoning_gi": "PYQ: Dice (Two-Common-Face & Opposite Rules)",
+      "english_ssc": "PYQ: Spelling Check (Double-Letter & ie/ei Traps)",
+      "general_awareness": "PYQ Physics: Waves, Magnetism, Nuclear & Inventions + Live CA",
+      "computer_tier2": "PYQ: MS PowerPoint Slide Master & Presentation Shortcuts (F5/Shift+F5)"
+    },
+    "2027-02-02": {
+      "phase": "PYQ Speed",
+      "day": 43,
+      "quant_maths": "PYQ Mix: Heights & Distances (30°/45°/60°)",
+      "reasoning_gi": "PYQ: Counting Triangles & Squares in Composite Figures",
+      "english_ssc": "PYQ: Phrase Replacement (Parallelism & Modifiers)",
+      "general_awareness": "PYQ Chemistry: Organic Chemistry, Polymers & Chemical Names + Live CA",
+      "computer_tier2": "PYQ: Keyboard Function Keys (F1–F12) Across OS & Office"
+    },
+    "2027-02-03": {
+      "phase": "PYQ Speed",
+      "day": 44,
+      "quant_maths": "PYQ Mix: Triangle Centers (Incenter, Circumcenter, Centroid)",
+      "reasoning_gi": "PYQ: Calendar (Exact Day of Week from Date)",
+      "english_ssc": "PYQ: One-Word Substitution (People, Professions & Murder)",
+      "general_awareness": "PYQ Biology: Nervous System, Genetics, Taxonomy & Microbes + Live CA",
+      "computer_tier2": "PYQ: Browser Shortcuts (Ctrl+Shift+T, Ctrl+Shift+N, Ctrl+J)"
+    },
+    "2027-02-04": {
+      "phase": "PYQ Speed",
+      "day": 45,
+      "quant_maths": "PYQ Mix: Cyclic Quadrilaterals & Tangent-Secant Theorem",
+      "reasoning_gi": "PYQ: Clock (Coincide, Right Angle & Gain/Loss)",
+      "english_ssc": "PYQ: Idioms & Phrases (TCS Repeat Set)",
+      "general_awareness": "PYQ Static GK: Festivals, Temples & UNESCO World Heritage Sites + Live CA",
+      "computer_tier2": "PYQ: IPv4 Classes, Subnet & Public/Private IPs"
+    },
+    "2027-02-05": {
+      "phase": "PYQ Speed",
+      "day": 46,
+      "quant_maths": "PYQ Mix: Mensuration 2D Shaded Regions & Polygons",
+      "reasoning_gi": "PYQ: Logical Venn Diagrams + Word Classification",
+      "english_ssc": "PYQ: Voice Transformation Reverse Drill (Passive→Active)",
+      "general_awareness": "PYQ Static GK: Sports Trophies, Terms & Olympic Records + Live CA",
+      "computer_tier2": "PYQ: Encryption (Symmetric vs Asymmetric, SSL/TLS, HTTPS)"
+    },
+    "2027-02-06": {
+      "phase": "PYQ Speed",
+      "day": 47,
+      "quant_maths": "PYQ Mix: Mensuration 3D Melting/Recasting Solids",
+      "reasoning_gi": "PYQ: Blood Relations (Multi-Generation Coded)",
+      "english_ssc": "PYQ: Narration Transformation Reverse Drill (Indirect→Direct)",
+      "general_awareness": "PYQ Static GK: Awards (Padma, Bharat Ratna, Nobel, Booker) + Live CA",
+      "computer_tier2": "PYQ: Windows System Tools (Task Manager, Registry, Safe Mode)"
+    },
+    "2027-02-07": {
+      "phase": "PYQ Speed",
+      "day": 48,
+      "mocks_and_revision": "Sunday Mock #7 — TCS PYQ 60-Q Speed Sprint (+2 / -0.50 simulation)"
+    },
+    "2027-02-08": {
+      "phase": "PYQ Speed",
+      "day": 49,
+      "quant_maths": "PYQ Mix: Prism & Pyramid (Base Area + Slant Height)",
+      "reasoning_gi": "PYQ: Direction Sense (Pythagoras Distance + Turns)",
+      "english_ssc": "PYQ: Reading Comprehension (Inference & Tone)",
+      "general_awareness": "PYQ Static GK: International Organizations & Headquarters + Live CA",
+      "computer_tier2": "PYQ: Backup Types (Full, Incremental, Differential)"
+    },
+    "2027-02-09": {
+      "phase": "PYQ Speed",
+      "day": 50,
+      "quant_maths": "PYQ Mix: Data Interpretation (Bar Graph & Pie Chart)",
+      "reasoning_gi": "PYQ: Alphanumeric & Repeated Letter Series (a_b_c)",
+      "english_ssc": "PYQ: Cloze Test (Science/Environment Theme)",
+      "general_awareness": "PYQ Static GK: Famous Books & Authors (Classic + Modern) + Live CA",
+      "computer_tier2": "PYQ: E-Governance, DigiLocker & IT Act Basics"
+    },
+    "2027-02-10": {
+      "phase": "PYQ Speed",
+      "day": 51,
+      "quant_maths": "PYQ Mix: Data Interpretation (Line Graph & Table)",
+      "reasoning_gi": "PYQ: Paper Folding/Cutting & Mirror Image Drill",
+      "english_ssc": "PYQ: Para Jumbles (Connector & Chronology Traps)",
+      "general_awareness": "PYQ Static GK: Census 2011 (Literacy, Sex Ratio, Density) + Live CA",
+      "computer_tier2": "PYQ: DBMS SQL Clauses (SELECT, WHERE, DROP vs DELETE)"
+    },
+    "2027-02-11": {
+      "phase": "PYQ Speed",
+      "day": 52,
+      "quant_maths": "PYQ Speed Drill: Arithmetic 10-Q + Algebra 10-Q",
+      "reasoning_gi": "PYQ: Cause-Effect & Course of Action",
+      "english_ssc": "PYQ: Error Spotting (Pronoun/Adjective/Article Traps)",
+      "general_awareness": "PYQ Government Schemes (Central Flagship Initiatives) + Live CA",
+      "computer_tier2": "PYQ: ASCII/Unicode & Data Units (KB→MB→GB→TB→PB)"
+    },
+    "2027-02-12": {
+      "phase": "PYQ Speed",
+      "day": 53,
+      "quant_maths": "PYQ Speed Drill: Geometry + Mensuration 20-Q",
+      "reasoning_gi": "PYQ: Age & Ratio Reasoning Word Problems",
+      "english_ssc": "PYQ: Synonyms/Antonyms (Editorial High-Yield)",
+      "general_awareness": "PYQ Defence Exercises, Space (ISRO) & Missiles + Live CA",
+      "computer_tier2": "PYQ: Audio/Video/Image File Formats & Compression"
+    },
+    "2027-02-13": {
+      "phase": "PYQ Speed",
+      "day": 54,
+      "quant_maths": "PYQ Speed Drill: Trigonometry + Number System 20-Q",
+      "reasoning_gi": "PYQ Speed Drill: Analogy + Series + Coding",
+      "english_ssc": "PYQ Speed Drill: Vocab (OWS + Idioms + Syn/Ant)",
+      "general_awareness": "PYQ Speed Drill: Polity + History + Economy + Live CA",
+      "computer_tier2": "PYQ Speed Drill: Hardware + Memory + OS"
+    },
+    "2027-02-14": {
+      "phase": "PYQ Speed",
+      "day": 55,
+      "mocks_and_revision": "Sunday Mock #8 — TCS PYQ 60-Q Speed Sprint (+2 / -0.50 simulation)"
+    },
+    "2027-02-15": {
+      "phase": "PYQ Speed",
+      "day": 56,
+      "quant_maths": "PYQ Speed Drill: Profit/Loss + SI/CI + Ratio 20-Q",
+      "reasoning_gi": "PYQ Speed Drill: Syllogism + Venn + Dice",
+      "english_ssc": "PYQ Speed Drill: Voice + Narration + Spelling",
+      "general_awareness": "PYQ Speed Drill: Physics + Chemistry + Biology + Live CA",
+      "computer_tier2": "PYQ Speed Drill: Networking + Internet + Email"
+    },
+    "2027-02-16": {
+      "phase": "PYQ Speed",
+      "day": 57,
+      "quant_maths": "PYQ Speed Drill: Time/Work + TSD + Average 20-Q",
+      "reasoning_gi": "PYQ Speed Drill: Seating + Blood Relation + Direction",
+      "english_ssc": "PYQ Speed Drill: Error Spotting + Improvement",
+      "general_awareness": "PYQ Speed Drill: Geography + Census + Environment + Live CA",
+      "computer_tier2": "PYQ Speed Drill: Cyber Security + Abbreviations"
+    },
+    "2027-02-17": {
+      "phase": "PYQ Speed",
+      "day": 58,
+      "quant_maths": "PYQ Speed Drill: DI + Simplification + Divisibility 20-Q",
+      "reasoning_gi": "PYQ Speed Drill: Missing Grid + Math Ops + Clock/Cal",
+      "english_ssc": "PYQ Speed Drill: Cloze Test + PQRS",
+      "general_awareness": "PYQ Speed Drill: Dances + Music + Festivals + Awards + Live CA",
+      "computer_tier2": "PYQ Speed Drill: MS Word + Excel + PowerPoint"
+    },
+    "2027-02-18": {
+      "phase": "PYQ Speed",
+      "day": 59,
+      "quant_maths": "PYQ Error-Trap Questions: Arithmetic & Advance",
+      "reasoning_gi": "PYQ Error-Trap Verbal + Non-Verbal Drill",
+      "english_ssc": "PYQ Error-Trap Revision (Top 100 Grammar Rules)",
+      "general_awareness": "PYQ Speed Drill: Current Affairs & Appointments (Last 6 Months)",
+      "computer_tier2": "PYQ Error-Trap Revision (Excel Formulas & Ports)"
+    },
+    "2027-02-19": {
+      "phase": "PYQ Speed",
+      "day": 60,
+      "quant_maths": "PYQ Full Mixed Revision (Foundation + Speed)",
+      "reasoning_gi": "PYQ Full Mixed Reasoning Sprint",
+      "english_ssc": "PYQ Full Mixed English Sprint",
+      "general_awareness": "PYQ Full Mixed GA + Static GK Sprint",
+      "computer_tier2": "PYQ Full Mixed Computer Sprint"
+    },
+    "2027-02-20": {
+      "phase": "Tier 2 Level",
+      "day": 61,
+      "quant_maths": "Tier 2 Statistics: Mean, Median, Mode & Empirical Relation",
+      "reasoning_gi": "Tier 2 Inequality (Coded A > B ≥ C)",
+      "english_ssc": "Tier 2 Reading Comprehension (Long Analytical Passage)",
+      "general_awareness": "Tier 2 Polity: Crucial Articles, Emergency & Anti-Defection + Live CA",
+      "computer_tier2": "Tier 2 Computer: Full 20-Q Pattern Set (Architecture + Memory)"
+    },
+    "2027-02-21": {
+      "phase": "Tier 2 Level",
+      "day": 62,
+      "mocks_and_revision": "Sunday Mock #9 — Full Tier 2 Module 60-Q Sprint (+3 / -1.00 simulation)"
+    },
+    "2027-02-22": {
+      "phase": "Tier 2 Level",
+      "day": 63,
+      "quant_maths": "Tier 2 Statistics: Range, Variance & Standard Deviation",
+      "reasoning_gi": "Tier 2 Data Sufficiency (2-Statement Evaluation)",
+      "english_ssc": "Tier 2 Cloze Test (Complex Editorial, 10 Blanks)",
+      "general_awareness": "Tier 2 History: Chronology of Treaties, Battles & Acts + Live CA",
+      "computer_tier2": "Tier 2 Computer: Full 20-Q Pattern Set (OSI + TCP/IP + Ports)"
+    },
+    "2027-02-23": {
+      "phase": "Tier 2 Level",
+      "day": 64,
+      "quant_maths": "Tier 2 Probability: Coins, Dice & Cards",
+      "reasoning_gi": "Tier 2 Critical Reasoning: Assumptions & Inference",
+      "english_ssc": "Tier 2 Para Jumbles (6-Sentence / Fixed S1–S6)",
+      "general_awareness": "Tier 2 Geography: Tectonics, Ocean Currents & Climate Zones + Live CA",
+      "computer_tier2": "Tier 2 Computer: Full 20-Q Pattern Set (Cyber Security + Crypto)"
+    },
+    "2027-02-24": {
+      "phase": "Tier 2 Level",
+      "day": 65,
+      "quant_maths": "Tier 2 Probability: Conditional & Independent Events",
+      "reasoning_gi": "Tier 2 Critical Reasoning: Strong/Weak Arguments",
+      "english_ssc": "Tier 2 Active/Passive Voice (Complex/Interrogative)",
+      "general_awareness": "Tier 2 Economics: Macro Ratios, Repo/MSF, BoP & Balance Sheet + Live CA",
+      "computer_tier2": "Tier 2 Computer: Full 20-Q Pattern Set (MS Excel Mastery)"
+    },
+    "2027-02-25": {
+      "phase": "Tier 2 Level",
+      "day": 66,
+      "quant_maths": "Tier 2 Advance Algebra: Higher Powers & Factorization",
+      "reasoning_gi": "Tier 2 Critical Reasoning: Cause & Effect",
+      "english_ssc": "Tier 2 Direct/Indirect Narration (Multi-Clause)",
+      "general_awareness": "Tier 2 Science: Statement-Based Physics & Chemistry + Live CA",
+      "computer_tier2": "Tier 2 Computer: Full 20-Q Pattern Set (Word + PPT + Shortcuts)"
+    },
+    "2027-02-26": {
+      "phase": "Tier 2 Level",
+      "day": 67,
+      "quant_maths": "Tier 2 Coordinate Geometry: Distance, Section & Slope",
+      "reasoning_gi": "Tier 2 Seating Arrangement (Complex Circular + Inside/Out)",
+      "english_ssc": "Tier 2 Advanced Vocabulary (Tone & Context Usage)",
+      "general_awareness": "Tier 2 Science: Statement-Based Biology & Biotechnology + Live CA",
+      "computer_tier2": "Tier 2 Computer: Full 20-Q Pattern Set (Email + Browser + Cloud)"
+    },
+    "2027-02-27": {
+      "phase": "Tier 2 Level",
+      "day": 68,
+      "quant_maths": "Tier 2 Geometry: Apollonius Theorem & Angle Bisector",
+      "reasoning_gi": "Tier 2 Floor & Box Scheduling Puzzles",
+      "english_ssc": "Tier 2 Homonyms & Idiomatic Prepositions",
+      "general_awareness": "Tier 2 Static GK: Gharanas, Classical Musicians & Awards + Live CA",
+      "computer_tier2": "Tier 2 Computer: Statement-Based OS & Memory Traps"
+    },
+    "2027-02-28": {
+      "phase": "Tier 2 Level",
+      "day": 69,
+      "mocks_and_revision": "Sunday Mock #10 — Full Tier 2 Module 60-Q Sprint (+3 / -1.00 simulation)"
+    },
+    "2027-03-01": {
+      "phase": "Tier 2 Level",
+      "day": 70,
+      "quant_maths": "Tier 2 Geometry: Two Circles (DCT/TCT & Common Chord)",
+      "reasoning_gi": "Tier 2 Syllogisms (3-Statement + Reverse Cases)",
+      "english_ssc": "Tier 2 Error Spotting (Subtle Modifier & Parallelism)",
+      "general_awareness": "Tier 2 Static GK: Arts, Paintings, Martial Arts & Tribes + Live CA",
+      "computer_tier2": "Tier 2 Computer: Statement-Based Networking & Security"
+    },
+    "2027-03-02": {
+      "phase": "Tier 2 Level",
+      "day": 71,
+      "quant_maths": "Tier 2 Mensuration 3D: Frustum of Cone & Hollow Cylinders",
+      "reasoning_gi": "Tier 2 Coded Blood Relations + Family Deductions",
+      "english_ssc": "Tier 2 Sentence Improvement (Subjunctive & Conditionals)",
+      "general_awareness": "Tier 2 Current Affairs: Union Budget & Economic Survey Highlights",
+      "computer_tier2": "Tier 2 Computer: Complex MS Excel Nested IF & Lookup Cases"
+    },
+    "2027-03-03": {
+      "phase": "Tier 2 Level",
+      "day": 72,
+      "quant_maths": "Tier 2 Mensuration 3D: Inscribed/Circumscribed Solids",
+      "reasoning_gi": "Tier 2 Hard Number Series & Set Analogies",
+      "english_ssc": "Tier 2 One-Word Substitution (Academic & Legal Terms)",
+      "general_awareness": "Tier 2 Current Affairs: Major Indices, Rankings & Reports",
+      "computer_tier2": "Tier 2 Computer: IPv4/IPv6 + Firewall + VPN + Proxy"
+    },
+    "2027-03-04": {
+      "phase": "Tier 2 Level",
+      "day": 73,
+      "quant_maths": "Tier 2 Trigonometry: Conditional Identities & Angle Sub",
+      "reasoning_gi": "Tier 2 Input-Output & Sequential Coding",
+      "english_ssc": "Tier 2 Reading Comprehension (Economy/Policy Passage)",
+      "general_awareness": "Tier 2 Current Affairs: National Appointments & Summits",
+      "computer_tier2": "Tier 2 Computer: Malware, Phishing & Two-Factor Auth"
+    },
+    "2027-03-05": {
+      "phase": "Tier 2 Level",
+      "day": 74,
+      "quant_maths": "Tier 2 Number System: Euler/Wilson Remainder Theorems",
+      "reasoning_gi": "Tier 2 Hard Missing Number 3×3 Grids",
+      "english_ssc": "Tier 2 Cloze Test (History/Philosophy Theme)",
+      "general_awareness": "Tier 2 Current Affairs: Sports Winners & Upcoming Hosts",
+      "computer_tier2": "Tier 2 Computer: DBMS, Keys & Data Warehousing Basics"
+    },
+    "2027-03-06": {
+      "phase": "Tier 2 Level",
+      "day": 75,
+      "quant_maths": "Tier 2 Arithmetic: Complex Profit/Loss & Tax Cases",
+      "reasoning_gi": "Tier 2 Non-Verbal: Open Dice & Adjacent Face Elimination",
+      "english_ssc": "Tier 2 PQRS Speed + Elimination Drill",
+      "general_awareness": "Tier 2 Current Affairs: ISRO/Science/Defence Milestones",
+      "computer_tier2": "Tier 2 Computer: File Extensions, Protocols & Abbreviations"
+    },
+    "2027-03-07": {
+      "phase": "Tier 2 Level",
+      "day": 76,
+      "mocks_and_revision": "Sunday Mock #11 — Full Tier 2 Module 60-Q Sprint (+3 / -1.00 simulation)"
+    },
+    "2027-03-08": {
+      "phase": "Tier 2 Level",
+      "day": 77,
+      "quant_maths": "Tier 2 Arithmetic: Weighted Average & Multi-Vessel Mixtures",
+      "reasoning_gi": "Tier 2 Non-Verbal: Mirror/Water/Paper Folding Complex",
+      "english_ssc": "Tier 2 Mixed Voice + Narration (High Accuracy)",
+      "general_awareness": "Tier 2 Current Affairs: Awards, Honours & Books",
+      "computer_tier2": "Tier 2 Computer: High-Speed Mixed Drill (Set A)"
+    },
+    "2027-03-09": {
+      "phase": "Tier 2 Level",
+      "day": 78,
+      "quant_maths": "Tier 2 Arithmetic: Three-Party Time & Work + Efficiency",
+      "reasoning_gi": "Tier 2 Non-Verbal: Figure Series & Analogy",
+      "english_ssc": "Tier 2 High-Frequency Spelling & Confusable Pairs",
+      "general_awareness": "Tier 2 Environment: Protocols (Kyoto, Paris, Montreal, COP) + Live CA",
+      "computer_tier2": "Tier 2 Computer: High-Speed Mixed Drill (Set B)"
+    },
+    "2027-03-10": {
+      "phase": "Tier 2 Level",
+      "day": 79,
+      "quant_maths": "Tier 2 Arithmetic: Variable Speed & Stoppage TSD",
+      "reasoning_gi": "Tier 2 Emotional & Social Intelligence (SSC Pattern)",
+      "english_ssc": "Tier 2 Idioms & Phrases (Contextual Sentence Use)",
+      "general_awareness": "Tier 2 Mixed: Statement-Based Polity + Economy",
+      "computer_tier2": "Tier 2 Computer: High-Speed Mixed Drill (Set C)"
+    },
+    "2027-03-11": {
+      "phase": "Tier 2 Level",
+      "day": 80,
+      "quant_maths": "Tier 2 DI: Dual-Chart Caselet & Percentage Change",
+      "reasoning_gi": "Tier 2 Address & Number-String Matching (Speed)",
+      "english_ssc": "Tier 2 Synonyms/Antonyms (Rare PYQ Roots)",
+      "general_awareness": "Tier 2 Mixed: Statement-Based History + Art & Culture",
+      "computer_tier2": "Tier 2 Computer: Weak-Area Trap Revision (MS Office)"
+    },
+    "2027-03-12": {
+      "phase": "Tier 2 Level",
+      "day": 81,
+      "quant_maths": "Tier 2 Mixed: Statistics + Probability + Coordinate",
+      "reasoning_gi": "Tier 2 Mixed: Critical Reasoning + Data Sufficiency",
+      "english_ssc": "Tier 2 Grammar Full Sweep: Verbs, Tenses & Agreement",
+      "general_awareness": "Tier 2 Mixed: Statement-Based Geography + Environment",
+      "computer_tier2": "Tier 2 Computer: Weak-Area Trap Revision (Networking)"
+    },
+    "2027-03-13": {
+      "phase": "Tier 2 Level",
+      "day": 82,
+      "quant_maths": "Tier 2 Mixed: Hard Geometry + Mensuration 3D",
+      "reasoning_gi": "Tier 2 Mixed: Puzzles + Inequality + Syllogisms",
+      "english_ssc": "Tier 2 Grammar Full Sweep: Clauses, Pronouns & Articles",
+      "general_awareness": "Tier 2 Mixed: Assertion-Reason Science (NCERT 9–12)",
+      "computer_tier2": "Tier 2 Computer: Weak-Area Trap Revision (Security)"
+    },
+    "2027-03-14": {
+      "phase": "Tier 2 Level",
+      "day": 83,
+      "mocks_and_revision": "Sunday Mock #12 — Full Tier 2 Module 60-Q Sprint (+3 / -1.00 simulation)"
+    },
+    "2027-03-15": {
+      "phase": "Tier 2 Level",
+      "day": 84,
+      "quant_maths": "Tier 2 Mixed: Algebra + Trigonometry + Number System",
+      "reasoning_gi": "Tier 2 Mixed: Coding + Series + Analogy + Grids",
+      "english_ssc": "Tier 2 Mixed RC + Cloze + PQRS Endurance Set",
+      "general_awareness": "Tier 2 Mixed: Census 2011 + Flagship Schemes + CA",
+      "computer_tier2": "Tier 2 Computer: Final Timed 20-Q Mock (Set 1)"
+    },
+    "2027-03-16": {
+      "phase": "Tier 2 Level",
+      "day": 85,
+      "quant_maths": "Tier 2 Mixed: High-Calculation Arithmetic Drill",
+      "reasoning_gi": "Tier 2 Mixed: Non-Verbal + Dice + Visual Logic",
+      "english_ssc": "Tier 2 Timed 45-Q Pattern Practice (Part A)",
+      "general_awareness": "Tier 2 Timed 25-Q Pattern Practice (GA Set A)",
+      "computer_tier2": "Tier 2 Computer: Final Timed 20-Q Mock (Set 2)"
+    },
+    "2027-03-17": {
+      "phase": "Tier 2 Level",
+      "day": 86,
+      "quant_maths": "Tier 2 Timed Drill: Full 30-Q Pattern Practice",
+      "reasoning_gi": "Tier 2 Timed 30-Q Pattern Practice",
+      "english_ssc": "Tier 2 Timed 45-Q Pattern Practice (Part B)",
+      "general_awareness": "Tier 2 Timed 25-Q Pattern Practice (GA Set B)",
+      "computer_tier2": "Tier 2 Computer: Final Timed 20-Q Mock (Set 3)"
+    },
+    "2027-03-18": {
+      "phase": "Tier 2 Level",
+      "day": 87,
+      "quant_maths": "Tier 2 Final Formula Revision: Arithmetic + Advance",
+      "reasoning_gi": "Tier 2 Final Revision: Logic & Critical Reasoning",
+      "english_ssc": "Tier 2 Final Revision: Idioms, OWS & Spellings",
+      "general_awareness": "Tier 2 Final Revision: Articles, Amendments & Dynasties",
+      "computer_tier2": "Tier 2 Final Shortcut Sheet: Word, Excel, PPT & Windows"
+    },
+    "2027-03-19": {
+      "phase": "Tier 2 Level",
+      "day": 88,
+      "quant_maths": "Tier 2 Final Revision: Geometry Theorems & Identities",
+      "reasoning_gi": "Tier 2 Final Revision: Puzzles & Seating",
+      "english_ssc": "Tier 2 Final Revision: Voice & Narration Formulas",
+      "general_awareness": "Tier 2 Final Revision: Science Formulas & Vitamins",
+      "computer_tier2": "Tier 2 Final Revision: Ports, Protocols & OSI Layers"
+    },
+    "2027-03-20": {
+      "phase": "Tier 2 Level",
+      "day": 89,
+      "quant_maths": "Tier 2 Final Revision: Stats, Prob & Coordinate",
+      "reasoning_gi": "Tier 2 Final Revision: Series, Coding & Visuals",
+      "english_ssc": "Tier 2 Final Revision: Top Grammar Error Rules",
+      "general_awareness": "Tier 2 Final Revision: Static GK + Census + Dances",
+      "computer_tier2": "Tier 2 Final Revision: Memory, CPU & Malware"
+    },
+    "2027-03-21": {
+      "phase": "Tier 2 Level",
+      "day": 90,
+      "mocks_and_revision": "Sunday Mock #13 — Full Tier 2 Module 60-Q Sprint (+3 / -1.00 simulation)"
+    }
+  },
+  "weekday_defaults": {
+    "Monday": {
+      "quant_maths": "Percentages, Profit & Loss, Trigonometry Basics",
+      "reasoning_gi": "Number Series, Analogy, Venn Diagrams",
+      "english_ssc": "Idioms & Phrases, Error Spotting, Cloze Test",
+      "general_awareness": "Indian Polity (Articles, Amendments, Parliament)",
+      "computer_tier2": "Computer Architecture, RAM/ROM, Cache Memory"
+    },
+    "Tuesday": {
+      "quant_maths": "Ratio & Proportion, Mixture, Algebra Identities",
+      "reasoning_gi": "Coding-Decoding, Syllogisms, Dice/Cubes",
+      "english_ssc": "One-Word Substitution, Synonyms/Antonyms",
+      "general_awareness": "Modern Indian History & National Movement",
+      "computer_tier2": "Networking, TCP/IP, HTTP/HTTPS, DNS"
+    },
+    "Wednesday": {
+      "quant_maths": "Time & Work, Pipes & Cisterns, Geometry (Triangles)",
+      "reasoning_gi": "Blood Relations, Order & Ranking, Missing Grid",
+      "english_ssc": "Active/Passive Voice, Spelling Check",
+      "general_awareness": "Indian Geography (Rivers, Passes, Soils, National Parks)",
+      "computer_tier2": "Cyber Security, Malware, Encryption & Firewalls"
+    },
+    "Thursday": {
+      "quant_maths": "SI & CI, Average, Mensuration 2D/3D",
+      "reasoning_gi": "Mathematical Operations, Odd-One-Out, Number Grid",
+      "english_ssc": "Direct/Indirect Narration, Phrase Replacement",
+      "general_awareness": "Biology (Human Systems, Vitamins, Diseases)",
+      "computer_tier2": "MS Office (Excel Functions, PowerPoint, Word Shortcuts)"
+    },
+    "Friday": {
+      "quant_maths": "Time Speed Distance, Boats, Circle Theorems",
+      "reasoning_gi": "Seating Arrangement, Inequality, Venn Diagrams",
+      "english_ssc": "Para Jumbles (PQRS), Idioms & Phrases",
+      "general_awareness": "Chemistry & Physics (Periodic Table, Acids/Bases, Optics)",
+      "computer_tier2": "Operating Systems, Windows Shortcuts & File Extensions"
+    },
+    "Saturday": {
+      "quant_maths": "Number System, HCF/LCM, Heights & Distances",
+      "reasoning_gi": "Mirror/Water Concepts, Paper Folding, Dice",
+      "english_ssc": "Cloze Test, Vocab PYQs, Prepositions",
+      "general_awareness": "Static GK (Classical Dances, Awards, Books, Organizations)",
+      "computer_tier2": "Email Protocols (SMTP/IMAP/POP3), Browsers & Cloud"
+    },
+    "Sunday": {
+      "mocks_and_revision": "Full Mixed Tier 1/Tier 2 Sprint across all 5 subjects"
+    }
+  }
+}

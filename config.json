@@ -1,0 +1,150 @@
+{
+  "project_name": "SSC CGL Prep Radar",
+  "timezone": "Asia/Kolkata",
+  "delivery_mode": "balanced",
+  "pilot_default_count": 10,
+  "gemini": {
+    "primary_model": "gemini-flash-lite-latest",
+    "fallback_model": "gemini-flash-latest",
+    "chunk_size": 10,
+    "temperature": 0.4,
+    "max_retries": 2,
+    "retry_backoff_seconds": 3
+  },
+  "telegram": {
+    "poll_delay_seconds": 3.5,
+    "max_question_chars": 295,
+    "max_option_chars": 98,
+    "max_explanation_chars": 195,
+    "send_daily_pdf": true,
+    "topics": {
+      "quant_maths": {
+        "label": "Quant & Advance Maths",
+        "message_thread_id": 5
+      },
+      "reasoning_gi": {
+        "label": "Reasoning & GI",
+        "message_thread_id": 8
+      },
+      "english_ssc": {
+        "label": "English (SSC)",
+        "message_thread_id": 10
+      },
+      "general_awareness": {
+        "label": "General Awareness & CA",
+        "message_thread_id": 12
+      },
+      "computer_tier2": {
+        "label": "Computer (Tier 2)",
+        "message_thread_id": 14
+      },
+      "mocks_and_revision": {
+        "label": "Mocks & Revision PDFs",
+        "message_thread_id": 16
+      }
+    }
+  },
+  "rss_feeds": [
+    {
+      "name": "The Hindu National",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "max_items": 8
+    },
+    {
+      "name": "The Hindu Economy",
+      "url": "https://www.thehindu.com/business/Economy/feeder/default.rss",
+      "max_items": 6
+    },
+    {
+      "name": "The Hindu Sport",
+      "url": "https://www.thehindu.com/sport/feeder/default.rss",
+      "max_items": 4
+    }
+  ],
+  "balanced_schedule": {
+    "morning": [
+      {
+        "topic_key": "general_awareness",
+        "count": 15,
+        "source": "llm_plus_rss"
+      },
+      {
+        "topic_key": "english_ssc",
+        "count": 12,
+        "source": "llm"
+      }
+    ],
+    "midday": {
+      "mon_wed_fri": [
+        {
+          "topic_key": "quant_maths",
+          "count": 20,
+          "source": "quant_hybrid"
+        }
+      ],
+      "tue_thu_sat": [
+        {
+          "topic_key": "reasoning_gi",
+          "count": 20,
+          "source": "reasoning_hybrid"
+        }
+      ]
+    },
+    "evening": [
+      {
+        "topic_key": "computer_tier2",
+        "count": 10,
+        "source": "llm"
+      }
+    ],
+    "sunday": [
+      {
+        "topic_key": "mocks_and_revision",
+        "count": 60,
+        "source": "sunday_mixed"
+      }
+    ]
+  },
+  "deep_dive_rotation": {
+    "Monday": {
+      "topic_key": "quant_maths",
+      "count": 50,
+      "source": "quant_hybrid"
+    },
+    "Tuesday": {
+      "topic_key": "reasoning_gi",
+      "count": 50,
+      "source": "reasoning_hybrid"
+    },
+    "Wednesday": {
+      "topic_key": "english_ssc",
+      "count": 50,
+      "source": "llm"
+    },
+    "Thursday": {
+      "topic_key": "general_awareness",
+      "count": 50,
+      "source": "llm_plus_rss"
+    },
+    "Friday": {
+      "topic_key": "quant_maths",
+      "count": 50,
+      "source": "quant_hybrid"
+    },
+    "Saturday": {
+      "topic_key": "computer_tier2",
+      "count": 40,
+      "source": "llm"
+    },
+    "Sunday": {
+      "topic_key": "mocks_and_revision",
+      "count": 60,
+      "source": "sunday_mixed"
+    }
+  },
+  "history_file": "history.json",
+  "output_dir": "generated_assets",
+  "export_mock_to_pages": true,
+  "github_pages_url": "",
+  "daily_cache_file": "daily_cache.json"
+}

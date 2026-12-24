@@ -1,0 +1,173 @@
+{
+  "title": "SSC CGL Day 1 — Pilot Timed Mock",
+  "date": "2026-12-21",
+  "phase": "Day 1 — Foundation (Easy to Moderate (Tier 1 Base))",
+  "default_tier": "tier1",
+  "mode_label": "Tier 1 (+2 / -0.50)",
+  "marks_positive": 2.0,
+  "marks_negative": 0.5,
+  "duration_minutes": 60,
+  "total_questions": 10,
+  "questions": [
+    {
+      "num": 1,
+      "id": "b433d9897ef7",
+      "subject": "quant_maths",
+      "subtopic": "Algebra",
+      "question": "If x + 1/x = 3, what is the value of x² + 1/x²?",
+      "options": [
+        "7",
+        "11",
+        "5",
+        "6"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Formula: x² + 1/x² = k² - 2 = 3² - 2 = 7.",
+      "image": null
+    },
+    {
+      "num": 2,
+      "id": "dcd24b9effc2",
+      "subject": "quant_maths",
+      "subtopic": "Trigonometry",
+      "question": "If sin θ = 3/5 (0° < θ < 90°), find tan θ + sec θ.",
+      "options": [
+        "5/3",
+        "2",
+        "3/2",
+        "1"
+      ],
+      "correct_option_id": 1,
+      "explanation": "cos θ = 4/5, tan θ = 3/4, sec θ = 5/4. Sum = 8/4 = 2.",
+      "image": null
+    },
+    {
+      "num": 3,
+      "id": "12a0fa5cc8ef",
+      "subject": "quant_maths",
+      "subtopic": "Mensuration",
+      "question": "Find the curved surface area of a right circular cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "options": [
+        "655 cm²",
+        "665 cm²",
+        "660 cm²",
+        "680 cm²"
+      ],
+      "correct_option_id": 2,
+      "explanation": "CSA = 2πrh = 2 × (22/7) × 7 × 15 = 660 cm².",
+      "image": null
+    },
+    {
+      "num": 4,
+      "id": "72a65689f04c",
+      "subject": "quant_maths",
+      "subtopic": "Profit & Loss",
+      "question": "An article bought for ₹400 is sold at a profit of 25%. What is its selling price?",
+      "options": [
+        "₹510",
+        "₹485",
+        "₹515",
+        "₹500"
+      ],
+      "correct_option_id": 3,
+      "explanation": "SP = CP × (1 + 25/100) = ₹400 × 1.25 = ₹500.",
+      "image": null
+    },
+    {
+      "num": 5,
+      "id": "c5f9502d4f72",
+      "subject": "quant_maths",
+      "subtopic": "SI & CI",
+      "question": "Find the difference between CI and SI on ₹4000 at 10% p.a. for 2 years.",
+      "options": [
+        "₹40",
+        "₹50",
+        "₹44",
+        "₹45"
+      ],
+      "correct_option_id": 0,
+      "explanation": "2-year diff = P × (R/100)² = 4000 × (10/100)² = ₹40.",
+      "image": null
+    },
+    {
+      "num": 6,
+      "id": "af9563f52d77",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "12",
+        "14",
+        "8",
+        "10"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 2) + 4 = 12.",
+      "image": "assets/grid_26f3630f55ef.png"
+    },
+    {
+      "num": 7,
+      "id": "4004cd2009d8",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 3?",
+      "options": [
+        "3",
+        "5",
+        "1",
+        "4"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Common face 3 is at the same top position: 5↔2, 6↔4, so 3↔1. Opposite of 3 is 1.",
+      "image": "assets/dice_b279c22e717f.png"
+    },
+    {
+      "num": 8,
+      "id": "914e68f02026",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "25",
+        "23",
+        "20",
+        "27"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (5 × 4) + 5 = 25.",
+      "image": "assets/grid_1ae21225d7c2.png"
+    },
+    {
+      "num": 9,
+      "id": "45e6b811e976",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 6?",
+      "options": [
+        "3",
+        "4",
+        "1",
+        "6"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Common face 2 is at the same top position: 6↔1, 5↔3, so 2↔4. Opposite of 6 is 1.",
+      "image": "assets/dice_233637ba1543.png"
+    },
+    {
+      "num": 10,
+      "id": "4c58d0ed44fd",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "33",
+        "37",
+        "35",
+        "42"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (7 × 4) + 7 = 35.",
+      "image": "assets/grid_21c58f40bcc2.png"
+    }
+  ]
+}

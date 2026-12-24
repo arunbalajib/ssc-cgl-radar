@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SSC CGL Timed Mock Test — CBT Simulator</title>
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #cbd5e1;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --ok: #15803d;
+      --ok-bg: #dcfce7;
+      --bad: #b91c1c;
+      --bad-bg: #fee2e2;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --review: #7e22ce;
+      --review-bg: #f3e8ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+    }
+    header {
+      background: #0f172a;
+      color: #fff;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+    .timer-pill {
+      background: #1e293b;
+      border: 1px solid #334155;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #38bdf8;
+    }
+    .timer-pill.low { color: #fca5a5; border-color: #ef4444; }
+    .container {
+      max-width: 1120px;
+      margin: 18px auto;
+      padding: 0 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+    }
+    .hidden { display: none !important; }
+    .setup-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    .mode-btn {
+      border: 2px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      background: #f8fafc;
+      cursor: pointer;
+      text-align: left;
+      transition: 0.15s;
+    }
+    .mode-btn.active {
+      border-color: var(--primary);
+      background: #eff6ff;
+    }
+    .mode-btn strong { display: block; font-size: 1rem; margin-bottom: 4px; }
+    .mode-btn span { font-size: 0.85rem; color: var(--muted); }
+    .btn {
+      border: none;
+      border-radius: 8px;
+      padding: 10px 18px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-secondary { background: #e2e8f0; color: var(--ink); }
+    .btn-review { background: var(--review-bg); color: var(--review); border: 1px solid #d8b4fe; }
+    .btn-danger { background: var(--bad); color: #fff; }
+    .exam-layout {
+      display: grid;
+      grid-template-columns: 1fr 290px;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 820px) {
+      .exam-layout { grid-template-columns: 1fr; }
+    }
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .badge {
+      background: #e0e7ff;
+      color: #3730a3;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
+    .q-text {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .q-img {
+      max-width: 100%;
+      max-height: 260px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px;
+      background: #fff;
+      margin-bottom: 14px;
+      display: block;
+    }
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .opt {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      cursor: pointer;
+      background: #fff;
+      transition: 0.12s;
+    }
+    .opt:hover { background: #f8fafc; }
+    .opt.selected {
+      border-color: var(--primary);
+      background: #eff6ff;
+      font-weight: 600;
+    }
+    .opt-letter {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #e2e8f0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+    .opt.selected .opt-letter {
+      background: var(--primary);
+      color: #fff;
+    }
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+      margin: 12px 0;
+    }
+    .p-btn {
+      height: 36px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: #fff;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .p-btn.current { outline: 2px solid var(--ink); }
+    .p-btn.answered { background: var(--ok); color: #fff; border-color: var(--ok); }
+    .p-btn.review { background: var(--review); color: #fff; border-color: var(--review); }
+    .p-btn.visited { background: var(--warn-bg); color: var(--warn); border-color: #fcd34d; }
+    .legend {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    .legend span { display: inline-flex; align-items: center; gap: 6px; }
+    .dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .kpi {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      text-align: center;
+    }
+    .kpi .val { font-size: 1.55rem; font-weight: 800; color: var(--ink); }
+    .kpi .lbl { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.88rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      text-align: left;
+    }
+    th { background: #f8fafc; font-weight: 700; }
+    .review-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      background: #fff;
+    }
+    .review-item.correct { border-left: 5px solid var(--ok); }
+    .review-item.wrong { border-left: 5px solid var(--bad); }
+    .review-item.skipped { border-left: 5px solid #94a3b8; }
+    .small { font-size: 0.84rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 id="headerTitle">SSC CGL Timed Mock Test</h1>
+    </div>
+    <div id="timerPill" class="timer-pill hidden">60:00</div>
+  </header>
+
+  <div class="container">
+    <!-- START SCREEN -->
+    <section id="startScreen" class="card">
+      <h2 id="mockTitle" style="margin-top:0;">Loading mock test…</h2>
+      <p id="mockMeta" class="small">Fetching latest_mock.json…</p>
+
+      <div class="setup-grid">
+        <button class="mode-btn active" id="modeTier1" onclick="selectMode('tier1')">
+          <strong>Tier 1 Marking Scheme</strong>
+          <span>+2.0 correct &nbsp;|&nbsp; −0.50 wrong &nbsp;|&nbsp; 60 min</span>
+        </button>
+        <button class="mode-btn" id="modeTier2" onclick="selectMode('tier2')">
+          <strong>Tier 2 Marking Scheme</strong>
+          <span>+3.0 correct &nbsp;|&nbsp; −1.00 wrong &nbsp;|&nbsp; 60 min</span>
+        </button>
+      </div>
+
+      <p class="small">
+        Rules: Select one option (A–D). Unanswered questions carry zero penalty. Marked-for-review questions with an option selected <strong>are evaluated</strong> (matches real SSC CBT rules).
+      </p>
+
+      <button class="btn btn-primary" onclick="startExam()">Start Timed Mock Test</button>
+    </section>
+
+    <!-- EXAM SCREEN -->
+    <section id="examScreen" class="hidden">
+      <div class="exam-layout">
+        <div class="card">
+          <div class="meta-row">
+            <div>
+              <strong id="qCounter">Question 1 / 10</strong>
+              &nbsp; <span id="qSubject" class="badge">quant_maths</span>
+              <span id="qSubtopic" class="badge" style="background:#f1f5f9;color:#334155;">Algebra</span>
+            </div>
+            <div id="markingBadge" class="small">+2 / −0.50</div>
+          </div>
+
+          <div id="qText" class="q-text"></div>
+          <img id="qImg" class="q-img hidden" alt="Question diagram" />
+          <div id="optionsContainer" class="options"></div>
+
+          <div class="actions">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="btn btn-secondary" onclick="prevQ()">← Previous</button>
+              <button class="btn btn-review" onclick="toggleReview()">Mark for Review</button>
+              <button class="btn btn-secondary" onclick="clearResponse()">Clear</button>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="btn btn-primary" onclick="nextQ()">Save &amp; Next →</button>
+              <button class="btn btn-danger" onclick="confirmSubmit()">Submit Test</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <strong style="font-size:0.95rem;">Question Palette</strong>
+          <div id="paletteGrid" class="palette-grid"></div>
+          <div class="legend">
+            <span><i class="dot" style="background:var(--ok);"></i>Answered</span>
+            <span><i class="dot" style="background:var(--review);"></i>Marked</span>
+            <span><i class="dot" style="background:var(--warn-bg);border:1px solid #fcd34d;"></i>Skipped</span>
+            <span><i class="dot" style="background:#fff;border:1px solid var(--border);"></i>Not Visited</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="resultScreen" class="card hidden">
+      <h2 style="margin-top:0;">Mock Test Scorecard</h2>
+      <p id="resultSubtitle" class="small"></p>
+
+      <div id="kpiGrid" class="kpi-grid"></div>
+
+      <h3>Subject-Wise Breakdown</h3>
+      <table id="subjectTable">
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>Total</th>
+            <th>Correct</th>
+            <th>Wrong</th>
+            <th>Skipped</th>
+            <th>Score</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <h3>Answer Key &amp; Shortcut Explanations</h3>
+      <div id="reviewContainer"></div>
+
+      <button class="btn btn-primary" onclick="location.reload()">Retake Mock</button>
+    </section>
+  </div>
+
+  <script>
+    const LETTERS = ["A", "B", "C", "D"];
+    const FALLBACK_MOCK = {
+      title: "SSC CGL Sample Preview Mock",
+      date: "2026-12-22",
+      phase: "Foundation (Preview)",
+      default_tier: "tier1",
+      duration_minutes: 60,
+      questions: [
+        {
+          num: 1, subject: "quant_maths", subtopic: "Algebra",
+          question: "If x + 1/x = 5, what is the value of x² + 1/x²?",
+          options: ["23", "25", "27", "21"],
+          correct_option_id: 0,
+          explanation: "x² + 1/x² = k² - 2 = 25 - 2 = 23.",
+          image: null
+        },
+        {
+          num: 2, subject: "english_ssc", subtopic: "Idioms & Phrases",
+          question: "Choose the meaning of the idiom: 'Bite the bullet'.",
+          options: [
+            "Start a sudden argument",
+            "Endure a painful situation bravely",
+            "Avoid making a decision",
+            "Spend money recklessly"
+          ],
+          correct_option_id: 1,
+          explanation: "'Bite the bullet' means facing a difficult or unpleasant situation with courage.",
+          image: null
+        },
+        {
+          num: 3, subject: "general_awareness", subtopic: "Polity",
+          question: "Which Article of the Indian Constitution abolishes 'Untouchability'?",
+          options: ["Article 14", "Article 15", "Article 17", "Article 21"],
+          correct_option_id: 2,
+          explanation: "Article 17 abolishes untouchability and forbids its practice in any form.",
+          image: null
+        }
+      ]
+    };
+
+    const SUBJECT_LABELS = {
+      quant_maths: "Quant & Advance Maths",
+      reasoning_gi: "Reasoning & GI",
+      english_ssc: "English (SSC)",
+      general_awareness: "General Awareness & CA",
+      computer_tier2: "Computer (Tier 2)"
+    };
+
+    let mockData = null;
+    let mode = "tier1";
+    let marksPos = 2.0, marksNeg = 0.5;
+    let currentIdx = 0;
+    let answers = {};
+    let marked = {};
+    let visited = {};
+    let secondsLeft = 3600;
+    let timerHandle = null;
+
+    async function loadMock() {
+      try {
+        const res = await fetch("latest_mock.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("not found");
+        mockData = await res.json();
+      } catch (e) {
+        mockData = FALLBACK_MOCK;
+      }
+      document.getElementById("mockTitle").textContent = mockData.title;
+      document.getElementById("headerTitle").textContent = mockData.title;
+      document.getElementById("mockMeta").textContent =
+        `${mockData.phase || "SSC CGL"} • ${mockData.date || ""} • ${mockData.questions.length} Questions`;
+      if (mockData.default_tier === "tier2") selectMode("tier2");
+    }
+
+    function selectMode(selected) {
+      mode = selected;
+      document.getElementById("modeTier1").classList.toggle("active", mode === "tier1");
+      document.getElementById("modeTier2").classList.toggle("active", mode === "tier2");
+      if (mode === "tier2") {
+        marksPos = 3.0; marksNeg = 1.0;
+      } else {
+        marksPos = 2.0; marksNeg = 0.5;
+      }
+    }
+
+    function startExam() {
+      document.getElementById("startScreen").classList.add("hidden");
+      document.getElementById("examScreen").classList.remove("hidden");
+      document.getElementById("timerPill").classList.remove("hidden");
+      document.getElementById("markingBadge").textContent = `+${marksPos} / −${marksNeg.toFixed(2)}`;
+      secondsLeft = (mockData.duration_minutes || 60) * 60;
+      renderTimer();
+      timerHandle = setInterval(() => {
+        secondsLeft--;
+        if (secondsLeft <= 0) {
+          clearInterval(timerHandle);
+          submitExam();
+          return;
+        }
+        renderTimer();
+      }, 1000);
+      currentIdx = 0;
+      renderQuestion();
+      renderPalette();
+    }
+
+    function renderTimer() {
+      const m = Math.floor(secondsLeft / 60);
+      const s = secondsLeft % 60;
+      const pill = document.getElementById("timerPill");
+      pill.textContent = `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      pill.classList.toggle("low", secondsLeft < 300);
+    }
+
+    function renderQuestion() {
+      const q = mockData.questions[currentIdx];
+      visited[currentIdx] = true;
+      document.getElementById("qCounter").textContent = `Question ${currentIdx + 1} / ${mockData.questions.length}`;
+      document.getElementById("qSubject").textContent = SUBJECT_LABELS[q.subject] || q.subject;
+      document.getElementById("qSubtopic").textContent = q.subtopic || "General";
+      document.getElementById("qText").textContent = q.question;
+
+      const imgEl = document.getElementById("qImg");
+      if (q.image) {
+        imgEl.src = q.image;
+        imgEl.classList.remove("hidden");
+      } else {
+        imgEl.classList.add("hidden");
+        imgEl.removeAttribute("src");
+      }
+
+      const container = document.getElementById("optionsContainer");
+      container.innerHTML = "";
+      q.options.forEach((optText, i) => {
+        const div = document.createElement("div");
+        div.className = "opt" + (answers[currentIdx] === i ? " selected" : "");
+        div.onclick = () => {
+          answers[currentIdx] = i;
+          renderQuestion();
+          renderPalette();
+        };
+        div.innerHTML = `<span class="opt-letter">${LETTERS[i]}</span><span>${optText}</span>`;
+        container.appendChild(div);
+      });
+    }
+
+    function renderPalette() {
+      const grid = document.getElementById("paletteGrid");
+      grid.innerHTML = "";
+      mockData.questions.forEach((_, idx) => {
+        const b = document.createElement("button");
+        b.textContent = idx + 1;
+        b.className = "p-btn";
+        if (idx === currentIdx) b.classList.add("current");
+        if (marked[idx]) b.classList.add("review");
+        else if (answers[idx] !== undefined) b.classList.add("answered");
+        else if (visited[idx]) b.classList.add("visited");
+        b.onclick = () => {
+          currentIdx = idx;
+          renderQuestion();
+          renderPalette();
+        };
+        grid.appendChild(b);
+      });
+    }
+
+    function prevQ() {
+      if (currentIdx > 0) {
+        currentIdx--;
+        renderQuestion();
+        renderPalette();
+      }
+    }
+    function nextQ() {
+      if (currentIdx < mockData.questions.length - 1) {
+        currentIdx++;
+        renderQuestion();
+        renderPalette();
+      }
+    }
+    function toggleReview() {
+      marked[currentIdx] = !marked[currentIdx];
+      renderPalette();
+    }
+    function clearResponse() {
+      delete answers[currentIdx];
+      renderQuestion();
+      renderPalette();
+    }
+    function confirmSubmit() {
+      const attempted = Object.keys(answers).length;
+      const total = mockData.questions.length;
+      if (confirm(`Submit mock test now?\nAttempted: ${attempted} / ${total}\nUnattempted: ${total - attempted}`)) {
+        submitExam();
+      }
+    }
+
+    function submitExam() {
+      if (timerHandle) clearInterval(timerHandle);
+      document.getElementById("examScreen").classList.add("hidden");
+      document.getElementById("timerPill").classList.add("hidden");
+      document.getElementById("resultScreen").classList.remove("hidden");
+
+      const total = mockData.questions.length;
+      let correct = 0, wrong = 0, skipped = 0;
+      const subjStats = {};
+
+      mockData.questions.forEach((q, idx) => {
+        const sKey = q.subject || "general";
+        if (!subjStats[sKey]) subjStats[sKey] = { total: 0, correct: 0, wrong: 0, skipped: 0 };
+        subjStats[sKey].total++;
+        const chosen = answers[idx];
+        if (chosen === undefined) {
+          skipped++;
+          subjStats[sKey].skipped++;
+        } else if (chosen === q.correct_option_id) {
+          correct++;
+          subjStats[sKey].correct++;
+        } else {
+          wrong++;
+          subjStats[sKey].wrong++;
+        }
+      });
+
+      const score = correct * marksPos - wrong * marksNeg;
+      const maxScore = total * marksPos;
+      const negLost = wrong * marksNeg;
+      const attempted = correct + wrong;
+      const accuracy = attempted > 0 ? ((correct / attempted) * 100).toFixed(1) : "0.0";
+
+      document.getElementById("resultSubtitle").textContent =
+        `${mockData.title} • ${mode === "tier2" ? "Tier 2 (+3 / −1.00)" : "Tier 1 (+2 / −0.50)"}`;
+
+      document.getElementById("kpiGrid").innerHTML = `
+        <div class="kpi"><div class="val">${score.toFixed(2)} / ${maxScore}</div><div class="lbl">Net Score</div></div>
+        <div class="kpi"><div class="val">${accuracy}%</div><div class="lbl">Accuracy</div></div>
+        <div class="kpi"><div class="val" style="color:var(--ok);">${correct}</div><div class="lbl">Correct</div></div>
+        <div class="kpi"><div class="val" style="color:var(--bad);">${wrong}</div><div class="lbl">Wrong (−${negLost.toFixed(2)})</div></div>
+        <div class="kpi"><div class="val">${skipped}</div><div class="lbl">Skipped</div></div>
+      `;
+
+      const tbody = document.querySelector("#subjectTable tbody");
+      tbody.innerHTML = "";
+      Object.entries(subjStats).forEach(([sKey, st]) => {
+        const sScore = (st.correct * marksPos - st.wrong * marksNeg).toFixed(2);
+        const tr = document.createElement("tr");
+        tr.innerHTML = `
+          <td>${SUBJECT_LABELS[sKey] || sKey}</td>
+          <td>${st.total}</td>
+          <td style="color:var(--ok);font-weight:600;">${st.correct}</td>
+          <td style="color:var(--bad);font-weight:600;">${st.wrong}</td>
+          <td>${st.skipped}</td>
+          <td><strong>${sScore}</strong></td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      const rev = document.getElementById("reviewContainer");
+      rev.innerHTML = "";
+      mockData.questions.forEach((q, idx) => {
+        const chosen = answers[idx];
+        let cls = "skipped", statusText = "Skipped (0)";
+        if (chosen !== undefined) {
+          if (chosen === q.correct_option_id) { cls = "correct"; statusText = `Correct (+${marksPos})`; }
+          else { cls = "wrong"; statusText = `Wrong (−${marksNeg.toFixed(2)})`; }
+        }
+        const div = document.createElement("div");
+        div.className = `review-item ${cls}`;
+        div.innerHTML = `
+          <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+            <strong>Q${idx + 1}. [${q.subtopic || q.subject}]</strong>
+            <span class="small" style="font-weight:700;">${statusText}</span>
+          </div>
+          <div style="margin-bottom:6px;">${q.question}</div>
+          <div class="small">
+            Your answer: <strong>${chosen !== undefined ? LETTERS[chosen] + ") " + q.options[chosen] : "—"}</strong>
+            &nbsp;|&nbsp; Correct: <strong style="color:var(--ok);">${LETTERS[q.correct_option_id]}) ${q.options[q.correct_option_id]}</strong>
+          </div>
+          <div class="small" style="margin-top:4px;"><em>Explanation:</em> ${q.explanation || ""}</div>
+        `;
+        rev.appendChild(div);
+      });
+    }
+
+    loadMock();
+  </script>
+</body>
+</html>
