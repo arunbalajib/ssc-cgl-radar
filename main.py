@@ -59,7 +59,7 @@ def _get_topic_focus(syllabus: Dict, target_date: dt.date, topic_key: str) -> st
     return defaults.get(topic_key, f"SSC CGL Mixed Practice ({topic_key})")
 
 
-def _resolve_tasks(config: Dict, slot: str, target_date: dt.date, count_override: int | None) -> List[Dict]:
+def _resolve_tasks(config: Dict, slot: str, target_date: dt.date, count_override: int | None, topic_override: str | None = None) -> List[Dict]:
     weekday = target_date.strftime("%A")
     mode = config.get("delivery_mode", "balanced")
 
@@ -68,6 +68,19 @@ def _resolve_tasks(config: Dict, slot: str, target_date: dt.date, count_override
             {"topic_key": "quant_maths", "count": 5, "source": "quant_hybrid"},
             {"topic_key": "reasoning_gi", "count": 5, "source": "reasoning_hybrid"},
         ]
+
+    if slot == "on_demand":
+        source_map = {
+            "quant_maths": ("quant_hybrid", 20),
+            "reasoning_gi": ("reasoning_hybrid", 20),
+            "english_ssc": ("llm", 20),
+            "general_awareness": ("llm_plus_rss", 20),
+            "computer_tier2": ("llm", 15),
+            "mocks_and_revision": ("sunday_mixed", 60),
+        }
+        t_key = topic_override if topic_override in source_map else "mocks_and_revision"
+        src_kind, default_cnt = source_map[t_key]
+        return [{"topic_key": t_key, "count": count_override or default_cnt, "source": src_kind}]
 
     # Guard: in deep_dive mode, only fire once/day (morning cron, sunday, or explicit deep_dive)
     if mode == "deep_dive" and slot in ("midday", "evening"):
@@ -249,7 +262,8 @@ def _strip_transient(q: Dict) -> Dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="SSC CGL Prep Radar Orchestrator")
-    parser.add_argument("--slot", default="morning", choices=["morning", "midday", "evening", "sunday", "deep_dive", "pilot"])
+    parser.add_argument("--slot", default="morning", choices=["morning", "midday", "evening", "sunday", "deep_dive", "pilot", "on_demand"])
+    parser.add_argument("--topic", default=None, help="Optional subject topic_key for on_demand slot")
     parser.add_argument("--count", type=int, default=None, help="Override question count for first task")
     parser.add_argument("--date", default=None, help="Override IST date (YYYY-MM-DD)")
     parser.add_argument("--dry-run", action="store_true", help="Print payloads instead of calling Telegram API")
@@ -277,7 +291,7 @@ def main() -> None:
         dry_run=args.dry_run,
     )
 
-    tasks = _resolve_tasks(config, args.slot, target_date, args.count)
+    tasks = _resolve_tasks(config, args.slot, target_date, args.count, topic_override=args.topic)
     if not tasks:
         print(f"[SSC RADAR] Date={date_str} | Slot={args.slot} | No tasks scheduled for this slot.")
         return
@@ -312,14 +326,14 @@ def main() -> None:
             daily_cache["questions"].append(_strip_transient(q))
             existing_ids.add(q.get("id"))
 
-    if all_delivered and tg_cfg.get("send_daily_pdf", True) and args.slot in ("evening", "sunday", "deep_dive", "pilot"):
+    if all_delivered and tg_cfg.get("send_daily_pdf", True) and args.slot in ("evening", "sunday", "deep_dive", "pilot", "on_demand"):
         rev_info = topics_cfg.get("mocks_and_revision", {"message_thread_id": 0})
         rev_thread = int(rev_info.get("message_thread_id", 0))
         pdf_questions = daily_cache["questions"] if args.slot == "evening" else all_delivered
         pdf_title = f"SSC_CGL_Day{day_num}_{date_str}_{'Full_Day' if args.slot == 'evening' else args.slot}"
         publisher.send_revision_file(rev_thread, pdf_title, pdf_questions, config.get("output_dir", "generated_assets"))
 
-    if all_delivered and config.get("export_mock_to_pages", True) and args.slot in ("sunday", "deep_dive", "pilot"):
+    if all_delivered and config.get("export_mock_to_pages", True) and (args.slot in ("sunday", "deep_dive", "pilot") or (args.slot == "on_demand" and args.topic == "mocks_and_revision")):
         tier = "tier2" if day_num >= 61 else "tier1"
         mock_title = f"SSC CGL Day {day_num} — {args.slot.title()} Timed Mock"
         export_mock_for_pages(all_delivered, mock_title, difficulty, target_date, docs_dir="docs", tier=tier)

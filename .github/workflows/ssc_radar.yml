@@ -24,6 +24,12 @@ on:
           - evening
           - sunday
           - deep_dive
+          - on_demand
+      topic:
+        description: 'Subject topic key for on_demand slot'
+        required: false
+        default: ''
+        type: string
       count:
         description: 'Optional question count override'
         required: false
@@ -77,6 +83,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           CMD="python main.py --slot ${{ steps.resolve_slot.outputs.slot }}"
+          if [ -n "${{ github.event.inputs.topic }}" ]; then
+            CMD="$CMD --topic ${{ github.event.inputs.topic }}"
+          fi
           if [ -n "${{ github.event.inputs.count }}" ]; then
             CMD="$CMD --count ${{ github.event.inputs.count }}"
           fi
