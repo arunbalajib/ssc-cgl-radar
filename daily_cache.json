@@ -280,6 +280,76 @@
       ],
       "correct_option_id": 2,
       "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 3) + 4 = 16."
+    },
+    {
+      "id": "19e41367c560",
+      "subject": "computer_tier2",
+      "subtopic": "RAM & ROM",
+      "question": "Which of the following types of computer memory is considered non-volatile and retains its data even when the power is turned off?",
+      "options": [
+        "SRAM",
+        "DRAM",
+        "ROM",
+        "Cache Memory"
+      ],
+      "correct_option_id": 2,
+      "explanation": "ROM (Read Only Memory) is non-volatile memory used to store permanent firmware instructions, unlike RAM which is volatile."
+    },
+    {
+      "id": "c9acb64f14ca",
+      "subject": "computer_tier2",
+      "subtopic": "SRAM & DRAM",
+      "question": "Which memory type uses a single transistor and a capacitor per memory cell, requiring constant refreshing to retain data?",
+      "options": [
+        "SRAM",
+        "DRAM",
+        "Registers",
+        "EEPROM"
+      ],
+      "correct_option_id": 1,
+      "explanation": "DRAM (Dynamic RAM) uses a capacitor and transistor per bit and needs periodic recharging to prevent data loss."
+    },
+    {
+      "id": "cfff163f3073",
+      "subject": "computer_tier2",
+      "subtopic": "Cache Memory",
+      "question": "Where is cache memory typically placed to bridge the speed gap between the CPU and main memory?",
+      "options": [
+        "Between hard disk and RAM",
+        "Inside or close to the CPU core",
+        "Between monitor and CPU",
+        "Inside the secondary storage device"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Cache memory is extremely fast memory located on or very close to the CPU chip to speed up data access."
+    },
+    {
+      "id": "2a9a993cd846",
+      "subject": "computer_tier2",
+      "subtopic": "Virtual Memory",
+      "question": "What is the primary purpose of virtual memory in a computer system?",
+      "options": [
+        "To increase permanent storage capacity",
+        "To allow execution of processes larger than physical RAM",
+        "To speed up the internet connection",
+        "To cool down the processor"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Virtual memory uses secondary storage as an extension of RAM, enabling running of programs larger than available physical RAM."
+    },
+    {
+      "id": "e1b4934438c1",
+      "subject": "computer_tier2",
+      "subtopic": "Memory Hierarchy",
+      "question": "Which memory in the standard computer memory hierarchy has the shortest access time?",
+      "options": [
+        "Cache memory",
+        "Magnetic tape",
+        "Main memory (RAM)",
+        "CPU Registers"
+      ],
+      "correct_option_id": 3,
+      "explanation": "CPU registers are at the top of the memory hierarchy, offering the fastest access time and smallest capacity."
     }
   ]
 }
