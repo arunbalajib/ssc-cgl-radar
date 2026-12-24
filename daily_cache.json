@@ -1,4 +1,145 @@
 {
-  "date": "",
-  "questions": []
+  "date": "2026-12-24",
+  "questions": [
+    {
+      "id": "e70418310217",
+      "subject": "quant_maths",
+      "subtopic": "Algebra",
+      "question": "If x + 1/x = 4, what is the value of x³ + 1/x³?",
+      "options": [
+        "47",
+        "62",
+        "52",
+        "42"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Formula: x³ + 1/x³ = k³ - 3k = 4³ - 3(4) = 52."
+    },
+    {
+      "id": "dcd24b9effc2",
+      "subject": "quant_maths",
+      "subtopic": "Trigonometry",
+      "question": "If sin θ = 3/5 (0° < θ < 90°), find tan θ + sec θ.",
+      "options": [
+        "2",
+        "3/2",
+        "5/3",
+        "1"
+      ],
+      "correct_option_id": 0,
+      "explanation": "cos θ = 4/5, tan θ = 3/4, sec θ = 5/4. Sum = 8/4 = 2."
+    },
+    {
+      "id": "1b07c5e89fd2",
+      "subject": "quant_maths",
+      "subtopic": "Profit and Loss",
+      "question": "A shopkeeper sells an article at a loss of 10%. If he had sold it for Rs. 200 more, he would have made a profit of 10%. Find the cost price of the article.",
+      "options": [
+        "Rs. 800",
+        "Rs. 900",
+        "Rs. 1000",
+        "Rs. 1200"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Difference in % = 10% - (-10%) = 20%. 20% of CP = 200 => CP = (200 / 20) * 100 = Rs. 1000."
+    },
+    {
+      "id": "0440f72009a0",
+      "subject": "quant_maths",
+      "subtopic": "Marked Price and Discount",
+      "question": "The marked price of an article is Rs. 800. A shopkeeper allows a successive discount of 20% and 10% and still makes a profit of 20%. Find the cost price of the article.",
+      "options": [
+        "Rs. 450",
+        "Rs. 480",
+        "Rs. 500",
+        "Rs. 520"
+      ],
+      "correct_option_id": 1,
+      "explanation": "SP = 800 * 0.8 * 0.9 = Rs. 576. Since profit is 20%, CP = SP / 1.2 = 576 / 1.2 = Rs. 480."
+    },
+    {
+      "id": "a847b5849ac8",
+      "subject": "quant_maths",
+      "subtopic": "Percentage Profit/Loss",
+      "question": "If the cost price of 15 articles is equal to the selling price of 12 articles, find the profit percentage.",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "33.33%"
+      ],
+      "correct_option_id": 1,
+      "explanation": "CP * 15 = SP * 12 => CP/SP = 12/15 = 4/5. Profit = (5 - 4)/4 * 100 = 25%."
+    },
+    {
+      "id": "35c6e97409f0",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "14",
+        "10",
+        "8",
+        "12"
+      ],
+      "correct_option_id": 3,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 2) + 4 = 12."
+    },
+    {
+      "id": "d1be386f0df7",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 4?",
+      "options": [
+        "1",
+        "6",
+        "2",
+        "5"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Common face 4 is at the same top position: 6↔3, 5↔2, so 4↔1. Opposite of 4 is 1."
+    },
+    {
+      "id": "00e3b0ee5384",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "19",
+        "21",
+        "14",
+        "23"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (7 × 2) + 7 = 21."
+    },
+    {
+      "id": "3a8c2586c1be",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 3?",
+      "options": [
+        "1",
+        "4",
+        "6",
+        "2"
+      ],
+      "correct_option_id": 3,
+      "explanation": "Common face 5 is at the same top position: 3↔2, 4↔1, so 5↔6. Opposite of 3 is 2."
+    },
+    {
+      "id": "86d8f0edb32e",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "18",
+        "20",
+        "16",
+        "22"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 4) + 4 = 20."
+    }
+  ]
 }

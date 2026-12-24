@@ -1,7 +1,7 @@
 {
-  "title": "SSC CGL Day 1 — Pilot Timed Mock",
-  "date": "2026-12-21",
-  "phase": "Day 1 — Foundation (Easy to Moderate (Tier 1 Base))",
+  "title": "SSC CGL Day 3 — Pilot Timed Mock",
+  "date": "2026-12-24",
+  "phase": "Day 3 — Foundation (Easy to Moderate (Tier 1 Base))",
   "default_tier": "tier1",
   "mode_label": "Tier 1 (+2 / -0.50)",
   "marks_positive": 2.0,
@@ -11,18 +11,18 @@
   "questions": [
     {
       "num": 1,
-      "id": "b433d9897ef7",
+      "id": "e70418310217",
       "subject": "quant_maths",
       "subtopic": "Algebra",
-      "question": "If x + 1/x = 3, what is the value of x² + 1/x²?",
+      "question": "If x + 1/x = 4, what is the value of x³ + 1/x³?",
       "options": [
-        "7",
-        "11",
-        "5",
-        "6"
+        "47",
+        "62",
+        "52",
+        "42"
       ],
-      "correct_option_id": 0,
-      "explanation": "Formula: x² + 1/x² = k² - 2 = 3² - 2 = 7.",
+      "correct_option_id": 2,
+      "explanation": "Formula: x³ + 1/x³ = k³ - 3k = 4³ - 3(4) = 52.",
       "image": null
     },
     {
@@ -32,142 +32,142 @@
       "subtopic": "Trigonometry",
       "question": "If sin θ = 3/5 (0° < θ < 90°), find tan θ + sec θ.",
       "options": [
-        "5/3",
         "2",
         "3/2",
+        "5/3",
         "1"
       ],
-      "correct_option_id": 1,
+      "correct_option_id": 0,
       "explanation": "cos θ = 4/5, tan θ = 3/4, sec θ = 5/4. Sum = 8/4 = 2.",
       "image": null
     },
     {
       "num": 3,
-      "id": "12a0fa5cc8ef",
+      "id": "1b07c5e89fd2",
       "subject": "quant_maths",
-      "subtopic": "Mensuration",
-      "question": "Find the curved surface area of a right circular cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "subtopic": "Profit and Loss",
+      "question": "A shopkeeper sells an article at a loss of 10%. If he had sold it for Rs. 200 more, he would have made a profit of 10%. Find the cost price of the article.",
       "options": [
-        "655 cm²",
-        "665 cm²",
-        "660 cm²",
-        "680 cm²"
+        "Rs. 800",
+        "Rs. 900",
+        "Rs. 1000",
+        "Rs. 1200"
       ],
       "correct_option_id": 2,
-      "explanation": "CSA = 2πrh = 2 × (22/7) × 7 × 15 = 660 cm².",
+      "explanation": "Difference in % = 10% - (-10%) = 20%. 20% of CP = 200 => CP = (200 / 20) * 100 = Rs. 1000.",
       "image": null
     },
     {
       "num": 4,
-      "id": "72a65689f04c",
+      "id": "0440f72009a0",
       "subject": "quant_maths",
-      "subtopic": "Profit & Loss",
-      "question": "An article bought for ₹400 is sold at a profit of 25%. What is its selling price?",
+      "subtopic": "Marked Price and Discount",
+      "question": "The marked price of an article is Rs. 800. A shopkeeper allows a successive discount of 20% and 10% and still makes a profit of 20%. Find the cost price of the article.",
       "options": [
-        "₹510",
-        "₹485",
-        "₹515",
-        "₹500"
+        "Rs. 450",
+        "Rs. 480",
+        "Rs. 500",
+        "Rs. 520"
       ],
-      "correct_option_id": 3,
-      "explanation": "SP = CP × (1 + 25/100) = ₹400 × 1.25 = ₹500.",
+      "correct_option_id": 1,
+      "explanation": "SP = 800 * 0.8 * 0.9 = Rs. 576. Since profit is 20%, CP = SP / 1.2 = 576 / 1.2 = Rs. 480.",
       "image": null
     },
     {
       "num": 5,
-      "id": "c5f9502d4f72",
+      "id": "a847b5849ac8",
       "subject": "quant_maths",
-      "subtopic": "SI & CI",
-      "question": "Find the difference between CI and SI on ₹4000 at 10% p.a. for 2 years.",
+      "subtopic": "Percentage Profit/Loss",
+      "question": "If the cost price of 15 articles is equal to the selling price of 12 articles, find the profit percentage.",
       "options": [
-        "₹40",
-        "₹50",
-        "₹44",
-        "₹45"
+        "20%",
+        "25%",
+        "30%",
+        "33.33%"
       ],
-      "correct_option_id": 0,
-      "explanation": "2-year diff = P × (R/100)² = 4000 × (10/100)² = ₹40.",
+      "correct_option_id": 1,
+      "explanation": "CP * 15 = SP * 12 => CP/SP = 12/15 = 4/5. Profit = (5 - 4)/4 * 100 = 25%.",
       "image": null
     },
     {
       "num": 6,
-      "id": "af9563f52d77",
+      "id": "35c6e97409f0",
       "subject": "reasoning_gi",
       "subtopic": "Missing Number Matrix",
       "question": "Find the missing number (?) in the shown 3×3 matrix.",
       "options": [
-        "12",
         "14",
+        "10",
         "8",
-        "10"
+        "12"
       ],
-      "correct_option_id": 0,
+      "correct_option_id": 3,
       "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 2) + 4 = 12.",
       "image": "assets/grid_26f3630f55ef.png"
     },
     {
       "num": 7,
-      "id": "4004cd2009d8",
+      "id": "d1be386f0df7",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 4?",
+      "options": [
+        "1",
+        "6",
+        "2",
+        "5"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Common face 4 is at the same top position: 6↔3, 5↔2, so 4↔1. Opposite of 4 is 1.",
+      "image": "assets/dice_223fd1d28f03.png"
+    },
+    {
+      "num": 8,
+      "id": "00e3b0ee5384",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "19",
+        "21",
+        "14",
+        "23"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (7 × 2) + 7 = 21.",
+      "image": "assets/grid_cb5087662ba1.png"
+    },
+    {
+      "num": 9,
+      "id": "3a8c2586c1be",
       "subject": "reasoning_gi",
       "subtopic": "Dice & Cubes",
       "question": "Two positions of the same dice are shown. Which number is opposite to 3?",
       "options": [
-        "3",
-        "5",
         "1",
-        "4"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Common face 3 is at the same top position: 5↔2, 6↔4, so 3↔1. Opposite of 3 is 1.",
-      "image": "assets/dice_b279c22e717f.png"
-    },
-    {
-      "num": 8,
-      "id": "914e68f02026",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "25",
-        "23",
-        "20",
-        "27"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (5 × 4) + 5 = 25.",
-      "image": "assets/grid_1ae21225d7c2.png"
-    },
-    {
-      "num": 9,
-      "id": "45e6b811e976",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 6?",
-      "options": [
-        "3",
         "4",
-        "1",
-        "6"
+        "6",
+        "2"
       ],
-      "correct_option_id": 2,
-      "explanation": "Common face 2 is at the same top position: 6↔1, 5↔3, so 2↔4. Opposite of 6 is 1.",
-      "image": "assets/dice_233637ba1543.png"
+      "correct_option_id": 3,
+      "explanation": "Common face 5 is at the same top position: 3↔2, 4↔1, so 5↔6. Opposite of 3 is 2.",
+      "image": "assets/dice_f2b8f4259001.png"
     },
     {
       "num": 10,
-      "id": "4c58d0ed44fd",
+      "id": "86d8f0edb32e",
       "subject": "reasoning_gi",
       "subtopic": "Missing Number Matrix",
       "question": "Find the missing number (?) in the shown 3×3 matrix.",
       "options": [
-        "33",
-        "37",
-        "35",
-        "42"
+        "18",
+        "20",
+        "16",
+        "22"
       ],
-      "correct_option_id": 2,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (7 × 4) + 7 = 35.",
-      "image": "assets/grid_21c58f40bcc2.png"
+      "correct_option_id": 1,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 4) + 4 = 20.",
+      "image": "assets/grid_d487d4d3c8dc.png"
     }
   ]
 }
