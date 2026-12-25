@@ -1,663 +1,145 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "questions": [
     {
-      "id": "a021930a702e",
-      "subject": "general_awareness",
-      "subtopic": "Lok Sabha & Parliament",
-      "question": "Which Article of the Indian Constitution outlines the composition of the Council of States (Rajya Sabha)?",
+      "id": "9389df9658f8",
+      "subject": "computer_tier2",
+      "subtopic": "CPU and Memory",
+      "question": "Which type of memory is extremely fast and acts as a buffer between the CPU and main memory?",
       "options": [
-        "Article 79",
-        "Article 80",
-        "Article 81",
-        "Article 85"
+        "ROM",
+        "Cache Memory",
+        "Virtual Memory",
+        "Secondary Memory"
       ],
       "correct_option_id": 1,
-      "explanation": "Trick: 'SIR' - Parliament is Article 79, Rajya Sabha is Article 80, and Lok Sabha is Article 81."
+      "explanation": "Cache memory is a high-speed semiconductor memory that helps CPU access frequently used data faster."
     },
     {
-      "id": "911f5091d46a",
-      "subject": "general_awareness",
-      "subtopic": "Parliamentary Bills",
-      "question": "A Money Bill as defined under Article 110 can be introduced in which of the following?",
+      "id": "e8f1252e6273",
+      "subject": "computer_tier2",
+      "subtopic": "Networking and Protocols",
+      "question": "What is the primary function of the Domain Name System (DNS) in computer networks?",
       "options": [
-        "Only in Lok Sabha",
-        "Only in Rajya Sabha",
-        "Either House of Parliament",
-        "Joint sitting of both Houses"
+        "Translates IP addresses to physical MAC addresses",
+        "Converts human-readable domain names to IP addresses",
+        "Secures network traffic using encryption keys",
+        "Routes data packets across different subnetworks"
+      ],
+      "correct_option_id": 1,
+      "explanation": "DNS acts as the phonebook of the internet, resolving human-friendly URLs into machine-readable IP addresses."
+    },
+    {
+      "id": "da567dc31097",
+      "subject": "computer_tier2",
+      "subtopic": "Cyber Security",
+      "question": "Which of the following cyber attacks involves sending fraudulent emails that appear to come from a reputable source?",
+      "options": [
+        "Phishing",
+        "DDoS",
+        "Ransomware",
+        "Spyware"
       ],
       "correct_option_id": 0,
-      "explanation": "Money Bills originate only in the Lok Sabha on the recommendation of the President."
+      "explanation": "Phishing uses deceptive emails and messages to steal sensitive credentials or personal information from users."
     },
     {
-      "id": "9dab14f97737",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Economy",
-      "question": "As per recent reports regarding the GST Bills cleared by the Lok Sabha, what is the primary objective concerning officials' powers?",
+      "id": "1ab056a7eca1",
+      "subject": "computer_tier2",
+      "subtopic": "MS Excel Formulas",
+      "question": "In MS Excel, which function is used to return the largest value in a set of numerical data?",
       "options": [
-        "Increasing tax slab rates",
-        "Removing officials' power to arrest and increasing prosecution ceiling",
-        "Abolishing GST council entirely",
-        "Making all states collect GST individually"
+        "MIN",
+        "COUNT",
+        "MAX",
+        "SUM"
+      ],
+      "correct_option_id": 2,
+      "explanation": "The MAX function evaluates a range of cells and returns the maximum numerical value present."
+    },
+    {
+      "id": "841aa1490ce1",
+      "subject": "computer_tier2",
+      "subtopic": "MS Word Shortcuts",
+      "question": "Which keyboard shortcut is universally used in MS Word to open the Find and Replace dialog box?",
+      "options": [
+        "Ctrl + F",
+        "Ctrl + H",
+        "Ctrl + G",
+        "Ctrl + R"
       ],
       "correct_option_id": 1,
-      "explanation": "The Lok Sabha cleared three GST Bills removing officials' power to arrest while increasing the prosecution ceiling."
+      "explanation": "Ctrl + H opens the Replace tab directly, while Ctrl + F opens the navigation pane for searching."
     },
     {
-      "id": "6bf4a596e222",
-      "subject": "general_awareness",
-      "subtopic": "Polity - Constitutional Bodies",
-      "question": "Under which Article did the Supreme Court recently invoke its extraordinary powers to appoint a Scheduled Caste woman as a Delhi district judge?",
+      "id": "f30259a7d832",
+      "subject": "computer_tier2",
+      "subtopic": "Email and Internet Basics",
+      "question": "In an email header, what does the abbreviation 'BCC' stand for?",
       "options": [
-        "Article 32",
-        "Article 136",
-        "Article 142",
-        "Article 226"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Article 142 empowers the Supreme Court to pass any decree or order necessary for doing complete justice."
-    },
-    {
-      "id": "84c279fe1a2b",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Economy",
-      "question": "The PM Surya Ghar Muft Bijli Yojana, which recently crossed a major milestone, primarily focuses on which sector?",
-      "options": [
-        "Rooftop solar household electrification and subsidies",
-        "Wind energy production in coastal regions",
-        "Electric vehicle manufacturing incentives",
-        "Free LED bulb distribution"
-      ],
-      "correct_option_id": 0,
-      "explanation": "PM Surya Ghar covers lakhs of households with substantial subsidy payouts for rooftop solar installations."
-    },
-    {
-      "id": "2e75ca855dda",
-      "subject": "general_awareness",
-      "subtopic": "Indian Polity - Parliament",
-      "question": "What is the maximum permissible gap between two sessions of Parliament according to the Constitution of India?",
-      "options": [
-        "Three months",
-        "Four months",
-        "Six months",
-        "One year"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Article 85 states that six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session."
-    },
-    {
-      "id": "8ee480419297",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Geography/States",
-      "question": "Fisherfolk recently urged the government to develop three islands near Malpe as an 'outer port' in which coastal region?",
-      "options": [
-        "Mangaluru",
-        "Kochi",
-        "Visakhapatnam",
-        "Paradip"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Fisherfolk in Mangaluru urged the government to develop three islands near Malpe as an outer port."
-    },
-    {
-      "id": "138c2d1832f3",
-      "subject": "general_awareness",
-      "subtopic": "NCERT Science - Biology",
-      "question": "Which of the following plant hormones is primarily responsible for cell elongation and phototropism in stems?",
-      "options": [
-        "Cytokinin",
-        "Gibberellin",
-        "Auxin",
-        "Abscisic acid"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Auxins are plant hormones produced at the tip that promote cell elongation and growth away from light."
-    },
-    {
-      "id": "c45c95333fe3",
-      "subject": "general_awareness",
-      "subtopic": "Indian History & Polity",
-      "question": "The concept of 'Joint Sitting' of both Houses of Parliament in India is borrowed from the constitution of which country?",
-      "options": [
-        "USA",
-        "Britain",
-        "Australia",
-        "Canada"
-      ],
-      "correct_option_id": 2,
-      "explanation": "The provision of Joint Sitting (Article 108) and the Concurrent List are borrowed from the Australian Constitution."
-    },
-    {
-      "id": "230deb9529d6",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Economy",
-      "question": "According to RBI bulletins on inflation trends, which price pressure component has broadened across Indian states recently?",
-      "options": [
-        "Fuel inflation",
-        "Gold inflation",
-        "Food inflation",
-        "Real estate inflation"
-      ],
-      "correct_option_id": 2,
-      "explanation": "RBI highlighted that food inflation broadens as price pressures spread across various states."
-    },
-    {
-      "id": "b15061d414ce",
-      "subject": "general_awareness",
-      "subtopic": "Lok Sabha",
-      "question": "What is the maximum strength of the Lok Sabha as provided by the Constitution of India?",
-      "options": [
-        "545 members",
-        "550 members",
-        "552 members",
-        "560 members"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Max strength is 552 (530 from States, 20 from UTs, 2 Anglo-Indians, though Anglo-Indian nomination was discontinued)."
-    },
-    {
-      "id": "03d108206209",
-      "subject": "general_awareness",
-      "subtopic": "Bills and Parliament",
-      "question": "Which of the following bills can be introduced only in the Lok Sabha and not in the Rajya Sabha?",
-      "options": [
-        "Constitutional Amendment Bill",
-        "Ordinary Bill",
-        "Money Bill",
-        "Financial Bill Type-II"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Under Article 110, a Money Bill can only be introduced in the Lok Sabha on the recommendation of the President."
-    },
-    {
-      "id": "a1010b5a7da8",
-      "subject": "general_awareness",
-      "subtopic": "Rajya Sabha",
-      "question": "Who is the ex-officio Chairman of the Rajya Sabha?",
-      "options": [
-        "The President of India",
-        "The Vice-President of India",
-        "The Prime Minister of India",
-        "The Speaker of Lok Sabha"
+        "Bulk Carbon Copy",
+        "Blind Carbon Copy",
+        "Basic Computer Communication",
+        "Binary Carbon Code"
       ],
       "correct_option_id": 1,
-      "explanation": "Article 64 states that the Vice-President of India shall be the ex-officio Chairman of the Council of States (Rajya Sabha)."
+      "explanation": "BCC stands for Blind Carbon Copy; recipients in this field are invisible to other email recipients."
     },
     {
-      "id": "ea304344d8b7",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Economy",
-      "question": "Recently, the Lok Sabha cleared three Goods and Services Tax (GST) Bills which focus on doing which of the following?",
+      "id": "5da93a15dff6",
+      "subject": "computer_tier2",
+      "subtopic": "CPU and Memory",
+      "question": "Which storage device uses integrated circuit assemblies to store data persistently, typically using flash memory?",
       "options": [
-        "Increasing tax slabs up to 40%",
-        "Removing officials' power to arrest and increasing prosecution ceiling",
-        "Abolishing GST on all food items",
-        "Making GST voluntary for small businesses"
-      ],
-      "correct_option_id": 1,
-      "explanation": "The cleared GST Bills remove officials' power to arrest and increase the prosecution threshold to ease compliance."
-    },
-    {
-      "id": "c42edc722a91",
-      "subject": "general_awareness",
-      "subtopic": "Supreme Court Powers",
-      "question": "Under which Article of the Constitution did the Supreme Court recently invoke its extraordinary powers to appoint a Scheduled Caste woman as a Delhi district judge?",
-      "options": [
-        "Article 32",
-        "Article 136",
-        "Article 142",
-        "Article 226"
+        "Hard Disk Drive (HDD)",
+        "Compact Disc (CD)",
+        "Solid State Drive (SSD)",
+        "Floppy Disk"
       ],
       "correct_option_id": 2,
-      "explanation": "Article 142 empowers the Supreme Court to pass any decree or order necessary for doing complete justice in any pending case."
+      "explanation": "SSDs use flash memory instead of spinning magnetic disks, offering much faster read/write speeds than HDDs."
     },
     {
-      "id": "e976e6ff2c6f",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "He said to me, 'I am reading a book now.'",
+      "id": "26ce9fd2c1c3",
+      "subject": "computer_tier2",
+      "subtopic": "Networking and Protocols",
+      "question": "Which protocol is primarily used for securely transmitting web pages over the internet?",
       "options": [
-        "He told me that he was reading a book then.",
-        "He told me that he is reading a book now.",
-        "He told me that I was reading a book then.",
-        "He told me that he had been reading a book then."
-      ],
-      "correct_option_id": 0,
-      "explanation": "Present continuous changes to past continuous ('am reading' to 'was reading') and 'now' changes to 'then'."
-    },
-    {
-      "id": "d1efa82c188e",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "She said, 'The earth revolves round the sun.'",
-      "options": [
-        "She said that the earth revolved round the sun.",
-        "She said that the earth revolves round the sun.",
-        "She said that the earth had revolved round the sun.",
-        "She says that the earth revolves round the sun."
-      ],
-      "correct_option_id": 1,
-      "explanation": "Universal truths do not change their tense in indirect speech."
-    },
-    {
-      "id": "bebed1efdecc",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "Rahul says, 'I will pass the exam.'",
-      "options": [
-        "Rahul said that he would pass the exam.",
-        "Rahul says that he will pass the exam.",
-        "Rahul says that he would pass the exam.",
-        "Rahul said that he will pass the exam."
-      ],
-      "correct_option_id": 1,
-      "explanation": "If the reporting verb is in the present tense ('says'), the tense inside the reported speech does not change."
-    },
-    {
-      "id": "5cfb620a427a",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "Teacher said to us, 'Honesty is the best policy.'",
-      "options": [
-        "Teacher told us that honesty was the best policy.",
-        "Teacher told us that honesty is the best policy.",
-        "Teacher said us that honesty is the best policy.",
-        "Teacher told that honesty is the best policy."
-      ],
-      "correct_option_id": 1,
-      "explanation": "Habitual facts and proverbs remain unchanged in tense."
-    },
-    {
-      "id": "ec2e854ad366",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "Mary said, 'I have finished my work.'",
-      "options": [
-        "Mary said that she had finished her work.",
-        "Mary said that she has finished her work.",
-        "Mary said that I had finished my work.",
-        "Mary said that she finished her work."
-      ],
-      "correct_option_id": 0,
-      "explanation": "Present perfect ('have finished') changes to past perfect ('had finished'), and pronouns change accordingly."
-    },
-    {
-      "id": "0037f9a8509c",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "He said to her, 'I met your brother yesterday.'",
-      "options": [
-        "He told her that he met her brother yesterday.",
-        "He told her that he had met her brother the previous day.",
-        "He told her that he has met her brother the previous day.",
-        "He told her that he had met your brother yesterday."
-      ],
-      "correct_option_id": 1,
-      "explanation": "Simple past changes to past perfect ('had met') and 'yesterday' changes to 'the previous day'."
-    },
-    {
-      "id": "d07e05da6f68",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "John said, 'I can swim across this river.'",
-      "options": [
-        "John said that he can swim across this river.",
-        "John said that he could swim across this river.",
-        "John said that he could swim across that river.",
-        "John said that he can swim across that river."
+        "HTTP",
+        "FTP",
+        "HTTPS",
+        "SMTP"
       ],
       "correct_option_id": 2,
-      "explanation": "Modal 'can' changes to 'could' and near-indicator 'this' changes to 'that'."
+      "explanation": "HTTPS (HyperText Transfer Protocol Secure) encrypts web traffic using SSL/TLS protocols for secure communication."
     },
     {
-      "id": "d5b861f193c9",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "The boy said, 'I am happy today.'",
+      "id": "45114cda5b7b",
+      "subject": "computer_tier2",
+      "subtopic": "Cyber Security",
+      "question": "What type of malware explicitly encrypts a user's files and demands payment in exchange for the decryption key?",
       "options": [
-        "The boy said that he was happy that day.",
-        "The boy said that he is happy today.",
-        "The boy said that he was happy today.",
-        "The boy said that he had been happy that day."
-      ],
-      "correct_option_id": 0,
-      "explanation": "Present tense 'am' changes to past 'was' and 'today' changes to 'that day'."
-    },
-    {
-      "id": "bfbfb0e83529",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "She told me, 'I will help you tomorrow.'",
-      "options": [
-        "She told me that she will help me tomorrow.",
-        "She told me that she would help me the next day.",
-        "She told me that she would help you the next day.",
-        "She told me that I would help her the next day."
-      ],
-      "correct_option_id": 1,
-      "explanation": "'Will' changes to 'would', 'you' changes to 'me', and 'tomorrow' changes to 'the next day'."
-    },
-    {
-      "id": "d9192d9e86e2",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "Father said to me, 'You must finish this task.'",
-      "options": [
-        "Father told me that I must finish that task.",
-        "Father told me that you must finish this task.",
-        "Father told me that I had to finish this task.",
-        "Father told me that he must finish that task."
-      ],
-      "correct_option_id": 0,
-      "explanation": "In narration, 'must' often remains unchanged when expressing permanent obligation, and 'this' changes to 'that'."
-    },
-    {
-      "id": "5d7f27bbaa61",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "He said to me, \"I am reading a very interesting novel today.\"",
-      "options": [
-        "He told me that he is reading a very interesting novel today.",
-        "He told me that he was reading a very interesting novel that day.",
-        "He told me that I was reading a very interesting novel that day.",
-        "He said to me that he had been reading a very interesting novel today."
-      ],
-      "correct_option_id": 1,
-      "explanation": "Change present continuous to past continuous ('am reading' to 'was reading') and 'today' to 'that day'."
-    },
-    {
-      "id": "b42b0717cebe",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "The teacher said, \"Earth revolves around the Sun.\"",
-      "options": [
-        "The teacher said that Earth revolved around the Sun.",
-        "The teacher told that Earth had revolved around the Sun.",
-        "The teacher said that Earth revolves around the Sun.",
-        "The teacher asked if Earth revolves around the Sun."
+        "Adware",
+        "Trojan Horse",
+        "Ransomware",
+        "Rootkit"
       ],
       "correct_option_id": 2,
-      "explanation": "Universal truths do not change their tense in indirect speech. Hence, 'revolves' remains unchanged."
+      "explanation": "Ransomware locks or encrypts data systems and holds them hostage until a financial ransom is paid."
     },
     {
-      "id": "eddc056e3d2d",
-      "subject": "quant_maths",
-      "subtopic": "Algebra",
-      "question": "If x + 1/x = 12, what is the value of x³ + 1/x³?",
+      "id": "babe434fb908",
+      "subject": "computer_tier2",
+      "subtopic": "MS Excel Formulas",
+      "question": "Which symbol must prefix every formula or function entered into an MS Excel cell?",
       "options": [
-        "1697",
-        "1707",
-        "1687",
-        "1692"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Formula: x³ + 1/x³ = k³ - 3k = 12³ - 3(12) = 1692."
-    },
-    {
-      "id": "96fbe9588552",
-      "subject": "quant_maths",
-      "subtopic": "Trigonometry",
-      "question": "If sec θ + tan θ = 4, what is the value of sec θ - tan θ?",
-      "options": [
-        "4",
-        "1/4",
-        "2",
-        "1/2"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Identity: sec²θ - tan²θ = 1, so (sec θ - tan θ) = 1/4."
-    },
-    {
-      "id": "5469921c0f42",
-      "subject": "quant_maths",
-      "subtopic": "Mensuration",
-      "question": "Find the curved surface area of a right circular cylinder of radius 7 cm and height 20 cm (π = 22/7).",
-      "options": [
-        "900 cm²",
-        "875 cm²",
-        "870 cm²",
-        "880 cm²"
-      ],
-      "correct_option_id": 3,
-      "explanation": "CSA = 2πrh = 2 × (22/7) × 7 × 20 = 880 cm²."
-    },
-    {
-      "id": "066a68fb765c",
-      "subject": "quant_maths",
-      "subtopic": "Profit & Loss",
-      "question": "An article bought for ₹600 is sold at a profit of 10%. What is its selling price?",
-      "options": [
-        "₹640",
-        "₹680",
-        "₹660",
-        "₹670"
+        "@",
+        "#",
+        "=",
+        "$"
       ],
       "correct_option_id": 2,
-      "explanation": "SP = CP × (1 + 10/100) = ₹600 × 1.1 = ₹660."
-    },
-    {
-      "id": "80c472c84667",
-      "subject": "quant_maths",
-      "subtopic": "SI & CI",
-      "question": "Find the difference between CI and SI on ₹2500 at 10% p.a. for 2 years.",
-      "options": [
-        "₹22",
-        "₹29",
-        "₹25",
-        "₹27"
-      ],
-      "correct_option_id": 2,
-      "explanation": "2-year diff = P × (R/100)² = 2500 × (10/100)² = ₹25."
-    },
-    {
-      "id": "07e1b117871a",
-      "subject": "quant_maths",
-      "subtopic": "Time & Work",
-      "question": "A can finish a work in 12 days and B in 12 days. Working together, in how many days will they finish it?",
-      "options": [
-        "4 days",
-        "6 days",
-        "8 days",
-        "16 days"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Shortcut: (A×B)/(A+B) = (12×12)/(12+12) = 6 days."
-    },
-    {
-      "id": "df115832620f",
-      "subject": "quant_maths",
-      "subtopic": "Geometry",
-      "question": "In the shown right triangle ABC (∠B = 90°), AB = 40 cm and BC = 42 cm. Find AC.",
-      "options": [
-        "43 cm",
-        "73 cm",
-        "58 cm",
-        "48 cm"
-      ],
-      "correct_option_id": 2,
-      "explanation": "By Pythagoras: AC = √(40² + 42²) = √(3364) = 58 cm."
-    },
-    {
-      "id": "0d5fe5121bc0",
-      "subject": "quant_maths",
-      "subtopic": "Algebra",
-      "question": "If x + 1/x = 6, what is the value of x² + 1/x²?",
-      "options": [
-        "34",
-        "31",
-        "32",
-        "24"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Formula: x² + 1/x² = k² - 2 = 6² - 2 = 34."
-    },
-    {
-      "id": "9accc48c9109",
-      "subject": "quant_maths",
-      "subtopic": "Mensuration",
-      "question": "Find the curved surface area of a right circular cylinder of radius 14 cm and height 10 cm (π = 22/7).",
-      "options": [
-        "885 cm²",
-        "875 cm²",
-        "880 cm²",
-        "870 cm²"
-      ],
-      "correct_option_id": 2,
-      "explanation": "CSA = 2πrh = 2 × (22/7) × 14 × 10 = 880 cm²."
-    },
-    {
-      "id": "e551883c2117",
-      "subject": "quant_maths",
-      "subtopic": "Profit & Loss",
-      "question": "An article bought for ₹800 is sold at a profit of 10%. What is its selling price?",
-      "options": [
-        "₹880",
-        "₹860",
-        "₹890",
-        "₹885"
-      ],
-      "correct_option_id": 0,
-      "explanation": "SP = CP × (1 + 10/100) = ₹800 × 1.1 = ₹880."
-    },
-    {
-      "id": "f33d3aaebc36",
-      "subject": "quant_maths",
-      "subtopic": "Simple Interest",
-      "question": "A sum of money becomes 3 times itself in 8 years at simple interest. Find the rate of interest per annum.",
-      "options": [
-        "20%",
-        "25%",
-        "30%",
-        "35%"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Formula: R = ((n - 1) * 100) / T. Here n = 3, T = 8. R = (2 * 100) / 8 = 25%."
-    },
-    {
-      "id": "0143a03b68e9",
-      "subject": "quant_maths",
-      "subtopic": "Simple Interest",
-      "question": "In how many years will a sum of money double itself at 12.5% per annum simple interest?",
-      "options": [
-        "6 years",
-        "7 years",
-        "8 years",
-        "10 years"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Formula: T = ((n - 1) * 100) / R. Here n = 2, R = 12.5. T = 100 / 12.5 = 8 years."
-    },
-    {
-      "id": "6c4e945d086d",
-      "subject": "quant_maths",
-      "subtopic": "Principal Calculation",
-      "question": "Find the principal amount that yields an annual simple interest of Rs. 240 at 8% per annum in 2 years.",
-      "options": [
-        "Rs. 1200",
-        "Rs. 1500",
-        "Rs. 1800",
-        "Rs. 2000"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Principal P = (SI * 100) / (R * T) = (240 * 100) / (8 * 2) = 24000 / 16 = Rs. 1500."
-    },
-    {
-      "id": "4cd27e7a26fd",
-      "subject": "quant_maths",
-      "subtopic": "Rate Calculation",
-      "question": "What is the rate of simple interest if the interest on Rs. 4000 for 3 years is Rs. 960?",
-      "options": [
-        "6%",
-        "7%",
-        "8%",
-        "9%"
-      ],
-      "correct_option_id": 2,
-      "explanation": "R = (SI * 100) / (P * T) = (960 * 100) / (4000 * 3) = 96000 / 12000 = 8%."
-    },
-    {
-      "id": "082af3cfcc92",
-      "subject": "quant_maths",
-      "subtopic": "Simple Interest Amount",
-      "question": "Calculate the simple interest on Rs. 6250 at 14% per annum for a period of 73 days.",
-      "options": [
-        "Rs. 175",
-        "Rs. 210",
-        "Rs. 245",
-        "Rs. 150"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Time T = 73 / 365 = 1/5 years. SI = (6250 * 14 * 1) / (100 * 5) = 87500 / 500 = Rs. 175."
-    },
-    {
-      "id": "8c39c4abb9a5",
-      "subject": "quant_maths",
-      "subtopic": "Multiple Sums",
-      "question": "A sum amounts to Rs. 944 in 3 years at a certain rate of simple interest. If the interest rate is increased by 3% per annum, what will the new amount be?",
-      "options": [
-        "Rs. 1000",
-        "Rs. 1016",
-        "Rs. 1024",
-        "Rs. 1030"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Extra interest = P * (3 * 3) / 100. Wait, extra interest for 3 years at 3% = 9% of P. Let's use standard amount: Extra = 944 + (P * 9)/100. Actually, let's pick easier numbers: 3% on 3 years = 9…"
-    },
-    {
-      "id": "a81624189fed",
-      "subject": "quant_maths",
-      "subtopic": "Time Calculation",
-      "question": "A sum of Rs. 5000 amounts to Rs. 6500 in certain years at 10% per annum simple interest. Find the time period.",
-      "options": [
-        "2 years",
-        "2.5 years",
-        "3 years",
-        "3.5 years"
-      ],
-      "correct_option_id": 2,
-      "explanation": "SI = 6500 - 5000 = 1500. T = (SI * 100) / (P * R) = (1500 * 100) / (5000 * 10) = 150000 / 50000 = 3 years."
-    },
-    {
-      "id": "530ab624517a",
-      "subject": "quant_maths",
-      "subtopic": "Simple Interest Growth",
-      "question": "If a sum becomes 4 times in 15 years at simple interest, in how many years will it become 7 times?",
-      "options": [
-        "25 years",
-        "30 years",
-        "35 years",
-        "40 years"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Formula: (T1 / T2) = (n1 - 1) / (n2 - 1) => 15 / T2 = (4 - 1) / (7 - 1) => 15 / T2 = 3 / 6 => T2 = 30 years."
-    },
-    {
-      "id": "d94410335443",
-      "subject": "quant_maths",
-      "subtopic": "Rate & Time Equal",
-      "question": "The simple interest on a certain sum is 16/25 of the principal. Find the rate percent if the rate per annum is equal to the time in years.",
-      "options": [
-        "5%",
-        "6%",
-        "7%",
-        "8%"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Let P = 100, SI = 64. R = T = x. (100 * x * x) / 100 = 64 => x^2 = 64 => x = 8%."
-    },
-    {
-      "id": "485fca52c9c0",
-      "subject": "quant_maths",
-      "subtopic": "Varying Rates of Interest",
-      "question": "A man lent out Rs. 8000 at simple interest: first 2 years at 6% p.a., next 3 years at 8% p.a., and the period beyond 5 years at 10% p.a. Find total interest at the end of 7 years.",
-      "options": [
-        "Rs. 4320",
-        "Rs. 4480",
-        "Rs. 4640",
-        "Rs. 4800"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Total interest % = (2*6) + (3*8) + (2*10) = 12 + 24 + 20 = 56%. SI = 8000 * 56 / 100 = Rs. 4480."
+      "explanation": "Excel recognizes an entry as a formula only when it begins with the equal sign (=)."
     }
   ]
 }
