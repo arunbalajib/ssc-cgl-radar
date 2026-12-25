@@ -1,355 +1,383 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "questions": [
     {
-      "id": "e70418310217",
-      "subject": "quant_maths",
-      "subtopic": "Algebra",
-      "question": "If x + 1/x = 4, what is the value of x³ + 1/x³?",
+      "id": "a021930a702e",
+      "subject": "general_awareness",
+      "subtopic": "Lok Sabha & Parliament",
+      "question": "Which Article of the Indian Constitution outlines the composition of the Council of States (Rajya Sabha)?",
       "options": [
-        "47",
-        "62",
-        "52",
-        "42"
+        "Article 79",
+        "Article 80",
+        "Article 81",
+        "Article 85"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Trick: 'SIR' - Parliament is Article 79, Rajya Sabha is Article 80, and Lok Sabha is Article 81."
+    },
+    {
+      "id": "911f5091d46a",
+      "subject": "general_awareness",
+      "subtopic": "Parliamentary Bills",
+      "question": "A Money Bill as defined under Article 110 can be introduced in which of the following?",
+      "options": [
+        "Only in Lok Sabha",
+        "Only in Rajya Sabha",
+        "Either House of Parliament",
+        "Joint sitting of both Houses"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Money Bills originate only in the Lok Sabha on the recommendation of the President."
+    },
+    {
+      "id": "9dab14f97737",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Economy",
+      "question": "As per recent reports regarding the GST Bills cleared by the Lok Sabha, what is the primary objective concerning officials' powers?",
+      "options": [
+        "Increasing tax slab rates",
+        "Removing officials' power to arrest and increasing prosecution ceiling",
+        "Abolishing GST council entirely",
+        "Making all states collect GST individually"
+      ],
+      "correct_option_id": 1,
+      "explanation": "The Lok Sabha cleared three GST Bills removing officials' power to arrest while increasing the prosecution ceiling."
+    },
+    {
+      "id": "6bf4a596e222",
+      "subject": "general_awareness",
+      "subtopic": "Polity - Constitutional Bodies",
+      "question": "Under which Article did the Supreme Court recently invoke its extraordinary powers to appoint a Scheduled Caste woman as a Delhi district judge?",
+      "options": [
+        "Article 32",
+        "Article 136",
+        "Article 142",
+        "Article 226"
       ],
       "correct_option_id": 2,
-      "explanation": "Formula: x³ + 1/x³ = k³ - 3k = 4³ - 3(4) = 52."
+      "explanation": "Article 142 empowers the Supreme Court to pass any decree or order necessary for doing complete justice."
     },
     {
-      "id": "dcd24b9effc2",
-      "subject": "quant_maths",
-      "subtopic": "Trigonometry",
-      "question": "If sin θ = 3/5 (0° < θ < 90°), find tan θ + sec θ.",
+      "id": "84c279fe1a2b",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Economy",
+      "question": "The PM Surya Ghar Muft Bijli Yojana, which recently crossed a major milestone, primarily focuses on which sector?",
       "options": [
-        "2",
-        "3/2",
-        "5/3",
-        "1"
+        "Rooftop solar household electrification and subsidies",
+        "Wind energy production in coastal regions",
+        "Electric vehicle manufacturing incentives",
+        "Free LED bulb distribution"
       ],
       "correct_option_id": 0,
-      "explanation": "cos θ = 4/5, tan θ = 3/4, sec θ = 5/4. Sum = 8/4 = 2."
+      "explanation": "PM Surya Ghar covers lakhs of households with substantial subsidy payouts for rooftop solar installations."
     },
     {
-      "id": "1b07c5e89fd2",
-      "subject": "quant_maths",
-      "subtopic": "Profit and Loss",
-      "question": "A shopkeeper sells an article at a loss of 10%. If he had sold it for Rs. 200 more, he would have made a profit of 10%. Find the cost price of the article.",
+      "id": "2e75ca855dda",
+      "subject": "general_awareness",
+      "subtopic": "Indian Polity - Parliament",
+      "question": "What is the maximum permissible gap between two sessions of Parliament according to the Constitution of India?",
       "options": [
-        "Rs. 800",
-        "Rs. 900",
-        "Rs. 1000",
-        "Rs. 1200"
+        "Three months",
+        "Four months",
+        "Six months",
+        "One year"
       ],
       "correct_option_id": 2,
-      "explanation": "Difference in % = 10% - (-10%) = 20%. 20% of CP = 200 => CP = (200 / 20) * 100 = Rs. 1000."
+      "explanation": "Article 85 states that six months shall not intervene between its last sitting in one session and the date appointed for its first sitting in the next session."
     },
     {
-      "id": "0440f72009a0",
-      "subject": "quant_maths",
-      "subtopic": "Marked Price and Discount",
-      "question": "The marked price of an article is Rs. 800. A shopkeeper allows a successive discount of 20% and 10% and still makes a profit of 20%. Find the cost price of the article.",
+      "id": "8ee480419297",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Geography/States",
+      "question": "Fisherfolk recently urged the government to develop three islands near Malpe as an 'outer port' in which coastal region?",
       "options": [
-        "Rs. 450",
-        "Rs. 480",
-        "Rs. 500",
-        "Rs. 520"
-      ],
-      "correct_option_id": 1,
-      "explanation": "SP = 800 * 0.8 * 0.9 = Rs. 576. Since profit is 20%, CP = SP / 1.2 = 576 / 1.2 = Rs. 480."
-    },
-    {
-      "id": "a847b5849ac8",
-      "subject": "quant_maths",
-      "subtopic": "Percentage Profit/Loss",
-      "question": "If the cost price of 15 articles is equal to the selling price of 12 articles, find the profit percentage.",
-      "options": [
-        "20%",
-        "25%",
-        "30%",
-        "33.33%"
-      ],
-      "correct_option_id": 1,
-      "explanation": "CP * 15 = SP * 12 => CP/SP = 12/15 = 4/5. Profit = (5 - 4)/4 * 100 = 25%."
-    },
-    {
-      "id": "35c6e97409f0",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "14",
-        "10",
-        "8",
-        "12"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 2) + 4 = 12."
-    },
-    {
-      "id": "d1be386f0df7",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 4?",
-      "options": [
-        "1",
-        "6",
-        "2",
-        "5"
+        "Mangaluru",
+        "Kochi",
+        "Visakhapatnam",
+        "Paradip"
       ],
       "correct_option_id": 0,
-      "explanation": "Common face 4 is at the same top position: 6↔3, 5↔2, so 4↔1. Opposite of 4 is 1."
+      "explanation": "Fisherfolk in Mangaluru urged the government to develop three islands near Malpe as an outer port."
     },
     {
-      "id": "00e3b0ee5384",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "id": "138c2d1832f3",
+      "subject": "general_awareness",
+      "subtopic": "NCERT Science - Biology",
+      "question": "Which of the following plant hormones is primarily responsible for cell elongation and phototropism in stems?",
       "options": [
-        "19",
-        "21",
-        "14",
-        "23"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (7 × 2) + 7 = 21."
-    },
-    {
-      "id": "3a8c2586c1be",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 3?",
-      "options": [
-        "1",
-        "4",
-        "6",
-        "2"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Common face 5 is at the same top position: 3↔2, 4↔1, so 5↔6. Opposite of 3 is 2."
-    },
-    {
-      "id": "86d8f0edb32e",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "18",
-        "20",
-        "16",
-        "22"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 4) + 4 = 20."
-    },
-    {
-      "id": "0c4a6aecf19e",
-      "subject": "quant_maths",
-      "subtopic": "Trigonometry",
-      "question": "What is the value of sin²35° + sin²55° + cos²60°?",
-      "options": [
-        "1",
-        "3/4",
-        "5/4",
-        "3/2"
+        "Cytokinin",
+        "Gibberellin",
+        "Auxin",
+        "Abscisic acid"
       ],
       "correct_option_id": 2,
-      "explanation": "sin²35° + cos²35° = 1. Adding cos²60° = 1/4 gives 5/4."
+      "explanation": "Auxins are plant hormones produced at the tip that promote cell elongation and growth away from light."
     },
     {
-      "id": "b18591202b54",
-      "subject": "quant_maths",
-      "subtopic": "Mensuration",
-      "question": "Find the curved surface area of a right circular cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+      "id": "c45c95333fe3",
+      "subject": "general_awareness",
+      "subtopic": "Indian History & Polity",
+      "question": "The concept of 'Joint Sitting' of both Houses of Parliament in India is borrowed from the constitution of which country?",
       "options": [
-        "440 cm²",
-        "420 cm²",
-        "450 cm²",
-        "430 cm²"
-      ],
-      "correct_option_id": 0,
-      "explanation": "CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 cm²."
-    },
-    {
-      "id": "eb73af9e9f6e",
-      "subject": "quant_maths",
-      "subtopic": "Profit and Loss",
-      "question": "A shopkeeper marks an article 40% above its cost price and gives a discount of 20% on the marked price. If he makes a profit of Rs. 96 on selling the article, find the cost price of the article.",
-      "options": [
-        "Rs. 400",
-        "Rs. 600",
-        "Rs. 800",
-        "Rs. 1000"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Net profit % = 40 - 20 - (40*20)/100 = 12%. Given 12% of CP = 96, so CP = (96/12)*100 = Rs. 600."
-    },
-    {
-      "id": "3826e0e9410c",
-      "subject": "quant_maths",
-      "subtopic": "Marked Price and Discount",
-      "question": "An article is listed at Rs. 800. A customer buys it for Rs. 576 after two successive discounts. If the first discount is 20%, what is the percentage of the second discount?",
-      "options": [
-        "10%",
-        "12%",
-        "15%",
-        "20%"
-      ],
-      "correct_option_id": 0,
-      "explanation": "After 1st discount, price = 800 * 0.80 = Rs. 640. Let 2nd discount be x%. 640 * (1 - x/100) = 576 => 1 - x/100 = 576/640 = 0.9, so x = 10%."
-    },
-    {
-      "id": "685ead314000",
-      "subject": "quant_maths",
-      "subtopic": "Profit, Loss & Discount",
-      "question": "By selling an item for Rs. 720, a man incurs a loss of 10%. At what price should he sell it to gain 15% profit?",
-      "options": [
-        "Rs. 840",
-        "Rs. 920",
-        "Rs. 940",
-        "Rs. 980"
-      ],
-      "correct_option_id": 1,
-      "explanation": "90% of CP = 720 => CP = 800. Required SP for 15% profit = 800 * 1.15 = Rs. 920."
-    },
-    {
-      "id": "c0536a024031",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "48",
-        "50",
-        "40",
-        "46"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 5) + 8 = 48."
-    },
-    {
-      "id": "687499bdf450",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 3?",
-      "options": [
-        "4",
-        "2",
-        "6",
-        "5"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Common face 2 is at the same top position: 3↔4, 5↔1, so 2↔6. Opposite of 3 is 4."
-    },
-    {
-      "id": "57f45810bcc0",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "20",
-        "15",
-        "18",
-        "22"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (5 × 3) + 5 = 20."
-    },
-    {
-      "id": "65228341592f",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 6?",
-      "options": [
-        "3",
-        "5",
-        "6",
-        "4"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Common face 6 is at the same top position: 4↔5, 2↔1, so 6↔3. Opposite of 6 is 3."
-    },
-    {
-      "id": "cdad8b49a549",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "18",
-        "12",
-        "16",
-        "14"
+        "USA",
+        "Britain",
+        "Australia",
+        "Canada"
       ],
       "correct_option_id": 2,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 3) + 4 = 16."
+      "explanation": "The provision of Joint Sitting (Article 108) and the Concurrent List are borrowed from the Australian Constitution."
     },
     {
-      "id": "19e41367c560",
-      "subject": "computer_tier2",
-      "subtopic": "RAM & ROM",
-      "question": "Which of the following types of computer memory is considered non-volatile and retains its data even when the power is turned off?",
+      "id": "230deb9529d6",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Economy",
+      "question": "According to RBI bulletins on inflation trends, which price pressure component has broadened across Indian states recently?",
       "options": [
-        "SRAM",
-        "DRAM",
-        "ROM",
-        "Cache Memory"
+        "Fuel inflation",
+        "Gold inflation",
+        "Food inflation",
+        "Real estate inflation"
       ],
       "correct_option_id": 2,
-      "explanation": "ROM (Read Only Memory) is non-volatile memory used to store permanent firmware instructions, unlike RAM which is volatile."
+      "explanation": "RBI highlighted that food inflation broadens as price pressures spread across various states."
     },
     {
-      "id": "c9acb64f14ca",
-      "subject": "computer_tier2",
-      "subtopic": "SRAM & DRAM",
-      "question": "Which memory type uses a single transistor and a capacitor per memory cell, requiring constant refreshing to retain data?",
+      "id": "b15061d414ce",
+      "subject": "general_awareness",
+      "subtopic": "Lok Sabha",
+      "question": "What is the maximum strength of the Lok Sabha as provided by the Constitution of India?",
       "options": [
-        "SRAM",
-        "DRAM",
-        "Registers",
-        "EEPROM"
+        "545 members",
+        "550 members",
+        "552 members",
+        "560 members"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Max strength is 552 (530 from States, 20 from UTs, 2 Anglo-Indians, though Anglo-Indian nomination was discontinued)."
+    },
+    {
+      "id": "03d108206209",
+      "subject": "general_awareness",
+      "subtopic": "Bills and Parliament",
+      "question": "Which of the following bills can be introduced only in the Lok Sabha and not in the Rajya Sabha?",
+      "options": [
+        "Constitutional Amendment Bill",
+        "Ordinary Bill",
+        "Money Bill",
+        "Financial Bill Type-II"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Under Article 110, a Money Bill can only be introduced in the Lok Sabha on the recommendation of the President."
+    },
+    {
+      "id": "a1010b5a7da8",
+      "subject": "general_awareness",
+      "subtopic": "Rajya Sabha",
+      "question": "Who is the ex-officio Chairman of the Rajya Sabha?",
+      "options": [
+        "The President of India",
+        "The Vice-President of India",
+        "The Prime Minister of India",
+        "The Speaker of Lok Sabha"
       ],
       "correct_option_id": 1,
-      "explanation": "DRAM (Dynamic RAM) uses a capacitor and transistor per bit and needs periodic recharging to prevent data loss."
+      "explanation": "Article 64 states that the Vice-President of India shall be the ex-officio Chairman of the Council of States (Rajya Sabha)."
     },
     {
-      "id": "cfff163f3073",
-      "subject": "computer_tier2",
-      "subtopic": "Cache Memory",
-      "question": "Where is cache memory typically placed to bridge the speed gap between the CPU and main memory?",
+      "id": "ea304344d8b7",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Economy",
+      "question": "Recently, the Lok Sabha cleared three Goods and Services Tax (GST) Bills which focus on doing which of the following?",
       "options": [
-        "Between hard disk and RAM",
-        "Inside or close to the CPU core",
-        "Between monitor and CPU",
-        "Inside the secondary storage device"
+        "Increasing tax slabs up to 40%",
+        "Removing officials' power to arrest and increasing prosecution ceiling",
+        "Abolishing GST on all food items",
+        "Making GST voluntary for small businesses"
       ],
       "correct_option_id": 1,
-      "explanation": "Cache memory is extremely fast memory located on or very close to the CPU chip to speed up data access."
+      "explanation": "The cleared GST Bills remove officials' power to arrest and increase the prosecution threshold to ease compliance."
     },
     {
-      "id": "2a9a993cd846",
-      "subject": "computer_tier2",
-      "subtopic": "Virtual Memory",
-      "question": "What is the primary purpose of virtual memory in a computer system?",
+      "id": "c42edc722a91",
+      "subject": "general_awareness",
+      "subtopic": "Supreme Court Powers",
+      "question": "Under which Article of the Constitution did the Supreme Court recently invoke its extraordinary powers to appoint a Scheduled Caste woman as a Delhi district judge?",
       "options": [
-        "To increase permanent storage capacity",
-        "To allow execution of processes larger than physical RAM",
-        "To speed up the internet connection",
-        "To cool down the processor"
+        "Article 32",
+        "Article 136",
+        "Article 142",
+        "Article 226"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Article 142 empowers the Supreme Court to pass any decree or order necessary for doing complete justice in any pending case."
+    },
+    {
+      "id": "e976e6ff2c6f",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "He said to me, 'I am reading a book now.'",
+      "options": [
+        "He told me that he was reading a book then.",
+        "He told me that he is reading a book now.",
+        "He told me that I was reading a book then.",
+        "He told me that he had been reading a book then."
+      ],
+      "correct_option_id": 0,
+      "explanation": "Present continuous changes to past continuous ('am reading' to 'was reading') and 'now' changes to 'then'."
+    },
+    {
+      "id": "d1efa82c188e",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "She said, 'The earth revolves round the sun.'",
+      "options": [
+        "She said that the earth revolved round the sun.",
+        "She said that the earth revolves round the sun.",
+        "She said that the earth had revolved round the sun.",
+        "She says that the earth revolves round the sun."
       ],
       "correct_option_id": 1,
-      "explanation": "Virtual memory uses secondary storage as an extension of RAM, enabling running of programs larger than available physical RAM."
+      "explanation": "Universal truths do not change their tense in indirect speech."
     },
     {
-      "id": "e1b4934438c1",
-      "subject": "computer_tier2",
-      "subtopic": "Memory Hierarchy",
-      "question": "Which memory in the standard computer memory hierarchy has the shortest access time?",
+      "id": "bebed1efdecc",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "Rahul says, 'I will pass the exam.'",
       "options": [
-        "Cache memory",
-        "Magnetic tape",
-        "Main memory (RAM)",
-        "CPU Registers"
+        "Rahul said that he would pass the exam.",
+        "Rahul says that he will pass the exam.",
+        "Rahul says that he would pass the exam.",
+        "Rahul said that he will pass the exam."
       ],
-      "correct_option_id": 3,
-      "explanation": "CPU registers are at the top of the memory hierarchy, offering the fastest access time and smallest capacity."
+      "correct_option_id": 1,
+      "explanation": "If the reporting verb is in the present tense ('says'), the tense inside the reported speech does not change."
+    },
+    {
+      "id": "5cfb620a427a",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "Teacher said to us, 'Honesty is the best policy.'",
+      "options": [
+        "Teacher told us that honesty was the best policy.",
+        "Teacher told us that honesty is the best policy.",
+        "Teacher said us that honesty is the best policy.",
+        "Teacher told that honesty is the best policy."
+      ],
+      "correct_option_id": 1,
+      "explanation": "Habitual facts and proverbs remain unchanged in tense."
+    },
+    {
+      "id": "ec2e854ad366",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "Mary said, 'I have finished my work.'",
+      "options": [
+        "Mary said that she had finished her work.",
+        "Mary said that she has finished her work.",
+        "Mary said that I had finished my work.",
+        "Mary said that she finished her work."
+      ],
+      "correct_option_id": 0,
+      "explanation": "Present perfect ('have finished') changes to past perfect ('had finished'), and pronouns change accordingly."
+    },
+    {
+      "id": "0037f9a8509c",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "He said to her, 'I met your brother yesterday.'",
+      "options": [
+        "He told her that he met her brother yesterday.",
+        "He told her that he had met her brother the previous day.",
+        "He told her that he has met her brother the previous day.",
+        "He told her that he had met your brother yesterday."
+      ],
+      "correct_option_id": 1,
+      "explanation": "Simple past changes to past perfect ('had met') and 'yesterday' changes to 'the previous day'."
+    },
+    {
+      "id": "d07e05da6f68",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "John said, 'I can swim across this river.'",
+      "options": [
+        "John said that he can swim across this river.",
+        "John said that he could swim across this river.",
+        "John said that he could swim across that river.",
+        "John said that he can swim across that river."
+      ],
+      "correct_option_id": 2,
+      "explanation": "Modal 'can' changes to 'could' and near-indicator 'this' changes to 'that'."
+    },
+    {
+      "id": "d5b861f193c9",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "The boy said, 'I am happy today.'",
+      "options": [
+        "The boy said that he was happy that day.",
+        "The boy said that he is happy today.",
+        "The boy said that he was happy today.",
+        "The boy said that he had been happy that day."
+      ],
+      "correct_option_id": 0,
+      "explanation": "Present tense 'am' changes to past 'was' and 'today' changes to 'that day'."
+    },
+    {
+      "id": "bfbfb0e83529",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "She told me, 'I will help you tomorrow.'",
+      "options": [
+        "She told me that she will help me tomorrow.",
+        "She told me that she would help me the next day.",
+        "She told me that she would help you the next day.",
+        "She told me that I would help her the next day."
+      ],
+      "correct_option_id": 1,
+      "explanation": "'Will' changes to 'would', 'you' changes to 'me', and 'tomorrow' changes to 'the next day'."
+    },
+    {
+      "id": "d9192d9e86e2",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "Father said to me, 'You must finish this task.'",
+      "options": [
+        "Father told me that I must finish that task.",
+        "Father told me that you must finish this task.",
+        "Father told me that I had to finish this task.",
+        "Father told me that he must finish that task."
+      ],
+      "correct_option_id": 0,
+      "explanation": "In narration, 'must' often remains unchanged when expressing permanent obligation, and 'this' changes to 'that'."
+    },
+    {
+      "id": "5d7f27bbaa61",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "He said to me, \"I am reading a very interesting novel today.\"",
+      "options": [
+        "He told me that he is reading a very interesting novel today.",
+        "He told me that he was reading a very interesting novel that day.",
+        "He told me that I was reading a very interesting novel that day.",
+        "He said to me that he had been reading a very interesting novel today."
+      ],
+      "correct_option_id": 1,
+      "explanation": "Change present continuous to past continuous ('am reading' to 'was reading') and 'today' to 'that day'."
+    },
+    {
+      "id": "b42b0717cebe",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "The teacher said, \"Earth revolves around the Sun.\"",
+      "options": [
+        "The teacher said that Earth revolved around the Sun.",
+        "The teacher told that Earth had revolved around the Sun.",
+        "The teacher said that Earth revolves around the Sun.",
+        "The teacher asked if Earth revolves around the Sun."
+      ],
+      "correct_option_id": 2,
+      "explanation": "Universal truths do not change their tense in indirect speech. Hence, 'revolves' remains unchanged."
     }
   ]
 }
