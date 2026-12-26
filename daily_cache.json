@@ -1,803 +1,145 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "questions": [
     {
-      "id": "9389df9658f8",
+      "id": "0953e47cee81",
       "subject": "computer_tier2",
-      "subtopic": "CPU and Memory",
-      "question": "Which type of memory is extremely fast and acts as a buffer between the CPU and main memory?",
+      "subtopic": "CPU/Memory",
+      "question": "Which of the following memories is considered volatile and loses its data when the power is turned off?",
       "options": [
         "ROM",
+        "RAM",
+        "PROM",
+        "EEPROM"
+      ],
+      "correct_option_id": 1,
+      "explanation": "RAM (Random Access Memory) is volatile memory, whereas ROM and its variants are non-volatile."
+    },
+    {
+      "id": "59a67f97c71e",
+      "subject": "computer_tier2",
+      "subtopic": "Networking/Protocols",
+      "question": "Which network protocol is primarily used for securely transferring web pages over the internet?",
+      "options": [
+        "FTP",
+        "HTTP",
+        "HTTPS",
+        "SMTP"
+      ],
+      "correct_option_id": 2,
+      "explanation": "HTTPS (HyperText Transfer Protocol Secure) encrypts web traffic for secure communication."
+    },
+    {
+      "id": "f194963d7cfb",
+      "subject": "computer_tier2",
+      "subtopic": "MS Excel",
+      "question": "In MS Excel, which formula is used to find the highest value in a range of cells from A1 to A10?",
+      "options": [
+        "MAX(A1:A10)",
+        "HIGHEST(A1:A10)",
+        "TOP(A1:A10)",
+        "UPPER(A1:A10)"
+      ],
+      "correct_option_id": 0,
+      "explanation": "The MAX function returns the largest value in a set of numerical values."
+    },
+    {
+      "id": "9692c6b97e3f",
+      "subject": "computer_tier2",
+      "subtopic": "Cyber Security",
+      "question": "What type of malicious software disguises itself as a desirable or legitimate program to trick users into installing it?",
+      "options": [
+        "Worm",
+        "Trojan Horse",
+        "Adware",
+        "Spyware"
+      ],
+      "correct_option_id": 1,
+      "explanation": "A Trojan Horse appears useful or safe but contains hidden malicious code."
+    },
+    {
+      "id": "1fbab1a83057",
+      "subject": "computer_tier2",
+      "subtopic": "Email/Internet basics",
+      "question": "When sending an email, what does the BCC field stand for?",
+      "options": [
+        "Backup Carbon Copy",
+        "Blind Carbon Copy",
+        "Bold Computer Copy",
+        "Browser Carbon Copy"
+      ],
+      "correct_option_id": 1,
+      "explanation": "BCC stands for Blind Carbon Copy; recipients in this field are invisible to other recipients."
+    },
+    {
+      "id": "d45d9e169de7",
+      "subject": "computer_tier2",
+      "subtopic": "MS Word Shortcuts",
+      "question": "What is the standard keyboard shortcut to quickly open the Find and Replace dialog box in MS Word?",
+      "options": [
+        "Ctrl + F",
+        "Ctrl + H",
+        "Ctrl + R",
+        "Ctrl + G"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Ctrl + H opens the Replace tab directly, while Ctrl + F opens the Navigation pane for searching."
+    },
+    {
+      "id": "259a11c38c7e",
+      "subject": "computer_tier2",
+      "subtopic": "CPU/Memory",
+      "question": "Which high-speed memory is placed between the CPU and the main memory to speed up data access?",
+      "options": [
+        "Flash Memory",
         "Cache Memory",
         "Virtual Memory",
         "Secondary Memory"
       ],
       "correct_option_id": 1,
-      "explanation": "Cache memory is a high-speed semiconductor memory that helps CPU access frequently used data faster."
+      "explanation": "Cache memory stores frequently used data for rapid access by the CPU."
     },
     {
-      "id": "e8f1252e6273",
+      "id": "830523848269",
       "subject": "computer_tier2",
-      "subtopic": "Networking and Protocols",
-      "question": "What is the primary function of the Domain Name System (DNS) in computer networks?",
+      "subtopic": "Networking/Protocols",
+      "question": "Which protocol is standardly used for receiving and downloading emails from a mail server to a local client?",
       "options": [
-        "Translates IP addresses to physical MAC addresses",
-        "Converts human-readable domain names to IP addresses",
-        "Secures network traffic using encryption keys",
-        "Routes data packets across different subnetworks"
-      ],
-      "correct_option_id": 1,
-      "explanation": "DNS acts as the phonebook of the internet, resolving human-friendly URLs into machine-readable IP addresses."
-    },
-    {
-      "id": "da567dc31097",
-      "subject": "computer_tier2",
-      "subtopic": "Cyber Security",
-      "question": "Which of the following cyber attacks involves sending fraudulent emails that appear to come from a reputable source?",
-      "options": [
-        "Phishing",
-        "DDoS",
-        "Ransomware",
-        "Spyware"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Phishing uses deceptive emails and messages to steal sensitive credentials or personal information from users."
-    },
-    {
-      "id": "1ab056a7eca1",
-      "subject": "computer_tier2",
-      "subtopic": "MS Excel Formulas",
-      "question": "In MS Excel, which function is used to return the largest value in a set of numerical data?",
-      "options": [
-        "MIN",
-        "COUNT",
-        "MAX",
-        "SUM"
-      ],
-      "correct_option_id": 2,
-      "explanation": "The MAX function evaluates a range of cells and returns the maximum numerical value present."
-    },
-    {
-      "id": "841aa1490ce1",
-      "subject": "computer_tier2",
-      "subtopic": "MS Word Shortcuts",
-      "question": "Which keyboard shortcut is universally used in MS Word to open the Find and Replace dialog box?",
-      "options": [
-        "Ctrl + F",
-        "Ctrl + H",
-        "Ctrl + G",
-        "Ctrl + R"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Ctrl + H opens the Replace tab directly, while Ctrl + F opens the navigation pane for searching."
-    },
-    {
-      "id": "f30259a7d832",
-      "subject": "computer_tier2",
-      "subtopic": "Email and Internet Basics",
-      "question": "In an email header, what does the abbreviation 'BCC' stand for?",
-      "options": [
-        "Bulk Carbon Copy",
-        "Blind Carbon Copy",
-        "Basic Computer Communication",
-        "Binary Carbon Code"
-      ],
-      "correct_option_id": 1,
-      "explanation": "BCC stands for Blind Carbon Copy; recipients in this field are invisible to other email recipients."
-    },
-    {
-      "id": "5da93a15dff6",
-      "subject": "computer_tier2",
-      "subtopic": "CPU and Memory",
-      "question": "Which storage device uses integrated circuit assemblies to store data persistently, typically using flash memory?",
-      "options": [
-        "Hard Disk Drive (HDD)",
-        "Compact Disc (CD)",
-        "Solid State Drive (SSD)",
-        "Floppy Disk"
-      ],
-      "correct_option_id": 2,
-      "explanation": "SSDs use flash memory instead of spinning magnetic disks, offering much faster read/write speeds than HDDs."
-    },
-    {
-      "id": "26ce9fd2c1c3",
-      "subject": "computer_tier2",
-      "subtopic": "Networking and Protocols",
-      "question": "Which protocol is primarily used for securely transmitting web pages over the internet?",
-      "options": [
-        "HTTP",
+        "SMTP",
         "FTP",
-        "HTTPS",
-        "SMTP"
+        "POP3",
+        "SNMP"
       ],
       "correct_option_id": 2,
-      "explanation": "HTTPS (HyperText Transfer Protocol Secure) encrypts web traffic using SSL/TLS protocols for secure communication."
+      "explanation": "POP3 (Post Office Protocol 3) is used to retrieve emails from a server."
     },
     {
-      "id": "45114cda5b7b",
+      "id": "a54121518608",
       "subject": "computer_tier2",
-      "subtopic": "Cyber Security",
-      "question": "What type of malware explicitly encrypts a user's files and demands payment in exchange for the decryption key?",
+      "subtopic": "MS Excel",
+      "question": "In MS Excel, all formula entries must strictly begin with which of the following characters?",
       "options": [
-        "Adware",
-        "Trojan Horse",
-        "Ransomware",
-        "Rootkit"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Ransomware locks or encrypts data systems and holds them hostage until a financial ransom is paid."
-    },
-    {
-      "id": "babe434fb908",
-      "subject": "computer_tier2",
-      "subtopic": "MS Excel Formulas",
-      "question": "Which symbol must prefix every formula or function entered into an MS Excel cell?",
-      "options": [
-        "@",
         "#",
         "=",
+        "@",
         "$"
       ],
-      "correct_option_id": 2,
-      "explanation": "Excel recognizes an entry as a formula only when it begins with the equal sign (=)."
+      "correct_option_id": 1,
+      "explanation": "Every formula in Excel must start with an equals sign (=) to be recognized as a formula."
     },
     {
-      "id": "ed951ce80639",
-      "subject": "general_awareness",
-      "subtopic": "Supreme Court Jurisdiction",
-      "question": "Which Article of the Indian Constitution empowers the Supreme Court to issue writs for the enforcement of Fundamental Rights?",
+      "id": "95831d73a08a",
+      "subject": "computer_tier2",
+      "subtopic": "Cyber Security",
+      "question": "Which of the following security measures involves scrambling plaintext into ciphertext using an algorithm and a key?",
       "options": [
-        "Article 32",
-        "Article 226",
-        "Article 143",
-        "Article 136"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Article 32 grants the Supreme Court writ jurisdiction for Fundamental Rights enforcement, termed the heart and soul of the Constitution by Dr. B.R. Ambedkar."
-    },
-    {
-      "id": "aa53839dbe75",
-      "subject": "general_awareness",
-      "subtopic": "High Court Writs",
-      "question": "Under which Article can a High Court issue writs (Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo-Warranto)?",
-      "options": [
-        "Article 32",
-        "Article 226",
-        "Article 214",
-        "Article 227"
+        "Firewall",
+        "Encryption",
+        "Phishing",
+        "Spoofing"
       ],
       "correct_option_id": 1,
-      "explanation": "Article 226 empowers High Courts to issue writs not only for Fundamental Rights but also for other legal rights, making its scope wider than Article 32."
-    },
-    {
-      "id": "63bae382a326",
-      "subject": "general_awareness",
-      "subtopic": "Appointment of Judges",
-      "question": "Who appoints the judges of the Supreme Court of India?",
-      "options": [
-        "The Prime Minister",
-        "The President",
-        "The Chief Justice of India",
-        "The Law Minister"
-      ],
-      "correct_option_id": 1,
-      "explanation": "As per Article 124(2), every judge of the Supreme Court is appointed by the President of India after consultation with the CJI and other judges."
-    },
-    {
-      "id": "ee88b55534c0",
-      "subject": "general_awareness",
-      "subtopic": "Retirement Age",
-      "question": "What is the retirement age of a judge of a High Court in India?",
-      "options": [
-        "60 years",
-        "62 years",
-        "65 years",
-        "68 years"
-      ],
-      "correct_option_id": 1,
-      "explanation": "High Court judges retire at the age of 62 years, whereas Supreme Court judges retire at the age of 65 years."
-    },
-    {
-      "id": "a6975d1cc01b",
-      "subject": "general_awareness",
-      "subtopic": "Writ Jurisdiction",
-      "question": "Which writ literally means 'To have the body of' and is used to secure the release of a person unlawfully detained?",
-      "options": [
-        "Mandamus",
-        "Certiorari",
-        "Habeas Corpus",
-        "Quo-Warranto"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Habeas Corpus protects personal liberty against arbitrary illegal detention by ordering the custodian to bring the body before the court."
-    },
-    {
-      "id": "c5c37b2007b9",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Defence",
-      "question": "In recent news, DRDO is developing a High Endurance Autonomous Underwater Vehicle (HEAUV primarily for which purpose?",
-      "options": [
-        "Commercial pearl diving",
-        "Deep-sea underwater surveillance and defense",
-        "Passenger underwater tourism",
-        "River cleaning missions"
-      ],
-      "correct_option_id": 1,
-      "explanation": "DRDO develops HEAUV to enhance underwater surveillance, reconnaissance, and naval defense capabilities."
-    },
-    {
-      "id": "7f5a8c2fd3d4",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Economy",
-      "question": "Which institution recently released data showing India's net FDI rose to $9.6 billion in April-October?",
-      "options": [
-        "SEBI",
-        "RBI",
-        "Ministry of Finance",
-        "NITI Aayog"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Reserve Bank of India tracks and publishes data regarding Foreign Direct Investment and foreign exchange reserves."
-    },
-    {
-      "id": "4d64b384fba4",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Economy",
-      "question": "According to recent reports, Lok Sabha cleared three GST Bills which notably deal with which aspect regarding officials?",
-      "options": [
-        "Increasing their salaries",
-        "Removing officials' power to arrest and increasing prosecution ceiling",
-        "Permanently transferring them to state cadres",
-        "Granting them judicial powers"
-      ],
-      "correct_option_id": 1,
-      "explanation": "The cleared GST Bills removed officers' power to arrest for certain offences and increased the monetary threshold/ceiling for prosecution."
-    },
-    {
-      "id": "01230dd4d485",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Sports",
-      "question": "Shreyanka Patil made headlines by hitting 31 runs in an over, setting a world record in which format of cricket?",
-      "options": [
-        "Men's Test Cricket",
-        "Women's List A cricket",
-        "Men's T20 Internationals",
-        "Women's T10 league"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Shreyanka Patil set a world record by smashing 31 runs in a single over in women's List A cricket."
-    },
-    {
-      "id": "89e7e4f22a56",
-      "subject": "general_awareness",
-      "subtopic": "Polity - Original Jurisdiction",
-      "question": "Disputes between the Government of India and one or more States come under which jurisdiction of the Supreme Court?",
-      "options": [
-        "Appellate Jurisdiction",
-        "Original Jurisdiction",
-        "Advisory Jurisdiction",
-        "Writ Jurisdiction"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Article 131 assigns federal disputes between the Centre and States exclusively to the Supreme Court's original jurisdiction."
-    },
-    {
-      "id": "0abf666eac26",
-      "subject": "general_awareness",
-      "subtopic": "Indian Polity - High Courts",
-      "question": "Which constitutional article empowers the High Courts of India to issue writs for both Fundamental Rights and other legal rights?",
-      "options": [
-        "Article 32",
-        "Article 226",
-        "Article 214",
-        "Article 231"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Article 226 grants High Courts wider writ jurisdiction than the Supreme Court as it includes non-fundamental statutory rights."
-    },
-    {
-      "id": "d1f978a49b61",
-      "subject": "general_awareness",
-      "subtopic": "Indian Polity - Supreme Court",
-      "question": "What is the maximum retirement age for a judge of the Supreme Court of India?",
-      "options": [
-        "60 years",
-        "62 years",
-        "65 years",
-        "70 years"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Supreme Court judges retire at the age of 65 years, whereas High Court judges retire at 62 years."
-    },
-    {
-      "id": "ff8401eb20eb",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Defence & Technology",
-      "question": "DRDO is currently developing a High Endurance Autonomous Underwater Vehicle primarily for which of the following capabilities?",
-      "options": [
-        "Commercial deep-sea pearl diving",
-        "Advanced underwater surveillance and strategic missions",
-        "Transatlantic passenger cruising",
-        "Commercial cargo transportation"
-      ],
-      "correct_option_id": 1,
-      "explanation": "DRDO develops autonomous underwater vehicles to boost naval defense, surveillance, and strategic underwater reconnaissance."
-    },
-    {
-      "id": "94c3ea680db0",
-      "subject": "general_awareness",
-      "subtopic": "Indian Economy - Taxation",
-      "question": "Recently, the Lok Sabha cleared GST Bills that modified provisions regarding which of the following administrative powers?",
-      "options": [
-        "Completely abolishing GST council meetings",
-        "Removing officials' power to arrest and increasing prosecution ceilings",
-        "Making GST voluntary for all manufacturing sectors",
-        "Transferring GST tax collection solely to village panchayats"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Recent GST Bill amendments remove certain officials' powers to arrest and raise prosecution thresholds to ease compliance."
-    },
-    {
-      "id": "fa79a2462dae",
-      "subject": "general_awareness",
-      "subtopic": "Supreme Court & High Courts",
-      "question": "Which Article of the Indian Constitution empowers the Supreme Court to issue writs such as Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo-Warranto for the enforcement of Fundamental Rights?",
-      "options": [
-        "Article 32",
-        "Article 226",
-        "Article 143",
-        "Article 136"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Article 32 gives the Supreme Court power to issue writs for Fundamental Rights. Article 226 gives this power to High Courts."
-    },
-    {
-      "id": "2f8d77e1674f",
-      "subject": "english_ssc",
-      "subtopic": "Articles",
-      "question": "Identify the correct article to fill in the blank: He hopes to join _____ university in the United States.",
-      "options": [
-        "a",
-        "an",
-        "the",
-        "no article"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Use 'a' because 'university' begins with a consonant sound (/juː/), despite starting with a vowel letter."
-    },
-    {
-      "id": "48b8e0dc99a1",
-      "subject": "english_ssc",
-      "subtopic": "Articles",
-      "question": "Choose the appropriate article: She is _____ honest officer, respected by all her colleagues.",
-      "options": [
-        "a",
-        "an",
-        "the",
-        "no article"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Use 'an' because 'honest' begins with a silent 'h', creating a vowel sound (/ɒ/).स्वर"
-    },
-    {
-      "id": "51accf216a0a",
-      "subject": "english_ssc",
-      "subtopic": "Synonyms",
-      "question": "Choose the synonym of the word: CANDID",
-      "options": [
-        "Secretive",
-        "Frank",
-        "Deceitful",
-        "Biased"
-      ],
-      "correct_option_id": 1,
-      "explanation": "'Candid' means truthful and straightforward; 'Frank' is its exact synonym."
-    },
-    {
-      "id": "db50a05f29d2",
-      "subject": "english_ssc",
-      "subtopic": "Antonyms",
-      "question": "Choose the antonym of the word: ABANDON",
-      "options": [
-        "Forsake",
-        "Desert",
-        "Retain",
-        "Quit"
-      ],
-      "correct_option_id": 2,
-      "explanation": "'Abandon' means to leave or give up. 'Retain' means to keep or hold on to, making it the antonym."
-    },
-    {
-      "id": "5b08c894e676",
-      "subject": "english_ssc",
-      "subtopic": "Synonyms",
-      "question": "Find the synonym of: METICULOUS",
-      "options": [
-        "Careless",
-        "Punctual",
-        "Scrupulous",
-        "Dull"
-      ],
-      "correct_option_id": 2,
-      "explanation": "'Meticulous' means showing great attention to detail; 'Scrupulous' shares this exact meaning."
-    },
-    {
-      "id": "d9ebc32f8dc6",
-      "subject": "english_ssc",
-      "subtopic": "Error Spotting",
-      "question": "Identify the segment that contains a grammatical error: Sun rises in the east and sets in the west.",
-      "options": [
-        "Sun rises",
-        "in the east",
-        "and sets",
-        "in the west"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Unique heavenly bodies require the definite article 'The'. Change 'Sun' to 'The Sun'."
-    },
-    {
-      "id": "4f107c2a8493",
-      "subject": "english_ssc",
-      "subtopic": "Idioms & Phrases",
-      "question": "What is the meaning of the idiom: 'To spill the beans'?",
-      "options": [
-        "To waste food",
-        "To reveal a secret",
-        "To plant seeds",
-        "To cause trouble"
-      ],
-      "correct_option_id": 1,
-      "explanation": "'To spill the beans' means to disclose confidential information or a secret imprudently."
-    },
-    {
-      "id": "5dec82ddedad",
-      "subject": "english_ssc",
-      "subtopic": "One-Word Substitution",
-      "question": "Choose the one-word substitution for: A person who loves books.",
-      "options": [
-        "Bibliophile",
-        "Philanthropist",
-        "Misogynist",
-        "Polyglot"
-      ],
-      "correct_option_id": 0,
-      "explanation": "A 'Bibliophile' is a lover and collector of books. 'Philanthropist' loves mankind."
-    },
-    {
-      "id": "8e61bb501144",
-      "subject": "english_ssc",
-      "subtopic": "Spelling Check",
-      "question": "Select the word with the correct spelling among the options:",
-      "options": [
-        "Acheivement",
-        "Achievement",
-        "Achievment",
-        "Acheivemant"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Rule: 'i' before 'e' except after 'c'. 'Achievement' follows the standard spelling convention."
-    },
-    {
-      "id": "0c5d619e9fb4",
-      "subject": "english_ssc",
-      "subtopic": "Antonyms",
-      "question": "Choose the antonym of the word: HOSTILE",
-      "options": [
-        "Aggressive",
-        "Friendly",
-        "Unfriendly",
-        "Adverse"
-      ],
-      "correct_option_id": 1,
-      "explanation": "'Hostile' means showing opposition or unfriendliness. 'Friendly' is the direct antonym."
-    },
-    {
-      "id": "1ade1512e19d",
-      "subject": "english_ssc",
-      "subtopic": "Articles",
-      "question": "Identify the error in the given sentence: \"He is (0) / reading (1) / a best book (2) / on physics. (3) / No error (4)\"",
-      "options": [
-        "He is",
-        "reading",
-        "a best book",
-        "on physics."
-      ],
-      "correct_option_id": 2,
-      "explanation": "Superlative degrees ('best') always take the definite article 'the', not 'a'."
-    },
-    {
-      "id": "165b4238edd8",
-      "subject": "english_ssc",
-      "subtopic": "Synonyms",
-      "question": "Choose the word that is most nearly the SAME in meaning to the given word: ABANDON",
-      "options": [
-        "Forsake",
-        "Maintain",
-        "Continue",
-        "Adopt"
-      ],
-      "correct_option_id": 0,
-      "explanation": "'Abandon' means to completely give up or leave a place or person. 'Forsake' is its closest synonym."
-    },
-    {
-      "id": "5d06469c0e3d",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "19",
-        "23",
-        "14",
-        "21"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (7 × 2) + 7 = 21."
-    },
-    {
-      "id": "64dac4af2f4b",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 1?",
-      "options": [
-        "1",
-        "5",
-        "6",
-        "3"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Common face 1 is at the same top position: 4↔2, 5↔3, so 1↔6. Opposite of 1 is 6."
-    },
-    {
-      "id": "f14beac2b3bd",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "36",
-        "30",
-        "24",
-        "32"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (6 × 4) + 6 = 30."
-    },
-    {
-      "id": "200bb7c1156e",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 5?",
-      "options": [
-        "5",
-        "1",
-        "4",
-        "6"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Common face 3 is at the same top position: 5↔4, 1↔2, so 3↔6. Opposite of 5 is 4."
-    },
-    {
-      "id": "4748b82a340c",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "8",
-        "10",
-        "14",
-        "12"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 2) + 4 = 12."
-    },
-    {
-      "id": "1bff9d62fd5b",
-      "subject": "reasoning_gi",
-      "subtopic": "Letter Shifting Coding",
-      "question": "If in a certain code, TEACHER is coded as VGCEJGT, how is CHILDREN coded in that code?",
-      "options": [
-        "EJKNFGPQ",
-        "EJTKFGPQ",
-        "EJTKFGQP",
-        "EJTKFGPO"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Each letter is shifted forward by 2 positions (+2). C+2=E, H+2=J, I+2=K, etc."
-    },
-    {
-      "id": "989ad62d8efc",
-      "subject": "reasoning_gi",
-      "subtopic": "Reverse Letter Shifting",
-      "question": "In a certain code, MOUSE is written as PRXVH. How is WATCH written in that code?",
-      "options": [
-        "ZDWFK",
-        "ZDWFJ",
-        "YDWFK",
-        "ZCWFK"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted forward by 3 positions (+3). W+3=Z, A+3=D, T+3=W, C+3=F, H+3=K."
-    },
-    {
-      "id": "7c6bb2a60ab9",
-      "subject": "reasoning_gi",
-      "subtopic": "Backward Shifting Coding",
-      "question": "If DELHI is coded as CCIDF, how is BOMBAY coded in that code?",
-      "options": [
-        "ALLAZX",
-        "AMMAZX",
-        "ALLAZY",
-        "ANNAZX"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Letters are shifted backward by decreasing order (-1, -2, -3...). B-1=A, O-2=M, M-3=J... wait, BOMBAY: B-1=A, O-2=M, M-3=J, B-4=X, A-5=V, Y-6=S. Let's check CCIDF: D-1=C, E-2=C, L-3=I, H-4=D, I-…"
-    },
-    {
-      "id": "8e47eddcc54e",
-      "subject": "reasoning_gi",
-      "subtopic": "Direct Substitution Coding",
-      "question": "If ROSE is coded as 6821, CHAIR is coded as 73456, and PREACH is coded as 961473, what will be the code for SEARCH?",
-      "options": [
-        "214736",
-        "214737",
-        "215736",
-        "214637"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Direct letter substitution from given codes: S=2, E=1, A=4, R=6, C=7, H=3. Thus SEARCH = 214736."
-    },
-    {
-      "id": "9994dec459ed",
-      "subject": "reasoning_gi",
-      "subtopic": "Opposite Letter Coding",
-      "question": "If BOOK is coded as YLLP, what is the code for PEN?",
-      "options": [
-        "KVM",
-        "KVL",
-        "JVM",
-        "KUM"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is replaced by its opposite alphabetical pair (A-Z, B-Y, etc.). P->K, E->V, N->M."
-    },
-    {
-      "id": "d1d22f860d2e",
-      "subject": "reasoning_gi",
-      "subtopic": "Mixed Coding",
-      "question": "In a certain code language, 'PENCIL' is written as 'QFODJM'. How is 'ERASER' written in that code?",
-      "options": [
-        "FSBTFS",
-        "FSBTFR",
-        "FTBTFS",
-        "GSBTFS"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted forward by 1 position (+1). E->F, R->S, A->B, S->T, E->F, R->S."
-    },
-    {
-      "id": "575b6486dbc5",
-      "subject": "reasoning_gi",
-      "subtopic": "Number Coding",
-      "question": "If CAT is coded as 24, and DOG is coded as 26, then how is RAT coded?",
-      "options": [
-        "39",
-        "38",
-        "40",
-        "41"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Sum of alphabetical positions multiplied by 2? CAT = 3+1+20 = 24 (wait, sum is 24, multiplied by 1). DOG = 4+15+7 = 26. RAT = 18+1+20 = 39."
-    },
-    {
-      "id": "150fe026ace1",
-      "subject": "reasoning_gi",
-      "subtopic": "Backward Shifting",
-      "question": "If 'STUDY' is coded as 'RSTCX', how is 'WORK' coded?",
-      "options": [
-        "VNQJ",
-        "UNQJ",
-        "VNQK",
-        "VNRJ"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted backward by 1 position (-1). W-1=V, O-1=N, R-1=Q, K-1=J."
-    },
-    {
-      "id": "6157ace73fac",
-      "subject": "reasoning_gi",
-      "subtopic": "Direct Substitution",
-      "question": "If 'GARDEN' is coded as '325467' and 'WATER' is coded as '91765', what is the code for 'WAND'?",
-      "options": [
-        "9462",
-        "9562",
-        "9472",
-        "9463"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Direct substitution: W=9, A=2, N=6, D=4. So WAND = 9462."
-    },
-    {
-      "id": "702e60f44054",
-      "subject": "reasoning_gi",
-      "subtopic": "Mixed Coding",
-      "question": "If FORCE is coded as 'HPTEG', then what is the code for 'GREEN'?",
-      "options": [
-        "ITGGP",
-        "ITGGP",
-        "ITGFP",
-        "IUGGP"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted forward by 2 positions (+2). G->I, R->T, E->G, E->G, N->P."
-    },
-    {
-      "id": "fff66c9b5a29",
-      "subject": "reasoning_gi",
-      "subtopic": "Letter Shifting",
-      "question": "If in a certain code language, 'PENCIL' is written as 'QFODJM', how is 'PAPER' written in that code language?",
-      "options": [
-        "QBQFS",
-        "QBQFR",
-        "QBQFS",
-        "OBODQ"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted forward by +1. P+1=Q, A+1=B, P+1=Q, E+1=F, R+1=S. Thus, QBQFS."
-    },
-    {
-      "id": "f4c68ace93d9",
-      "subject": "reasoning_gi",
-      "subtopic": "Direct Substitution",
-      "question": "If 'ROSE' is coded as '6821' and 'CHAIR' is coded as '73456', what will be the code for 'SEARCH'?",
-      "options": [
-        "214673",
-        "216437",
-        "241673",
-        "215637"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Direct letter substitution from given words: S=2, E=1, A=4, R=6, C=7, H=3. Code is 214673."
-    },
-    {
-      "id": "dc5e4f962630",
-      "subject": "reasoning_gi",
-      "subtopic": "Backward Shifting",
-      "question": "In a certain code, 'MONKEY' is written as 'NLMJDX'. How is 'TIGER' written in that code?",
-      "options": [
-        "SHFDQ",
-        "SHDFQ",
-        "UHFSQ",
-        "SHFEQ"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted backward by -1. T-1=S, I-1=H, G-1=F, E-1=D, R-1=Q. Thus, SHFDQ."
-    },
-    {
-      "id": "983ba776064c",
-      "subject": "reasoning_gi",
-      "subtopic": "Mixed Coding",
-      "question": "If 'TRAIN' is coded as 'WSFRQ', how is 'METRO' is coded in that same language?",
-      "options": [
-        "PHWUR",
-        "PHWVR",
-        "PIWUR",
-        "OHWUR"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted forward by +3. M+3=P, E+3=H, T+3=W, R+3=U, O+3=R. Thus, PHWUR."
-    },
-    {
-      "id": "1cbbf5c175e2",
-      "subject": "reasoning_gi",
-      "subtopic": "Opposite Letter Coding",
-      "question": "If 'GIRL' is coded as 'IROO', how is 'BOY' coded in that language?",
-      "options": [
-        "ERB",
-        "EQB",
-        "FRB",
-        "ERA"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Pattern is +2, +3, +4, +5 positions. G+2=I, I+3=R, R+4=O, L+5=Q... wait, check: G(7)+2=9(I), I(9)+3=12(L), R(18)+4=22(V)... Let's use direct opposite: G->T, I->R, R->I, L->O. Wait, simpler: B+2=…"
+      "explanation": "Encryption transforms readable data (plaintext) into unreadable data (ciphertext) to protect it."
     }
   ]
 }
