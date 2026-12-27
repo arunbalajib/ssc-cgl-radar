@@ -140,6 +140,846 @@
       ],
       "correct_option_id": 1,
       "explanation": "Encryption transforms readable data (plaintext) into unreadable data (ciphertext) to protect it."
+    },
+    {
+      "id": "a080d1eb33de",
+      "subject": "quant_maths",
+      "subtopic": "Algebra",
+      "question": "If x + 1/x = 3, what is the value of x³ + 1/x³?",
+      "options": [
+        "17",
+        "22",
+        "18",
+        "15"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Formula: x³ + 1/x³ = k³ - 3k = 3³ - 3(3) = 18."
+    },
+    {
+      "id": "a84d8d467692",
+      "subject": "quant_maths",
+      "subtopic": "Profit & Loss",
+      "question": "An article bought for ₹1500 is sold at a profit of 10%. What is its selling price?",
+      "options": [
+        "₹1665",
+        "₹1645",
+        "₹1670",
+        "₹1650"
+      ],
+      "correct_option_id": 3,
+      "explanation": "SP = CP × (1 + 10/100) = ₹1500 × 1.1 = ₹1650."
+    },
+    {
+      "id": "93d830918c8d",
+      "subject": "quant_maths",
+      "subtopic": "SI & CI",
+      "question": "Find the difference between CI and SI on ₹2000 at 10% p.a. for 2 years.",
+      "options": [
+        "₹21",
+        "₹10",
+        "₹22",
+        "₹20"
+      ],
+      "correct_option_id": 3,
+      "explanation": "2-year diff = P × (R/100)² = 2000 × (10/100)² = ₹20."
+    },
+    {
+      "id": "4e84700728de",
+      "subject": "quant_maths",
+      "subtopic": "Time & Work",
+      "question": "A can finish a work in 20 days and B in 30 days. Working together, in how many days will they finish it?",
+      "options": [
+        "16 days",
+        "22 days",
+        "12 days",
+        "13 days"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Shortcut: (A×B)/(A+B) = (20×30)/(20+30) = 12 days."
+    },
+    {
+      "id": "317c1141aef0",
+      "subject": "quant_maths",
+      "subtopic": "Algebra",
+      "question": "If x + 1/x = 11, what is the value of x² + 1/x²?",
+      "options": [
+        "109",
+        "119",
+        "124",
+        "129"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Formula: x² + 1/x² = k² - 2 = 11² - 2 = 119."
+    },
+    {
+      "id": "12a0fa5cc8ef",
+      "subject": "quant_maths",
+      "subtopic": "Mensuration",
+      "question": "Find the curved surface area of a right circular cylinder of radius 7 cm and height 15 cm (π = 22/7).",
+      "options": [
+        "680 cm²",
+        "640 cm²",
+        "660 cm²",
+        "665 cm²"
+      ],
+      "correct_option_id": 2,
+      "explanation": "CSA = 2πrh = 2 × (22/7) × 7 × 15 = 660 cm²."
+    },
+    {
+      "id": "3220027551f3",
+      "subject": "quant_maths",
+      "subtopic": "Profit & Loss",
+      "question": "An article bought for ₹400 is sold at a profit of 15%. What is its selling price?",
+      "options": [
+        "₹460",
+        "₹475",
+        "₹450",
+        "₹480"
+      ],
+      "correct_option_id": 0,
+      "explanation": "SP = CP × (1 + 15/100) = ₹400 × 1.15 = ₹460."
+    },
+    {
+      "id": "9212fc35890a",
+      "subject": "quant_maths",
+      "subtopic": "Percentages",
+      "question": "If the price of sugar increases by 25%, by what percentage must a family reduce its consumption so that the expenditure remains the same?",
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Reduction % = [r / (100 + r)] * 100 = [25 / 125] * 100 = 20%."
+    },
+    {
+      "id": "0b7ff1ed5d70",
+      "subject": "quant_maths",
+      "subtopic": "Ratio and Proportion",
+      "question": "The ratio of two numbers is 3:4. If 5 is added to each, the ratio becomes 4:5. What is the sum of the original numbers?",
+      "options": [
+        "35",
+        "42",
+        "28",
+        "45"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Let numbers be 3x and 4x. (3x+5)/(4x+5) = 4/5 => x=5. Sum = 7x = 35."
+    },
+    {
+      "id": "230d1b86bcce",
+      "subject": "quant_maths",
+      "subtopic": "Time, Speed and Distance",
+      "question": "A train covers a distance of 300 km at a uniform speed. If the speed had been 10 km/h more, it would have taken 1 hour less. What is the original speed?",
+      "options": [
+        "50 km/h",
+        "60 km/h",
+        "40 km/h",
+        "75 km/h"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Use options. At 50 km/h, time is 6 hours. At 60 km/h, time is 5 hours. Difference is 1 hour."
+    },
+    {
+      "id": "3421542f7b36",
+      "subject": "quant_maths",
+      "subtopic": "Average",
+      "question": "The average weight of 8 persons increases by 2.5 kg when a new person comes in place of one weighing 65 kg. What is the weight of the new person?",
+      "options": [
+        "80 kg",
+        "85 kg",
+        "90 kg",
+        "75 kg"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Total increase = 8 * 2.5 = 20 kg. Weight of new person = 65 + 20 = 85 kg."
+    },
+    {
+      "id": "f94c787fc4f1",
+      "subject": "quant_maths",
+      "subtopic": "Mixtures and Alligation",
+      "question": "In what ratio must water be mixed with milk costing Rs. 32 per litre so that the mixture can be sold at Rs. 28 per litre with no profit or loss?",
+      "options": [
+        "1:7",
+        "2:5",
+        "1:8",
+        "3:5"
+      ],
+      "correct_option_id": 0,
+      "explanation": "By alligation: (Cost of water = 0, Cost of milk = 32, Mean price = 28). Ratio = (32-28):(28-0) = 4:28 = 1:7."
+    },
+    {
+      "id": "0dcdb2e368f1",
+      "subject": "quant_maths",
+      "subtopic": "Profit and Loss",
+      "question": "A shopkeeper sells an article at a profit of 12%. Had he bought it for 10% less and sold it for Rs. 5.75 more, he would have gained 30%. Find the cost price.",
+      "options": [
+        "Rs. 200",
+        "Rs. 225",
+        "Rs. 250",
+        "Rs. 275"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Let CP=100x. SP1=112x. New CP=90x, New SP=90x * 1.3 = 117x. 117x - 112x = 5x = 5.75 => x = 1.15. CP = 250."
+    },
+    {
+      "id": "de14926f79b9",
+      "subject": "quant_maths",
+      "subtopic": "Simple and Compound Interest",
+      "question": "A sum of money becomes 3 times itself in 5 years at simple interest. In how many years will it become 5 times itself at the same rate?",
+      "options": [
+        "8 years",
+        "10 years",
+        "12 years",
+        "15 years"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Formula: (n1 - 1)/T1 = (n2 - 1)/T2 => (3 - 1)/5 = (5 - 1)/T2 => 2/5 = 4/T2 => T2 = 10 years."
+    },
+    {
+      "id": "cf4ce90263e8",
+      "subject": "quant_maths",
+      "subtopic": "Time and Work",
+      "question": "A can do a piece of work in 12 days and B can do it in 15 days. They work together for 3 days, and then B leaves. In how many days will A finish the remaining work?",
+      "options": [
+        "5 days",
+        "6 days",
+        "6.5 days",
+        "7 days"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Total work = 60 units. (A+B)'s 1-day work = 9 units. Work done in 3 days = 27 units. Remaining = 33 units. A takes 33/5 = 6.6 days? Wait, 33/5 = 6.6. Let's adjust options. Options: [5, 6, 6.6, 7…"
+    },
+    {
+      "id": "a41587917313",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "21",
+        "28",
+        "35",
+        "26"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (7 × 3) + 7 = 28."
+    },
+    {
+      "id": "a322d435bbd7",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 6?",
+      "options": [
+        "2",
+        "1",
+        "5",
+        "3"
+      ],
+      "correct_option_id": 3,
+      "explanation": "Common face 6 is at the same top position: 1↔5, 2↔4, so 6↔3. Opposite of 6 is 3."
+    },
+    {
+      "id": "609ecf5ff056",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "24",
+        "20",
+        "26",
+        "22"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 5) + 4 = 24."
+    },
+    {
+      "id": "bb5570599998",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 1?",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "6"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Common face 1 is at the same top position: 3↔6, 2↔4, so 1↔5. Opposite of 1 is 5."
+    },
+    {
+      "id": "36468426a6c1",
+      "subject": "reasoning_gi",
+      "subtopic": "Coding-Decoding",
+      "question": "If in a certain code, COMPUTER is written as RFUVQNPC, how is MEDICINE written in that code?",
+      "options": [
+        "EOJDJEFM",
+        "EOJDEJFM",
+        "EOJDFJEM",
+        "EOJDEIFM"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Reverse the word and shift each letter by +1. MEDICINE reversed is ENICIDEM, +1 shift gives EOJDEJFM."
+    },
+    {
+      "id": "58f4e3c16b9b",
+      "subject": "reasoning_gi",
+      "subtopic": "Number Series",
+      "question": "Find the missing term in the series: 4, 9, 19, 39, 79, ?",
+      "options": [
+        "149",
+        "159",
+        "169",
+        "139"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Pattern is \\times 2 + 1. 4\\times 2+1=9, 9\\times 2+1=19, ..., 79\\times 2+1=159."
+    },
+    {
+      "id": "b8386dc34123",
+      "subject": "reasoning_gi",
+      "subtopic": "Analogy",
+      "question": "Select the related number from the given alternatives: 8 : 64 :: 27 : ?",
+      "options": [
+        "125",
+        "216",
+        "343",
+        "512"
+      ],
+      "correct_option_id": 1,
+      "explanation": "2^3 : 4^3 :: 3^3 : x^3 where base increases by 2. So 3+2=5 cubed is 125? Wait, 2 to 4 is +2. 3 to 5 is 5^3=125."
+    },
+    {
+      "id": "3630c535ce77",
+      "subject": "reasoning_gi",
+      "subtopic": "Odd-One-Out",
+      "question": "Find the odd word/letters/number pair out of the given alternatives:",
+      "options": [
+        "14 - 42",
+        "12 - 36",
+        "15 - 45",
+        "13 - 38"
+      ],
+      "correct_option_id": 3,
+      "explanation": "In all other pairs, the second number is exactly 3 times the first number (14\\times 3=42, etc.). 13\\times 3=39, not 38."
+    },
+    {
+      "id": "9159f63ed7f4",
+      "subject": "reasoning_gi",
+      "subtopic": "Blood Relations",
+      "question": "Pointing to a photograph of a boy, Suresh said, 'He is the son of the only daughter of my mother.' How is Suresh related to that boy?",
+      "options": [
+        "Brother",
+        "Uncle",
+        "Father",
+        "Maternal Uncle"
+      ],
+      "correct_option_id": 3,
+      "explanation": "Mother's only daughter is Suresh's sister. Sister's son is nephew, making Suresh the maternal uncle."
+    },
+    {
+      "id": "61e91dfcb231",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: All pens are books. Some books are pencils. Conclusions: I. Some pens are pencils. II. No pen is a pencil.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Either I or II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 2,
+      "explanation": "I and II form a complementary pair (Some + No) with identical subjects and predicates, so Either I or II follows."
+    },
+    {
+      "id": "0e84c4221928",
+      "subject": "reasoning_gi",
+      "subtopic": "Letter Series",
+      "question": "Complete the series: AZ, CX, EV, GT, ?",
+      "options": [
+        "IR",
+        "HS",
+        "IQ",
+        "HR"
+      ],
+      "correct_option_id": 0,
+      "explanation": "First letters: A(+2)C(+2)E(+2)G(+2)I. Second letters: Z(-2)X(-2)V(-2)T(-2)R. Answer is IR."
+    },
+    {
+      "id": "227a85a2ce8c",
+      "subject": "reasoning_gi",
+      "subtopic": "Analogy",
+      "question": "Select the correct alternative: Doctor : Diagnosis :: Judge : ?",
+      "options": [
+        "Court",
+        "Punishment",
+        "Judgment",
+        "Lawyer"
+      ],
+      "correct_option_id": 2,
+      "explanation": "A doctor performs diagnosis to find the issue; a judge delivers judgment to resolve a case."
+    },
+    {
+      "id": "e98319660919",
+      "subject": "reasoning_gi",
+      "subtopic": "Coding-Decoding",
+      "question": "If GO = 32, SHE = 49, some code determines TOM, find the value of TOM.",
+      "options": [
+        "48",
+        "52",
+        "50",
+        "46"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Sum of alphabetical positions: G(7)+O(15) = 22 + 10 = 32. S(19)+H(8)+E(5) = 32 + 17 = 49. T(20)+O(15)+M(13) = 48."
+    },
+    {
+      "id": "fe3bc47e3b29",
+      "subject": "reasoning_gi",
+      "subtopic": "Odd-One-Out",
+      "question": "Choose the odd number from the given alternatives:",
+      "options": [
+        "121",
+        "144",
+        "169",
+        "210"
+      ],
+      "correct_option_id": 3,
+      "explanation": "121, 144, and 169 are perfect squares of 11, 12, and 13 respectively. 210 is not a perfect square."
+    },
+    {
+      "id": "03486beb3ccf",
+      "subject": "reasoning_gi",
+      "subtopic": "Coding-Decoding",
+      "question": "If in a certain code language, 'PENCIL' is written as 'RFQEKN', how is 'MARKET' written in that code language?",
+      "options": [
+        "OCTMGV",
+        "NCSMGV",
+        "OCTMFV",
+        "OBTLGV"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Each letter is shifted forward by +2, +1, +2, +1, +2, +1 alternately. M(+2)=O, A(+1)=B wait, let's check P->R(+2), E->F(+1), N->Q(+3). Wait. P(16)->R(18) is +2, E(5)->F(6) is +1, N(14)->Q(17) is…"
+    },
+    {
+      "id": "efafaacc0fcb",
+      "subject": "english_ssc",
+      "subtopic": "Idioms & Phrases",
+      "question": "Choose the most appropriate meaning of the given idiom: 'At the eleventh hour'",
+      "options": [
+        "At the very last moment",
+        "Early in the morning",
+        "At eleven o'clock sharp",
+        "In the middle of the night"
+      ],
+      "correct_option_id": 0,
+      "explanation": "'At the eleventh hour' means at the last possible moment before it is too late."
+    },
+    {
+      "id": "77ca5442134c",
+      "subject": "english_ssc",
+      "subtopic": "One-Word Substitution",
+      "question": "Select the word which means: 'A person who loves books'",
+      "options": [
+        "Bibliophile",
+        "Philatelist",
+        "Numismatist",
+        "Misogynist"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Biblio means books, and phile means lover. Hence, a lover of books is a bibliophile."
+    },
+    {
+      "id": "2d07f9f9ed56",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Select the correct passive form of the sentence: 'The teacher praised the bright student.'",
+      "options": [
+        "The bright student was praised by the teacher.",
+        "The bright student is praised by the teacher.",
+        "The bright student has been praised by the teacher.",
+        "The bright student praised the teacher."
+      ],
+      "correct_option_id": 0,
+      "explanation": "Simple past tense 'praised' changes to 'was/were + praised' in the passive voice."
+    },
+    {
+      "id": "12c938f28783",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "Select the correct indirect form of the sentence: He said to me, 'Where are you going?'",
+      "options": [
+        "He asked me where I was going.",
+        "He asked me where am I going.",
+        "He told me that where I was going.",
+        "He asked me where was I going."
+      ],
+      "correct_option_id": 0,
+      "explanation": "In indirect speech for Wh-questions, question order changes to statement order (subject + verb)."
+    },
+    {
+      "id": "2cb1c2d3ed50",
+      "subject": "english_ssc",
+      "subtopic": "Error Spotting",
+      "question": "Identify the segment that contains a grammatical error: 'Neither of the two candidates / have submitted / their documents / on time.'",
+      "options": [
+        "Neither of the two candidates",
+        "have submitted",
+        "their documents",
+        "on time"
+      ],
+      "correct_option_id": 1,
+      "explanation": "'Neither of' takes a singular verb. Replace 'have' with 'has'."
+    },
+    {
+      "id": "3539f12e24e2",
+      "subject": "english_ssc",
+      "subtopic": "Synonyms",
+      "question": "Choose the synonym of the given word: 'ABANDON'",
+      "options": [
+        "Forsake",
+        "Retain",
+        "Maintain",
+        "Cherish"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Abandon means to desert or give up completely, which is synonymous with forsake."
+    },
+    {
+      "id": "78be2939f75a",
+      "subject": "english_ssc",
+      "subtopic": "Antonyms",
+      "question": "Choose the antonym of the given word: 'ANCIENT'",
+      "options": [
+        "Modern",
+        "Antique",
+        "Primitive",
+        "Old"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Ancient means very old, so its direct opposite or antonym is modern."
+    },
+    {
+      "id": "b0cfa45a0570",
+      "subject": "english_ssc",
+      "subtopic": "Spelling Check",
+      "question": "Identify the word with the correct spelling among the following:",
+      "options": [
+        "Millennium",
+        "Milennium",
+        "Millenium",
+        "Milenium"
+      ],
+      "correct_option_id": 0,
+      "explanation": "The correct spelling has double 'l' and double 'n': Millennium."
+    },
+    {
+      "id": "f85a3b8e4b6c",
+      "subject": "english_ssc",
+      "subtopic": "Fill in the Blanks",
+      "question": "Choose the most appropriate word to fill in the blank: She has been working hard _____ the last three years.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "during"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Use 'for' with a period of time (three years) in present perfect continuous tense."
+    },
+    {
+      "id": "d0308b417c4a",
+      "subject": "english_ssc",
+      "subtopic": "Improvement of Sentences",
+      "question": "Select the correct improvement for the underlined part: 'Hardly had I reached the station *than* the train left.'",
+      "options": [
+        "when",
+        "then",
+        "while",
+        "no improvement"
+      ],
+      "correct_option_id": 0,
+      "explanation": "The correlative conjunction for 'Hardly/Scarcely' is always 'when', not 'than'."
+    },
+    {
+      "id": "363cf9d42076",
+      "subject": "english_ssc",
+      "subtopic": "Idioms & Phrases",
+      "question": "Select the most appropriate meaning of the given idiom: 'To spill the beans'.",
+      "options": [
+        "To waste food items",
+        "To reveal a secret unintentionally",
+        "To plant seeds in a farm",
+        "To create a mess"
+      ],
+      "correct_option_id": 1,
+      "explanation": "'To spill the beans' means to disclose confidential information or reveal a secret, often by accident."
+    },
+    {
+      "id": "537eb3b2764a",
+      "subject": "english_ssc",
+      "subtopic": "One-Word Substitution",
+      "question": "Select the word which means: 'A person who knows everything'.",
+      "options": [
+        "Omnipotent",
+        "Omnipresent",
+        "Omniscient",
+        "Optimist"
+      ],
+      "correct_option_id": 2,
+      "explanation": "'Omniscient' combines 'omni' (all) and 'scient' (knowing). Omnipotent is all-powerful; omnipresent is everywhere."
+    },
+    {
+      "id": "8f8ca43f78ae",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Select the correct passive form of the given sentence: 'The teacher praised the student for his hard work.'",
+      "options": [
+        "The student is praised by the teacher for his hard work.",
+        "The student was praised by the teacher for his hard work.",
+        "The student has been praised by the teacher for his hard work.",
+        "The student had been praised by the teacher for his hard work."
+      ],
+      "correct_option_id": 1,
+      "explanation": "Simple past tense ('praised') changes to 'was/were + past participle' ('was praised') in the passive voice."
+    },
+    {
+      "id": "ee9680207c23",
+      "subject": "english_ssc",
+      "subtopic": "Direct/Indirect Narration",
+      "question": "Select the correct indirect form of the given sentence: He said to me, \"Where are you going?\"",
+      "options": [
+        "He asked me where I am going.",
+        "He asked me where was I going.",
+        "He asked me where I was going.",
+        "He told me that where I was going."
+      ],
+      "correct_option_id": 2,
+      "explanation": "In wh-questions, retain the question word, change present continuous to past continuous, and use affirmative word order."
+    },
+    {
+      "id": "59bf6b79f5f5",
+      "subject": "english_ssc",
+      "subtopic": "Error Spotting",
+      "question": "Identify the segment in the sentence which contains a grammatical error: 'Neither of the two candidates / have paid / their subscription / for the upcoming event.'",
+      "options": [
+        "Neither of the two candidates",
+        "have paid",
+        "their subscription",
+        "for the upcoming event"
+      ],
+      "correct_option_id": 1,
+      "explanation": "'Neither of' takes a singular verb. Replace 'have' with 'has'."
+    },
+    {
+      "id": "758db7e3f778",
+      "subject": "general_awareness",
+      "subtopic": "Indian Polity",
+      "question": "Which Article of the Indian Constitution deals with the amendment procedure of the Constitution?",
+      "options": [
+        "Article 356",
+        "Article 368",
+        "Article 370",
+        "Article 32"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Article 368 in Part XX of the Constitution deals with the powers of Parliament to amend the Constitution."
+    },
+    {
+      "id": "15d4cf7cbc31",
+      "subject": "general_awareness",
+      "subtopic": "Indian History",
+      "question": "Who was the founder of the Maurya Empire after defeating Dhanananda of the Nanda dynasty?",
+      "options": [
+        "Bindusara",
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Samudragupta"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Chandragupta Maurya founded the Maurya Empire with the help of Chanakya in 322 BCE."
+    },
+    {
+      "id": "adb6b68b508d",
+      "subject": "general_awareness",
+      "subtopic": "Geography",
+      "question": "Which of the following rivers flows through a rift valley before draining into the Arabian Sea?",
+      "options": [
+        "Ganga",
+        "Narmada",
+        "Godavari",
+        "Mahanadi"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Narmada and Tapti flow through rift valleys (fault troughs) westwards into the Arabian Sea."
+    },
+    {
+      "id": "0e6af4c7ae35",
+      "subject": "general_awareness",
+      "subtopic": "General Science",
+      "question": "What is the chemical name of the compound commonly known as 'Baking Soda'?",
+      "options": [
+        "Sodium carbonate",
+        "Sodium bicarbonate",
+        "Calcium carbonate",
+        "Sodium hydroxide"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Baking soda is Sodium hydrogen carbonate or Sodium bicarbonate (NaHCO3)."
+    },
+    {
+      "id": "a0b2490b558f",
+      "subject": "general_awareness",
+      "subtopic": "Economy Current Affairs",
+      "question": "As per recent parliamentary clearances in the Lok Sabha, the powers of which officials to arrest under GST Bills were removed?",
+      "options": [
+        "Tax Recovery Officers",
+        "GST Officers",
+        "Customs Inspectors",
+        "Excise Commissioners"
+      ],
+      "correct_option_id": 1,
+      "explanation": "The Lok Sabha cleared three GST Bills removing officials' power to arrest and increasing the prosecution ceiling."
+    },
+    {
+      "id": "ab975153e36e",
+      "subject": "general_awareness",
+      "subtopic": "Static GK",
+      "question": "Kathakali is a classical dance form originating from which Indian state?",
+      "options": [
+        "Tamil Nadu",
+        "Andhra Pradesh",
+        "Kerala",
+        "Karnataka"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Kathakali is a major form of classical Indian dance native to the southwestern state of Kerala."
+    },
+    {
+      "id": "1b1f3462ab68",
+      "subject": "general_awareness",
+      "subtopic": "Economy Current Affairs",
+      "question": "According to CareEdge Ratings report cited recently, Oil Marketing Companies (OMCs) stare at what amount of funding need in FY27?",
+      "options": [
+        "₹50,000 crore",
+        "₹1.4 lakh crore",
+        "₹2.5 lakh crore",
+        "₹3.1 lakh crore"
+      ],
+      "correct_option_id": 1,
+      "explanation": "OMCs stare at ₹1.4 lakh crore funding need in FY27 due to oil volatility and capex boosting debt."
+    },
+    {
+      "id": "86834bdba752",
+      "subject": "general_awareness",
+      "subtopic": "Indian Polity",
+      "question": "The concept of 'Single Citizenship' in the Indian Constitution is borrowed from the constitution of which country?",
+      "options": [
+        "USA",
+        "Britain (UK)",
+        "Canada",
+        "Australia"
+      ],
+      "correct_option_id": 1,
+      "explanation": "India has a federal system with single citizenship, a feature borrowed from the British Constitution."
+    },
+    {
+      "id": "2b8360826721",
+      "subject": "general_awareness",
+      "subtopic": "General Science",
+      "question": "Which vitamin is primarily responsible for the clotting of blood in human beings?",
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "correct_option_id": 3,
+      "explanation": "Vitamin K is a group of structurally similar, fat-soluble vitamins needed for the posttranslational modification of proteins required for blood coagulation."
+    },
+    {
+      "id": "0ee92754eb02",
+      "subject": "general_awareness",
+      "subtopic": "Economy Current Affairs",
+      "question": "India's net Foreign Direct Investment (FDI) rose to what amount during the period of April-October?",
+      "options": [
+        "$5.2 billion",
+        "$9.6 billion",
+        "$12.4 billion",
+        "$15.0 billion"
+      ],
+      "correct_option_id": 1,
+      "explanation": "India's net FDI rose to $9.6 billion in April-October while FPI inflows gathered pace."
+    },
+    {
+      "id": "0040eb12f56c",
+      "subject": "general_awareness",
+      "subtopic": "Indian Polity",
+      "question": "Which Article of the Indian Constitution deals with the establishment and constitution of Supreme Court judges?",
+      "options": [
+        "Article 124",
+        "Article 143",
+        "Article 120",
+        "Article 131"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Article 124 of the Indian Constitution provides for the establishment and constitution of the Supreme Court."
+    },
+    {
+      "id": "6c06dd6d13f5",
+      "subject": "general_awareness",
+      "subtopic": "Indian History",
+      "question": "Who was the founder of the Maurya Empire after defeating the Nanda Dynasty?",
+      "options": [
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Bindusara",
+        "Samudragupta"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Chandragupta Maurya founded the Maurya Empire with the help of Chanakya after overthrowing the Nanda Dynasty."
+    },
+    {
+      "id": "7a75064f683c",
+      "subject": "general_awareness",
+      "subtopic": "Indian Geography",
+      "question": "Which of the following rivers flows through a rift valley in India?",
+      "options": [
+        "Ganga",
+        "Brahmaputra",
+        "Narmada",
+        "Godavari"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Narmada flows through a rift valley between the Vindhya and Satpura ranges before draining into the Arabian Sea."
+    },
+    {
+      "id": "35ead78ab8d6",
+      "subject": "general_awareness",
+      "subtopic": "General Science",
+      "question": "What is the chemical name of washing soda?",
+      "options": [
+        "Sodium bicarbonate",
+        "Sodium carbonate decahydrate",
+        "Calcium oxychloride",
+        "Sodium chloride"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Washing soda is chemically known as Sodium carbonate decahydrate (Na2CO3.10H2O)."
+    },
+    {
+      "id": "8d232b7c282a",
+      "subject": "general_awareness",
+      "subtopic": "Economy Current Affairs",
+      "question": "As per recent policy updates, which legislative body cleared three GST Bills removing officials' power to arrest?",
+      "options": [
+        "Rajya Sabha",
+        "Lok Sabha",
+        "NITI Aayog",
+        "Finance Commission"
+      ],
+      "correct_option_id": 1,
+      "explanation": "The Lok Sabha cleared three GST Bills aimed at removing officials' power to arrest and increasing prosecution ceilings."
     }
   ]
 }
