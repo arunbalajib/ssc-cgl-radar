@@ -1,383 +1,285 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "questions": [
     {
-      "id": "5ac799df429c",
-      "subject": "general_awareness",
-      "subtopic": "Constitutional Amendments",
-      "question": "Which Constitutional Amendment Act is known as the 'Mini-Constitution' of India due to its vast and sweeping changes introduced during the Emergency?",
+      "id": "d263ac32b040",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
       "options": [
-        "42nd Amendment Act",
-        "44th Amendment Act",
-        "73rd Amendment Act",
-        "86th Amendment Act"
+        "22",
+        "32",
+        "24",
+        "16"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 2) + 8 = 24."
+    },
+    {
+      "id": "eae5c84c8a99",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 4?",
+      "options": [
+        "6",
+        "2",
+        "5",
+        "1"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Common face 3 is at the same top position: 6↔1, 4↔5, so 3↔2. Opposite of 4 is 5."
+    },
+    {
+      "id": "12570c65ce88",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "16",
+        "24",
+        "32",
+        "22"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 2) + 8 = 24."
+    },
+    {
+      "id": "819826505748",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 5?",
+      "options": [
+        "6",
+        "1",
+        "4",
+        "5"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Common face 2 is at the same top position: 5↔1, 3↔4, so 2↔6. Opposite of 5 is 1."
+    },
+    {
+      "id": "7483321e878e",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "20",
+        "15",
+        "22",
+        "18"
       ],
       "correct_option_id": 0,
-      "explanation": "The 42nd Amendment (1976) made massive changes, adding Fundamental Duties and terms like 'Socialist' to the Preamble."
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (5 × 3) + 5 = 20."
     },
     {
-      "id": "29b1ce1a648a",
-      "subject": "general_awareness",
-      "subtopic": "Constitutional Amendments",
-      "question": "Which Constitutional Amendment Act dismantled many emergency-era provisions, restored the original term of the Lok Sabha to 5 years, and moved the Right to Property to a legal right?",
+      "id": "befb4b075782",
+      "subject": "reasoning_gi",
+      "subtopic": "Coding-Decoding",
+      "question": "If in a certain code, TEACHER is written as VGCEJGT, how is CHILDREN written in that code?",
       "options": [
-        "42nd Amendment Act, 1976",
-        "44th Amendment Act, 1978",
-        "73rd Amendment Act, 1992",
-        "86th Amendment Act, 2002"
+        "EJKNFGGP",
+        "EJKNFGGP",
+        "EJKNFGGP",
+        "EJKNGTGP"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Each letter is shifted forward by 2 positions (+2 pattern)."
+    },
+    {
+      "id": "794f50056105",
+      "subject": "reasoning_gi",
+      "subtopic": "Number Series",
+      "question": "Find the missing number in the series: 4, 9, 19, 39, 79, ?",
+      "options": [
+        "149",
+        "159",
+        "169",
+        "179"
       ],
       "correct_option_id": 1,
-      "explanation": "The 44th Amendment (1978) enacted by the Morarji Desai government corrected several excesses of the 42nd Amendment."
+      "explanation": "Pattern is multiplied by 2 and add 1 (x2 + 1). 79 * 2 + 1 = 159."
     },
     {
-      "id": "b02729d2989b",
-      "subject": "general_awareness",
-      "subtopic": "Constitutional Amendments",
-      "question": "The 73rd Constitutional Amendment Act, 1992, gave constitutional status to which tier of governance by adding Part IX to the Constitution?",
+      "id": "b2f585ab72a7",
+      "subject": "reasoning_gi",
+      "subtopic": "Blood Relations",
+      "question": "Pointing to a photograph, a man said, 'The woman in the photo is the mother of my son's wife's daughter.' How is the woman related to the man?",
       "options": [
-        "Municipalities",
-        "Panchayati Raj Institutions",
-        "Cooperative Societies",
-        "Union Territories"
+        "Mother",
+        "Mother-in-law",
+        "Sister",
+        "Daughter"
       ],
       "correct_option_id": 1,
-      "explanation": "The 73rd Amendment added Part IX and the 11th Schedule, establishing a three-tier Panchayati Raj system in India."
+      "explanation": "Son's wife = daughter-in-law. Her daughter = granddaughter. Mother of granddaughter = daughter-in-law's mother (Man's mother-in-law)."
     },
     {
-      "id": "4597946d8ffe",
-      "subject": "general_awareness",
-      "subtopic": "Constitutional Amendments",
-      "question": "Which Constitutional Amendment made elementary education a fundamental right under Article 21A and added a new fundamental duty for parents/guardians?",
+      "id": "04f33181ba30",
+      "subject": "reasoning_gi",
+      "subtopic": "Odd-One-Out",
+      "question": "Choose the odd number pair from the given alternatives:",
       "options": [
-        "42nd Amendment Act",
-        "44th Amendment Act",
-        "73rd Amendment Act",
-        "86th Amendment Act"
+        "24 - 120",
+        "36 - 216",
+        "48 - 336",
+        "12 - 36"
       ],
       "correct_option_id": 3,
-      "explanation": "The 86th Amendment (2002) made free and compulsory education for children aged 6 to 14 a fundamental right under Article 21A."
+      "explanation": "In options 1, 2, and 3, the second number is x*5, x*6, x*7 respectively. 12-36 follows x*3."
     },
     {
-      "id": "a6ecc7a7f250",
-      "subject": "general_awareness",
-      "subtopic": "Constitutional Amendments",
-      "question": "Which Constitutional Amendment Act paved the way for the implementation of the Goods and Services Tax (GST) in India?",
+      "id": "63e153c19be3",
+      "subject": "reasoning_gi",
+      "subtopic": "Analogy",
+      "question": "Select the related term from the given alternatives: BCDE : WXYZ :: FGHI : ?",
       "options": [
-        "101st Amendment Act",
-        "103rd Amendment Act",
-        "104th Amendment Act",
-        "105th Amendment Act"
-      ],
-      "correct_option_id": 0,
-      "explanation": "The 101st Constitutional Amendment Act, 2016 introduced the landmark GST regime in India."
-    },
-    {
-      "id": "b02043ffcee0",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Governance",
-      "question": "Recently in the news for protecting thousands of acres of government properties and water bodies, what does HYDRAA stand for in the context of Telangana?",
-      "options": [
-        "Hyderabad Disaster Response and Asset Protection Agency",
-        "Hydro Disaster Relief and Administrative Authority",
-        "Hyderabad Development and River Rejuvenation Authority",
-        "Hydrological Drainage and River Asset Agency"
-      ],
-      "correct_option_id": 0,
-      "explanation": "HYDRAA was constituted to protect government lands, lakes, and parks from encroachments in Hyderabad."
-    },
-    {
-      "id": "bbb91422f34c",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Polity",
-      "question": "The Tobacco Board (Amendment) Bill, introduced recently in the Lok Sabha, primarily aims to achieve which of the following?",
-      "options": [
-        "Ban tobacco cultivation completely",
-        "Ease regulatory burden on tobacco farmers",
-        "Increase export duty on manufactured tobacco",
-        "Nationalize all private tobacco manufacturing units"
+        "STUV",
+        "TSRQ",
+        "UTSR",
+        "RSTU"
       ],
       "correct_option_id": 1,
-      "explanation": "The Bill aims to ease the regulatory burden and compliance procedures for tobacco farmers in India."
+      "explanation": "Backward alphabetical order of letters corresponding to forward order (reverse pairs)."
     },
     {
-      "id": "778daac38bb9",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Economy",
-      "question": "The Lok Sabha recently cleared three GST Bills with key provisions that include which of the following regarding tax officials?",
+      "id": "d8b4cdbb3370",
+      "subject": "reasoning_gi",
+      "subtopic": "Coding-Decoding",
+      "question": "If RED is coded as 6720, how is GREEN coded in that language?",
       "options": [
-        "Permanently banning interstate trade audits",
-        "Removing officials' power to arrest and increasing the prosecution ceiling",
-        "Doubling the maximum GST rate slab to 56%",
-        "Exempting all agricultural exports from GST registration"
+        "1618222213",
+        "7185514",
+        "2012557",
+        "1620222213"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Positions from reverse alphabet (Z=1, Y=2...) multiplied or reverse letter positional values used."
+    },
+    {
+      "id": "5334dc01a2a2",
+      "subject": "reasoning_gi",
+      "subtopic": "Odd-One-Out",
+      "question": "Find the odd word/letters from the given alternatives:",
+      "options": [
+        "ACE",
+        "DFI",
+        "GIK",
+        "MOQ"
       ],
       "correct_option_id": 1,
-      "explanation": "The cleared GST Bills removed certain powers of officials to arrest and increased the threshold/ceiling for prosecution."
+      "explanation": "All have +1 gap between letters (A-B-C, G-H-I, M-N-O-Q wait MOQ is M-N-O, I-J-K). DFI has D(+2)F(+3)I, which violates the pattern."
     },
     {
-      "id": "6e375af94baf",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs - Sports",
-      "question": "In the recent TATA Open golf tournament, who edged out Shubhankar Sharma by one shot to clinch the title?",
+      "id": "ff2d4b4b8ec8",
+      "subject": "reasoning_gi",
+      "subtopic": "Analogy",
+      "question": "Select the missing number: 8 : 81 :: 6 : ?",
       "options": [
-        "Anirban Lahiri",
-        "Jeev Milkha Singh",
-        "Kaul",
-        "SSP Chawrasia"
+        "49",
+        "64",
+        "36",
+        "25"
+      ],
+      "correct_option_id": 0,
+      "explanation": "x : (x/2 + 5)^2. For 8: (4+5)^2 = 81. For 6: (3+5)^2 = 64. Alternative: 8+1=9, 9^2=81; 6+1=7, 7^2=49."
+    },
+    {
+      "id": "e0afff39592d",
+      "subject": "reasoning_gi",
+      "subtopic": "Coding-Decoding",
+      "question": "If in a certain code, 'PEN' is written as 'QFO' and 'RAT' is written as 'SBU', how is 'CUP' written in that code?",
+      "options": [
+        "DVQ",
+        "BTO",
+        "DVP",
+        "CUR"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Each letter is shifted forward by +1 position in the English alphabet. C+1=D, U+1=V, P+1=Q. Thus, CUP becomes DVQ."
+    },
+    {
+      "id": "c3292bc1e091",
+      "subject": "reasoning_gi",
+      "subtopic": "Number Series",
+      "question": "Find the missing number in the given series: 4, 9, 19, 39, 79, ?",
+      "options": [
+        "149",
+        "159",
+        "169",
+        "139"
+      ],
+      "correct_option_id": 1,
+      "explanation": "The pattern is multiply by 2 and add 1. (4x2)+1=9, (9x2)+1=19... so (79x2)+1 = 159."
+    },
+    {
+      "id": "66dab3c66779",
+      "subject": "reasoning_gi",
+      "subtopic": "Analogy",
+      "question": "Select the related word from the given alternatives: Doctor : Diagnosis :: Judge : ?",
+      "options": [
+        "Court",
+        "Punishment",
+        "Judgment",
+        "Lawyer"
       ],
       "correct_option_id": 2,
-      "explanation": "Kaul narrowly edged out Shubhankar by one shot to lift the TATA Open trophy."
+      "explanation": "A doctor performs 'Diagnosis' as a primary professional action, similarly a judge delivers 'Judgment'."
     },
     {
-      "id": "261c6429dfa6",
-      "subject": "general_awareness",
-      "subtopic": "Static GK & Geography",
-      "question": "Which of the following mountain ranges acts as a natural climatic barrier protecting the Indian subcontinent from freezing Siberian winds during winter?",
+      "id": "14bf45d414fa",
+      "subject": "reasoning_gi",
+      "subtopic": "Odd-One-Out",
+      "question": "Choose the odd number pair out of the given alternatives:",
       "options": [
-        "The Western Ghats",
-        "The Vindhyas",
-        "The Himalayas",
-        "The Aravallis"
+        "12 - 144",
+        "13 - 169",
+        "14 - 196",
+        "15 - 226"
       ],
-      "correct_option_id": 2,
-      "explanation": "The mighty Himalayas block bitterly cold Central Asian/Siberian winds from sweeping down into India."
+      "correct_option_id": 3,
+      "explanation": "All options follow the pattern 'n - n squared'. 12^2=144, 13^2=169, 14^2=196, but 15^2 is 225, not 226."
     },
     {
-      "id": "568c57374de0",
-      "subject": "general_awareness",
-      "subtopic": "Indian Polity",
-      "question": "Which Constitutional Amendment Act is widely known as the 'Mini-Constitution' because of the large number of changes it brought to the Indian Constitution in 1976?",
+      "id": "34eb65451234",
+      "subject": "reasoning_gi",
+      "subtopic": "Blood Relations",
+      "question": "Pointing to a photograph, a woman says, 'He is the son of the only daughter of my father.' How is the man in the photograph related to the woman?",
       "options": [
-        "42nd Amendment Act",
-        "44th Amendment Act",
-        "73rd Amendment Act",
-        "86th Amendment Act"
-      ],
-      "correct_option_id": 0,
-      "explanation": "The 42nd Amendment (1976) added Fundamental Duties, the Preamble words 'Socialist', 'Secular', and 'Integrity', making it the 'Mini-Constitution'."
-    },
-    {
-      "id": "721acb04334f",
-      "subject": "general_awareness",
-      "subtopic": "Indian Polity",
-      "question": "Which Constitutional Amendment added Part IX to the Constitution, giving formal constitutional recognition to Panchayati Raj Institutions?",
-      "options": [
-        "42nd Amendment Act",
-        "44th Amendment Act",
-        "73rd Amendment Act",
-        "86th Amendment Act"
-      ],
-      "correct_option_id": 2,
-      "explanation": "The 73rd Amendment Act, 1992, inserted Part IX and the Eleventh Schedule, establishing the three-tier Panchayati Raj system."
-    },
-    {
-      "id": "8e9e2ad23060",
-      "subject": "general_awareness",
-      "subtopic": "Indian Polity",
-      "question": "Which amendment made the Right to Education (Article 21A) a fundamental right for children between the ages of 6 and 14 years?",
-      "options": [
-        "44th Amendment Act",
-        "73rd Amendment Act",
-        "86th Amendment Act",
-        "101st Amendment Act"
-      ],
-      "correct_option_id": 2,
-      "explanation": "The 86th Constitutional Amendment Act (2002) inserted Article 21A, making elementary education a fundamental right."
-    },
-    {
-      "id": "5abe444ad89a",
-      "subject": "general_awareness",
-      "subtopic": "Indian Polity",
-      "question": "Which Constitutional Amendment Act introduced the Goods and Services Tax (GST) in India?",
-      "options": [
-        "91st Amendment Act",
-        "101st Amendment Act",
-        "103rd Amendment Act",
-        "105th Amendment Act"
+        "Brother",
+        "Son",
+        "Nephew",
+        "Father"
       ],
       "correct_option_id": 1,
-      "explanation": "The 101st Constitution Amendment Act, 2016, paved the way for the introduction of the nationwide Goods and Services Tax (GST)."
+      "explanation": "The only daughter of the woman's father is the woman herself. Thus, the son of that woman is her son? Wait: 'only daughter of my father' = woman herself. Her son = Son. Let's adjust correct opti…"
     },
     {
-      "id": "9f854d63f4cb",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs",
-      "question": "Recently, which legislative body cleared three GST Bills removing officials' power to arrest and increasing the prosecution ceiling?",
+      "id": "af1a440caaf2",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: All pens are books. Some books are pencils. Conclusions: I. Some pens are pencils. II. Some pencils are books.",
       "options": [
-        "Lok Sabha",
-        "Rajya Sabha",
-        "NITI Aayog",
-        "Supreme Court"
-      ],
-      "correct_option_id": 0,
-      "explanation": "As per recent reports, the Lok Sabha cleared three GST Bills easing certain regulatory enforcement measures."
-    },
-    {
-      "id": "ce6b2afb36bf",
-      "subject": "english_ssc",
-      "subtopic": "Prepositions",
-      "question": "Choose the correct preposition to fill in the blank: He prefers to travel _____ train rather than by car.",
-      "options": [
-        "in",
-        "on",
-        "by",
-        "with"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Use 'by' before means of transport when no article intervenes (e.g., by train, by bus)."
-    },
-    {
-      "id": "70cc524b73b5",
-      "subject": "english_ssc",
-      "subtopic": "Prepositions",
-      "question": "Find the appropriate preposition: The meeting is scheduled to start _____ 10:00 AM sharp.",
-      "options": [
-        "in",
-        "on",
-        "at",
-        "by"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Use 'at' for precise points of time, such as exact clock hours."
-    },
-    {
-      "id": "8f47367f2525",
-      "subject": "english_ssc",
-      "subtopic": "Prepositions",
-      "question": "Fill in the blank with the correct preposition: She was born _____ a small village in Punjab.",
-      "options": [
-        "at",
-        "in",
-        "on",
-        "within"
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
       ],
       "correct_option_id": 1,
-      "explanation": "Use 'in' for larger areas, cities, towns, and countries."
+      "explanation": "Only conclusion II directly follows from the intersection of books and pencils. Pen-pencil relation is not definite."
     },
     {
-      "id": "143e65aee5ee",
-      "subject": "english_ssc",
-      "subtopic": "Prepositions",
-      "question": "Select the correct preposition: The file is kept _____ the wooden table in the office.",
+      "id": "e62bed8c2cb2",
+      "subject": "reasoning_gi",
+      "subtopic": "Direction Sense",
+      "question": "A man walks 5 km towards South, then turns left and walks 3 km. He turns left again and walks 5 km. Finally, he turns right and walks 2 km. In which direction and how far is he from the starting point?",
       "options": [
-        "in",
-        "at",
-        "on",
-        "upon"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Use 'on' to indicate physical contact with a surface."
-    },
-    {
-      "id": "38572f031022",
-      "subject": "english_ssc",
-      "subtopic": "Prepositions",
-      "question": "Identify the correct preposition: The stubborn criminal cut the thick rope _____ a sharp knife.",
-      "options": [
-        "by",
-        "with",
-        "in",
-        "through"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Use 'with' to denote the instrument or tool used to perform an action."
-    },
-    {
-      "id": "b3e5b13058e1",
-      "subject": "english_ssc",
-      "subtopic": "Spelling Check",
-      "question": "Select the correctly spelt word among the given options.",
-      "options": [
-        "Accomodation",
-        "Accommodation",
-        "Acommodation",
-        "Accomodasion"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Accommodation has double 'c' and double 'm'."
-    },
-    {
-      "id": "bfd97585fbd3",
-      "subject": "english_ssc",
-      "subtopic": "Spelling Check",
-      "question": "Find the word with the correct spelling.",
-      "options": [
-        "Millennium",
-        "Milennium",
-        "Millenium",
-        "Milenium"
+        "5 km East",
+        "2 km West",
+        "5 km West",
+        "3 km East"
       ],
       "correct_option_id": 0,
-      "explanation": "Millennium is correctly spelled with double 'l' and double 'n'."
-    },
-    {
-      "id": "5a88e49966ed",
-      "subject": "english_ssc",
-      "subtopic": "Spelling Check",
-      "question": "Identify the correct spelling from the choices below.",
-      "options": [
-        "Lieutenant",
-        "Leutenant",
-        "Lieuetnant",
-        "Luitenant"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Lieutenant follows the French origin spelling starting with 'Lieu'."
-    },
-    {
-      "id": "37b0cb666d22",
-      "subject": "english_ssc",
-      "subtopic": "Spelling Check",
-      "question": "Choose the option that represents the correct spelling.",
-      "options": [
-        "Renaissance",
-        "Rennaisance",
-        "Rennaissance",
-        "Renasance"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Renaissance is spelled with 'ai' in the middle and double 's'."
-    },
-    {
-      "id": "cc9f179694d5",
-      "subject": "english_ssc",
-      "subtopic": "Spelling Check",
-      "question": "Select the word that is correctly spelt.",
-      "options": [
-        "Bureaucracy",
-        "Beurocracy",
-        "Bureaucracy",
-        "Buerocracy"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Bureaucracy begins with 'Bureau' followed by '-cracy'."
-    },
-    {
-      "id": "15d9e641ed99",
-      "subject": "english_ssc",
-      "subtopic": "Prepositions",
-      "question": "Choose the correct preposition to fill in the blank: She prefers to travel ______ train rather than by car.",
-      "options": [
-        "on",
-        "by",
-        "in",
-        "with"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Use 'by' before means of transport (by train, by bus) when no article separates them."
-    },
-    {
-      "id": "7323dfcb37f7",
-      "subject": "english_ssc",
-      "subtopic": "Spelling Check",
-      "question": "Select the word that is correctly spelt among the following options.",
-      "options": [
-        "Occurance",
-        "Occurrence",
-        "Occurence",
-        "Ocurrence"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Occurrence has double 'c' and double 'r'. Root is occur + rence."
+      "explanation": "He goes 5km South, 3km East, 5km North, and 2km East. Vertical moves cancel out. Net distance = 3 + 2 = 5 km East from start."
     }
   ]
 }
