@@ -1,285 +1,145 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "questions": [
     {
-      "id": "d263ac32b040",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "id": "c0f31e9389dd",
+      "subject": "computer_tier2",
+      "subtopic": "PAN",
+      "question": "Which type of computer network is typically established within a range of 10 meters around a single person?",
       "options": [
-        "22",
-        "32",
-        "24",
-        "16"
+        "LAN",
+        "MAN",
+        "PAN",
+        "WAN"
       ],
       "correct_option_id": 2,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 2) + 8 = 24."
+      "explanation": "PAN stands for Personal Area Network, used for devices centered around an individual's workspace."
     },
     {
-      "id": "eae5c84c8a99",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 4?",
+      "id": "91dab1223490",
+      "subject": "computer_tier2",
+      "subtopic": "Topologies",
+      "question": "In which network topology is every device connected to a central hub, switch, or computer?",
       "options": [
-        "6",
-        "2",
-        "5",
-        "1"
+        "Bus topology",
+        "Star topology",
+        "Ring topology",
+        "Mesh topology"
+      ],
+      "correct_option_id": 1,
+      "explanation": "In a star topology, all nodes are individually connected to a central connection point like a hub or switch."
+    },
+    {
+      "id": "69636a980a47",
+      "subject": "computer_tier2",
+      "subtopic": "WAN",
+      "question": "Which of the following is considered the largest wide-area network connecting millions of computers globally?",
+      "options": [
+        "Ethernet",
+        "Internet",
+        "Intranet",
+        "Extranet"
+      ],
+      "correct_option_id": 1,
+      "explanation": "The Internet is a global system of interconnected government, academic, corporate, and public computer networks."
+    },
+    {
+      "id": "387b0d6f861e",
+      "subject": "computer_tier2",
+      "subtopic": "LAN",
+      "question": "Which network type is typically confined to a single room, building, or office campus?",
+      "options": [
+        "MAN",
+        "WAN",
+        "LAN",
+        "PAN"
       ],
       "correct_option_id": 2,
-      "explanation": "Common face 3 is at the same top position: 6↔1, 4↔5, so 3↔2. Opposite of 4 is 5."
+      "explanation": "LAN (Local Area Network) connects computers and devices within a limited geographical area like an office or home."
     },
     {
-      "id": "12570c65ce88",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "id": "1a6e4cc5dd60",
+      "subject": "computer_tier2",
+      "subtopic": "Topologies",
+      "question": "Which network topology features devices connected in a closed loop, where data travels in only one direction?",
       "options": [
-        "16",
-        "24",
-        "32",
-        "22"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 2) + 8 = 24."
-    },
-    {
-      "id": "819826505748",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 5?",
-      "options": [
-        "6",
-        "1",
-        "4",
-        "5"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Common face 2 is at the same top position: 5↔1, 3↔4, so 2↔6. Opposite of 5 is 1."
-    },
-    {
-      "id": "7483321e878e",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "20",
-        "15",
-        "22",
-        "18"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (5 × 3) + 5 = 20."
-    },
-    {
-      "id": "befb4b075782",
-      "subject": "reasoning_gi",
-      "subtopic": "Coding-Decoding",
-      "question": "If in a certain code, TEACHER is written as VGCEJGT, how is CHILDREN written in that code?",
-      "options": [
-        "EJKNFGGP",
-        "EJKNFGGP",
-        "EJKNFGGP",
-        "EJKNGTGP"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted forward by 2 positions (+2 pattern)."
-    },
-    {
-      "id": "794f50056105",
-      "subject": "reasoning_gi",
-      "subtopic": "Number Series",
-      "question": "Find the missing number in the series: 4, 9, 19, 39, 79, ?",
-      "options": [
-        "149",
-        "159",
-        "169",
-        "179"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Pattern is multiplied by 2 and add 1 (x2 + 1). 79 * 2 + 1 = 159."
-    },
-    {
-      "id": "b2f585ab72a7",
-      "subject": "reasoning_gi",
-      "subtopic": "Blood Relations",
-      "question": "Pointing to a photograph, a man said, 'The woman in the photo is the mother of my son's wife's daughter.' How is the woman related to the man?",
-      "options": [
-        "Mother",
-        "Mother-in-law",
-        "Sister",
-        "Daughter"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Son's wife = daughter-in-law. Her daughter = granddaughter. Mother of granddaughter = daughter-in-law's mother (Man's mother-in-law)."
-    },
-    {
-      "id": "04f33181ba30",
-      "subject": "reasoning_gi",
-      "subtopic": "Odd-One-Out",
-      "question": "Choose the odd number pair from the given alternatives:",
-      "options": [
-        "24 - 120",
-        "36 - 216",
-        "48 - 336",
-        "12 - 36"
-      ],
-      "correct_option_id": 3,
-      "explanation": "In options 1, 2, and 3, the second number is x*5, x*6, x*7 respectively. 12-36 follows x*3."
-    },
-    {
-      "id": "63e153c19be3",
-      "subject": "reasoning_gi",
-      "subtopic": "Analogy",
-      "question": "Select the related term from the given alternatives: BCDE : WXYZ :: FGHI : ?",
-      "options": [
-        "STUV",
-        "TSRQ",
-        "UTSR",
-        "RSTU"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Backward alphabetical order of letters corresponding to forward order (reverse pairs)."
-    },
-    {
-      "id": "d8b4cdbb3370",
-      "subject": "reasoning_gi",
-      "subtopic": "Coding-Decoding",
-      "question": "If RED is coded as 6720, how is GREEN coded in that language?",
-      "options": [
-        "1618222213",
-        "7185514",
-        "2012557",
-        "1620222213"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Positions from reverse alphabet (Z=1, Y=2...) multiplied or reverse letter positional values used."
-    },
-    {
-      "id": "5334dc01a2a2",
-      "subject": "reasoning_gi",
-      "subtopic": "Odd-One-Out",
-      "question": "Find the odd word/letters from the given alternatives:",
-      "options": [
-        "ACE",
-        "DFI",
-        "GIK",
-        "MOQ"
-      ],
-      "correct_option_id": 1,
-      "explanation": "All have +1 gap between letters (A-B-C, G-H-I, M-N-O-Q wait MOQ is M-N-O, I-J-K). DFI has D(+2)F(+3)I, which violates the pattern."
-    },
-    {
-      "id": "ff2d4b4b8ec8",
-      "subject": "reasoning_gi",
-      "subtopic": "Analogy",
-      "question": "Select the missing number: 8 : 81 :: 6 : ?",
-      "options": [
-        "49",
-        "64",
-        "36",
-        "25"
-      ],
-      "correct_option_id": 0,
-      "explanation": "x : (x/2 + 5)^2. For 8: (4+5)^2 = 81. For 6: (3+5)^2 = 64. Alternative: 8+1=9, 9^2=81; 6+1=7, 7^2=49."
-    },
-    {
-      "id": "e0afff39592d",
-      "subject": "reasoning_gi",
-      "subtopic": "Coding-Decoding",
-      "question": "If in a certain code, 'PEN' is written as 'QFO' and 'RAT' is written as 'SBU', how is 'CUP' written in that code?",
-      "options": [
-        "DVQ",
-        "BTO",
-        "DVP",
-        "CUR"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Each letter is shifted forward by +1 position in the English alphabet. C+1=D, U+1=V, P+1=Q. Thus, CUP becomes DVQ."
-    },
-    {
-      "id": "c3292bc1e091",
-      "subject": "reasoning_gi",
-      "subtopic": "Number Series",
-      "question": "Find the missing number in the given series: 4, 9, 19, 39, 79, ?",
-      "options": [
-        "149",
-        "159",
-        "169",
-        "139"
-      ],
-      "correct_option_id": 1,
-      "explanation": "The pattern is multiply by 2 and add 1. (4x2)+1=9, (9x2)+1=19... so (79x2)+1 = 159."
-    },
-    {
-      "id": "66dab3c66779",
-      "subject": "reasoning_gi",
-      "subtopic": "Analogy",
-      "question": "Select the related word from the given alternatives: Doctor : Diagnosis :: Judge : ?",
-      "options": [
-        "Court",
-        "Punishment",
-        "Judgment",
-        "Lawyer"
+        "Star",
+        "Bus",
+        "Ring",
+        "Mesh"
       ],
       "correct_option_id": 2,
-      "explanation": "A doctor performs 'Diagnosis' as a primary professional action, similarly a judge delivers 'Judgment'."
+      "explanation": "A ring topology connects devices in a circular loop, passing data sequentially from one node to the next."
     },
     {
-      "id": "14bf45d414fa",
-      "subject": "reasoning_gi",
-      "subtopic": "Odd-One-Out",
-      "question": "Choose the odd number pair out of the given alternatives:",
+      "id": "dd88f5f4ee61",
+      "subject": "computer_tier2",
+      "subtopic": "MAN",
+      "question": "Which network spans across an entire city or town, bridging multiple LANs together?",
       "options": [
-        "12 - 144",
-        "13 - 169",
-        "14 - 196",
-        "15 - 226"
-      ],
-      "correct_option_id": 3,
-      "explanation": "All options follow the pattern 'n - n squared'. 12^2=144, 13^2=169, 14^2=196, but 15^2 is 225, not 226."
-    },
-    {
-      "id": "34eb65451234",
-      "subject": "reasoning_gi",
-      "subtopic": "Blood Relations",
-      "question": "Pointing to a photograph, a woman says, 'He is the son of the only daughter of my father.' How is the man in the photograph related to the woman?",
-      "options": [
-        "Brother",
-        "Son",
-        "Nephew",
-        "Father"
+        "PAN",
+        "MAN",
+        "LAN",
+        "WAN"
       ],
       "correct_option_id": 1,
-      "explanation": "The only daughter of the woman's father is the woman herself. Thus, the son of that woman is her son? Wait: 'only daughter of my father' = woman herself. Her son = Son. Let's adjust correct opti…"
+      "explanation": "MAN stands for Metropolitan Area Network, covering an area larger than a LAN but smaller than a WAN, typically an entire city."
     },
     {
-      "id": "af1a440caaf2",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: All pens are books. Some books are pencils. Conclusions: I. Some pens are pencils. II. Some pencils are books.",
+      "id": "08a6b8d8723d",
+      "subject": "computer_tier2",
+      "subtopic": "Topologies",
+      "question": "Which network topology uses a single backbone cable (bus) to which all network devices are attached?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
+        "Mesh topology",
+        "Bus topology",
+        "Star topology",
+        "Ring topology"
       ],
       "correct_option_id": 1,
-      "explanation": "Only conclusion II directly follows from the intersection of books and pencils. Pen-pencil relation is not definite."
+      "explanation": "Bus topology relies on a single central cable, called a bus or backbone, to transmit data packets."
     },
     {
-      "id": "e62bed8c2cb2",
-      "subject": "reasoning_gi",
-      "subtopic": "Direction Sense",
-      "question": "A man walks 5 km towards South, then turns left and walks 3 km. He turns left again and walks 5 km. Finally, he turns right and walks 2 km. In which direction and how far is he from the starting point?",
+      "id": "c5b706c05ce5",
+      "subject": "computer_tier2",
+      "subtopic": "Topologies",
+      "question": "In which network topology is every node connected directly to every other node, providing maximum redundancy?",
       "options": [
-        "5 km East",
-        "2 km West",
-        "5 km West",
-        "3 km East"
+        "Mesh topology",
+        "Star topology",
+        "Ring topology",
+        "Bus topology"
       ],
       "correct_option_id": 0,
-      "explanation": "He goes 5km South, 3km East, 5km North, and 2km East. Vertical moves cancel out. Net distance = 3 + 2 = 5 km East from start."
+      "explanation": "A mesh topology provides dedicated point-to-point links between every single node, ensuring high fault tolerance."
+    },
+    {
+      "id": "349a4ce21468",
+      "subject": "computer_tier2",
+      "subtopic": "Hardware",
+      "question": "What is the primary function of a network switch in a Local Area Network (LAN)?",
+      "options": [
+        "To amplify analog signals over long distances",
+        "To connect different types of WANs",
+        "To forward data packets between devices within the same network",
+        "To block unauthorized internet traffic"
+      ],
+      "correct_option_id": 2,
+      "explanation": "A switch connects devices together on a computer network by using packet switching to receive and forward data."
+    },
+    {
+      "id": "ad83d610e4fb",
+      "subject": "computer_tier2",
+      "subtopic": "Topologies",
+      "question": "Which of the following is a hybrid network topology that combines characteristics of Star and Bus topologies?",
+      "options": [
+        "Tree topology",
+        "Ring topology",
+        "Fully connected mesh",
+        "Point-to-point"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Tree topology integrates star and bus topologies into a hierarchical structure resembling branches on a tree."
     }
   ]
 }
