@@ -1,425 +1,285 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "questions": [
     {
-      "id": "c0f31e9389dd",
-      "subject": "computer_tier2",
-      "subtopic": "PAN",
-      "question": "Which type of computer network is typically established within a range of 10 meters around a single person?",
+      "id": "28f51b9e3be3",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
       "options": [
-        "LAN",
-        "MAN",
-        "PAN",
-        "WAN"
-      ],
-      "correct_option_id": 2,
-      "explanation": "PAN stands for Personal Area Network, used for devices centered around an individual's workspace."
-    },
-    {
-      "id": "91dab1223490",
-      "subject": "computer_tier2",
-      "subtopic": "Topologies",
-      "question": "In which network topology is every device connected to a central hub, switch, or computer?",
-      "options": [
-        "Bus topology",
-        "Star topology",
-        "Ring topology",
-        "Mesh topology"
-      ],
-      "correct_option_id": 1,
-      "explanation": "In a star topology, all nodes are individually connected to a central connection point like a hub or switch."
-    },
-    {
-      "id": "69636a980a47",
-      "subject": "computer_tier2",
-      "subtopic": "WAN",
-      "question": "Which of the following is considered the largest wide-area network connecting millions of computers globally?",
-      "options": [
-        "Ethernet",
-        "Internet",
-        "Intranet",
-        "Extranet"
-      ],
-      "correct_option_id": 1,
-      "explanation": "The Internet is a global system of interconnected government, academic, corporate, and public computer networks."
-    },
-    {
-      "id": "387b0d6f861e",
-      "subject": "computer_tier2",
-      "subtopic": "LAN",
-      "question": "Which network type is typically confined to a single room, building, or office campus?",
-      "options": [
-        "MAN",
-        "WAN",
-        "LAN",
-        "PAN"
-      ],
-      "correct_option_id": 2,
-      "explanation": "LAN (Local Area Network) connects computers and devices within a limited geographical area like an office or home."
-    },
-    {
-      "id": "1a6e4cc5dd60",
-      "subject": "computer_tier2",
-      "subtopic": "Topologies",
-      "question": "Which network topology features devices connected in a closed loop, where data travels in only one direction?",
-      "options": [
-        "Star",
-        "Bus",
-        "Ring",
-        "Mesh"
-      ],
-      "correct_option_id": 2,
-      "explanation": "A ring topology connects devices in a circular loop, passing data sequentially from one node to the next."
-    },
-    {
-      "id": "dd88f5f4ee61",
-      "subject": "computer_tier2",
-      "subtopic": "MAN",
-      "question": "Which network spans across an entire city or town, bridging multiple LANs together?",
-      "options": [
-        "PAN",
-        "MAN",
-        "LAN",
-        "WAN"
-      ],
-      "correct_option_id": 1,
-      "explanation": "MAN stands for Metropolitan Area Network, covering an area larger than a LAN but smaller than a WAN, typically an entire city."
-    },
-    {
-      "id": "08a6b8d8723d",
-      "subject": "computer_tier2",
-      "subtopic": "Topologies",
-      "question": "Which network topology uses a single backbone cable (bus) to which all network devices are attached?",
-      "options": [
-        "Mesh topology",
-        "Bus topology",
-        "Star topology",
-        "Ring topology"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Bus topology relies on a single central cable, called a bus or backbone, to transmit data packets."
-    },
-    {
-      "id": "c5b706c05ce5",
-      "subject": "computer_tier2",
-      "subtopic": "Topologies",
-      "question": "In which network topology is every node connected directly to every other node, providing maximum redundancy?",
-      "options": [
-        "Mesh topology",
-        "Star topology",
-        "Ring topology",
-        "Bus topology"
-      ],
-      "correct_option_id": 0,
-      "explanation": "A mesh topology provides dedicated point-to-point links between every single node, ensuring high fault tolerance."
-    },
-    {
-      "id": "349a4ce21468",
-      "subject": "computer_tier2",
-      "subtopic": "Hardware",
-      "question": "What is the primary function of a network switch in a Local Area Network (LAN)?",
-      "options": [
-        "To amplify analog signals over long distances",
-        "To connect different types of WANs",
-        "To forward data packets between devices within the same network",
-        "To block unauthorized internet traffic"
-      ],
-      "correct_option_id": 2,
-      "explanation": "A switch connects devices together on a computer network by using packet switching to receive and forward data."
-    },
-    {
-      "id": "ad83d610e4fb",
-      "subject": "computer_tier2",
-      "subtopic": "Topologies",
-      "question": "Which of the following is a hybrid network topology that combines characteristics of Star and Bus topologies?",
-      "options": [
-        "Tree topology",
-        "Ring topology",
-        "Fully connected mesh",
-        "Point-to-point"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Tree topology integrates star and bus topologies into a hierarchical structure resembling branches on a tree."
-    },
-    {
-      "id": "9ed3b5c939ff",
-      "subject": "quant_maths",
-      "subtopic": "Mensuration",
-      "question": "Find the curved surface area of a right circular cylinder of radius 14 cm and height 20 cm (π = 22/7).",
-      "options": [
-        "1765 cm²",
-        "1780 cm²",
-        "1760 cm²",
-        "1745 cm²"
-      ],
-      "correct_option_id": 2,
-      "explanation": "CSA = 2πrh = 2 × (22/7) × 14 × 20 = 1760 cm²."
-    },
-    {
-      "id": "bbfe054fef52",
-      "subject": "quant_maths",
-      "subtopic": "Profit & Loss",
-      "question": "An article bought for ₹800 is sold at a profit of 25%. What is its selling price?",
-      "options": [
-        "₹995",
-        "₹1005",
-        "₹1000",
-        "₹980"
-      ],
-      "correct_option_id": 2,
-      "explanation": "SP = CP × (1 + 25/100) = ₹800 × 1.25 = ₹1000."
-    },
-    {
-      "id": "27dcbf07cacc",
-      "subject": "quant_maths",
-      "subtopic": "SI & CI",
-      "question": "Find the difference between CI and SI on ₹1000 at 20% p.a. for 2 years.",
-      "options": [
-        "₹41",
-        "₹40",
-        "₹39",
-        "₹50"
-      ],
-      "correct_option_id": 1,
-      "explanation": "2-year diff = P × (R/100)² = 1000 × (20/100)² = ₹40."
-    },
-    {
-      "id": "fcdc3f0a2dfd",
-      "subject": "quant_maths",
-      "subtopic": "Time & Work",
-      "question": "A can finish a work in 12 days and B in 24 days. Working together, in how many days will they finish it?",
-      "options": [
-        "18 days",
-        "8 days",
-        "9 days",
-        "6 days"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Shortcut: (A×B)/(A+B) = (12×24)/(12+24) = 8 days."
-    },
-    {
-      "id": "bd8faba9f3fa",
-      "subject": "quant_maths",
-      "subtopic": "Geometry",
-      "question": "In the shown right triangle ABC (∠B = 90°), AB = 18 cm and BC = 80 cm. Find AC.",
-      "options": [
-        "82 cm",
-        "97 cm",
-        "67 cm",
-        "92 cm"
-      ],
-      "correct_option_id": 0,
-      "explanation": "By Pythagoras: AC = √(18² + 80²) = √(6724) = 82 cm."
-    },
-    {
-      "id": "3bbbf0c896d8",
-      "subject": "quant_maths",
-      "subtopic": "Algebra",
-      "question": "If x + 1/x = 5, what is the value of x² + 1/x²?",
-      "options": [
-        "24",
-        "23",
         "22",
-        "33"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Formula: x² + 1/x² = k² - 2 = 5² - 2 = 23."
-    },
-    {
-      "id": "7eae4598e463",
-      "subject": "quant_maths",
-      "subtopic": "Profit & Loss",
-      "question": "An article bought for ₹1200 is sold at a profit of 25%. What is its selling price?",
-      "options": [
-        "₹1500",
-        "₹1515",
-        "₹1490",
-        "₹1505"
-      ],
-      "correct_option_id": 0,
-      "explanation": "SP = CP × (1 + 25/100) = ₹1200 × 1.25 = ₹1500."
-    },
-    {
-      "id": "437dcbba7e58",
-      "subject": "quant_maths",
-      "subtopic": "Algebra",
-      "question": "If x + 1/x = 8, what is the value of x³ + 1/x³?",
-      "options": [
-        "483",
-        "488",
-        "503",
-        "508"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Formula: x³ + 1/x³ = k³ - 3k = 8³ - 3(8) = 488."
-    },
-    {
-      "id": "339d70b82e7d",
-      "subject": "quant_maths",
-      "subtopic": "Profit & Loss",
-      "question": "An article bought for ₹400 is sold at a profit of 12%. What is its selling price?",
-      "options": [
-        "₹468",
-        "₹463",
-        "₹448",
-        "₹438"
-      ],
-      "correct_option_id": 2,
-      "explanation": "SP = CP × (1 + 12/100) = ₹400 × 1.12 = ₹448."
-    },
-    {
-      "id": "ea1760ecba72",
-      "subject": "quant_maths",
-      "subtopic": "Time & Work",
-      "question": "A can finish a work in 10 days and B in 15 days. Working together, in how many days will they finish it?",
-      "options": [
-        "4 days",
-        "7 days",
-        "5 days",
-        "6 days"
+        "18",
+        "16",
+        "20"
       ],
       "correct_option_id": 3,
-      "explanation": "Shortcut: (A×B)/(A+B) = (10×15)/(10+15) = 6 days."
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 4) + 4 = 20."
     },
     {
-      "id": "78cf1b727b1c",
-      "subject": "quant_maths",
-      "subtopic": "Inlet Pipe",
-      "question": "Pipe A can fill an empty cistern in 12 hours. What part of the cistern will be filled in 4 hours?",
+      "id": "1acf1542c0d0",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 6?",
       "options": [
-        "1/4",
-        "1/3",
-        "1/2",
-        "2/3"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Part filled in 1 hour = 1/12. Part filled in 4 hours = 4/12 = 1/3."
-    },
-    {
-      "id": "12bad63bf7fb",
-      "subject": "quant_maths",
-      "subtopic": "Outlet Pipe",
-      "question": "An outlet pipe can empty a completely full cistern in 15 hours. How much time will it take to empty 3/5th of the cistern?",
-      "options": [
-        "6 hours",
-        "9 hours",
-        "10 hours",
-        "12 hours"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Total time = 15 hours. Time to empty 3/5th = (3/5) * 15 = 9 hours."
-    },
-    {
-      "id": "4060a5a43da3",
-      "subject": "quant_maths",
-      "subtopic": "Two Inlets",
-      "question": "Pipe P can fill a tank in 10 hours and Pipe Q can fill it in 15 hours. If both pipes are opened together, in how many hours will the tank be filled?",
-      "options": [
-        "5 hours",
-        "6 hours",
-        "7.5 hours",
-        "8 hours"
-      ],
-      "correct_option_id": 1,
-      "explanation": "LCM of 10 and 15 is 30. P's rate = 3 units/hr, Q's rate = 2 units/hr. Combined = 5 units/hr. Time = 30/5 = 6 hours."
-    },
-    {
-      "id": "901dd8eba51b",
-      "subject": "quant_maths",
-      "subtopic": "Inlet and Outlet",
-      "question": "An inlet pipe fills a tank in 6 hours, while an outlet pipe empties it in 8 hours. If both pipes are opened simultaneously on an empty tank, when will it be full?",
-      "options": [
-        "12 hours",
-        "18 hours",
-        "20 hours",
-        "24 hours"
-      ],
-      "correct_option_id": 3,
-      "explanation": "LCM of 6 and 8 is 24. Inlet = +4 units/hr, Outlet = -3 units/hr. Net = 1 unit/hr. Time = 24/1 = 24 hours."
-    },
-    {
-      "id": "932f05b22252",
-      "subject": "quant_maths",
-      "subtopic": "Efficiency Ratio",
-      "question": "Pipe A is twice as fast as Pipe B in filling a tank. If B alone takes 18 hours to fill the tank, how much time will both take together?",
-      "options": [
-        "5 hours",
-        "6 hours",
-        "9 hours",
-        "12 hours"
-      ],
-      "correct_option_id": 1,
-      "explanation": "A is 2x of B, so A takes 9 hours. LCM of 9 and 18 is 18. Combined rate = 2 + 1 = 3 units/hr. Time = 18/3 = 6 hours."
-    },
-    {
-      "id": "6dd1fb1aa5f9",
-      "subject": "quant_maths",
-      "subtopic": "Fractional Filling",
-      "question": "Two pipes A and B can fill a cistern in 20 and 30 hours respectively. Both are opened together, but pipe A is closed after 4 hours. How long will B take to fill the remaining cistern?",
-      "options": [
-        "16 hours",
-        "18 hours",
-        "20 hours",
-        "22 hours"
-      ],
-      "correct_option_id": 1,
-      "explanation": "LCM = 60. A=3, B=2. Work in 4 hrs = 4*(3+2) = 20. Remaining = 40. B takes 40/2 = 20 hours? Wait, calculation: 40/2 = 20. Let's check options: 20 is option 2. Correct option id is 2."
-    },
-    {
-      "id": "f7cce795e935",
-      "subject": "quant_maths",
-      "subtopic": "Three Pipes",
-      "question": "Three pipes A, B and C can fill a tank in 12, 15 and 20 hours respectively. If all three are opened together, how long will it take to fill the tank?",
-      "options": [
-        "4 hours",
-        "5 hours",
-        "6 hours",
-        "7 hours"
-      ],
-      "correct_option_id": 1,
-      "explanation": "LCM of 12, 15, 20 is 60. Rates: A=5, B=4, C=3. Total rate = 12 units/hr. Time = 60/12 = 5 hours."
-    },
-    {
-      "id": "0665f49b05f2",
-      "subject": "quant_maths",
-      "subtopic": "Partial Tank",
-      "question": "A pipe can fill a tank in 20 hours. Due to a leak at the bottom, it takes 25 hours to fill the tank. If the tank is full, how long will the leak take to empty it?",
-      "options": [
-        "80 hours",
-        "100 hours",
-        "120 hours",
-        "150 hours"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Pipe = 1/20, Pipe + Leak = 1/25. Leak = 1/20 - 1/25 = 5/100 - 4/100 = 1/100. Time = 100 hours."
-    },
-    {
-      "id": "56f99ade18f5",
-      "subject": "quant_maths",
-      "subtopic": "Pipe Capacities",
-      "question": "Pipe X can fill a tank in 12 hours and Pipe Y can empty it in 20 hours. Initially, 1/4th of the tank is filled. If both pipes are opened, when will the tank become empty?",
-      "options": [
-        "10 hours",
-        "12 hours",
-        "15 hours",
-        "20 hours"
+        "6",
+        "3",
+        "4",
+        "1"
       ],
       "correct_option_id": 2,
-      "explanation": "LCM of 12 and 20 is 60. X = +5, Y = -3. Net = +2 units/hr. Wait, if tank is to be emptied: X fills, Y empties, net is +2 (filling). Question implies how long to empty 1/4th. Let's adjust: X is o…"
+      "explanation": "Common face 6 is at the same top position: 5↔3, 2↔1, so 6↔4. Opposite of 6 is 4."
     },
     {
-      "id": "53a83dcd27ca",
-      "subject": "quant_maths",
-      "subtopic": "Alternative Operation",
-      "question": "Pipe A fills a tank in 10 hours and Pipe B empties it in 15 hours. If both are opened alternately for 1 hour each starting with A, in how many hours will the tank be filled?",
+      "id": "75d27af9c9c5",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
       "options": [
-        "55 hours",
-        "58 hours",
-        "60 hours",
-        "62 hours"
+        "46",
+        "50",
+        "48",
+        "40"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 5) + 8 = 48."
+    },
+    {
+      "id": "d02f2cff325d",
+      "subject": "reasoning_gi",
+      "subtopic": "Dice & Cubes",
+      "question": "Two positions of the same dice are shown. Which number is opposite to 1?",
+      "options": [
+        "1",
+        "5",
+        "6",
+        "2"
+      ],
+      "correct_option_id": 3,
+      "explanation": "Common face 1 is at the same top position: 5↔3, 6↔4, so 1↔2. Opposite of 1 is 2."
+    },
+    {
+      "id": "fd2c1e06311f",
+      "subject": "reasoning_gi",
+      "subtopic": "Missing Number Matrix",
+      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "options": [
+        "50",
+        "46",
+        "48",
+        "40"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 5) + 8 = 48."
+    },
+    {
+      "id": "6d19a139ecd6",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: All pens are books. All books are pencils. Conclusions: I. All pens are pencils. II. Some pencils are pens.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Inner to outer 'All' gives 'All' and 'Some'. Both conclusions directly follow from the nested Venn diagram."
+    },
+    {
+      "id": "de77fa76c9d4",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: Some cats are dogs. All dogs are animals. Conclusions: I. Some cats are animals. II. All cats are animals.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
       ],
       "correct_option_id": 0,
-      "explanation": "LCM=30. A=+3, B=-2. In 2 hours, net = 1 unit. In 56 hours, 28 units filled. In 57th hour, A fills 3 units and tank (30 units) is full. Wait, 28 units in 56 hrs. 56 + 2 = 58? Let's check: 56 hour…"
+      "explanation": "Intersection of cats and dogs combined with 'All dogs are animals' validates 'Some cats are animals'. 'All' is not certain."
+    },
+    {
+      "id": "f0e04c7daea8",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: No car is a bus. All buses are trains. Conclusions: I. No car is a train. II. Some trains are buses.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 1,
+      "explanation": "All buses are trains means the bus circle is inside train. Since no car is a bus, some part of train is definitely not car, but 'No car is a train' is false. Only II follows."
+    },
+    {
+      "id": "0a4a974617b5",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: All cups are plates. Some plates are spoons. Conclusions: I. Some cups are spoons. II. No cup is a spoon.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Either I or II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 2,
+      "explanation": "One positive and one negative statement with same terms forming a Complementary Pair (Some + No) gives 'Either I or II'."
+    },
+    {
+      "id": "f85d45136e66",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: Some flowers are roses. All roses are red. Conclusions: I. Some flowers are red. II. All red are flowers.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Connecting 'Some flowers are roses' and 'All roses are red' gives 'Some flowers are red'. Reverse 'All' is not certain."
+    },
+    {
+      "id": "ec64bae37d6f",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: All keys are locks. All locks are doors. Conclusions: I. All doors are keys. II. Some doors are keys.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Moving from outer (doors) to inner (keys) gives 'Some' relation, making II true and I false."
+    },
+    {
+      "id": "645064850b79",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: No man is mortal. All mortals are living. Conclusions: I. Some living are men. II. No man is living.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 3,
+      "explanation": "No direct definitive relation between men and living can be established to guarantee either conclusion."
+    },
+    {
+      "id": "3e47ed98f2b9",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: Some tables are chairs. Some chairs are wood. Conclusions: I. Some tables are wood. II. No table is wood.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Either I or II follows",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 3,
+      "explanation": "No direct link between tables and wood. Although Some + No forms a complementary pair, both premises are positive, so neither follows."
+    },
+    {
+      "id": "d78c2483cb40",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: All birds are animals. Some animals are fish. Conclusions: I. Some birds are fish. II. Some fish are animals.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Bird and fish have no direct intersection. 'Some animals are fish' directly gives 'Some fish are animals' by simple conversion."
+    },
+    {
+      "id": "1127f7ecc48e",
+      "subject": "reasoning_gi",
+      "subtopic": "Syllogisms",
+      "question": "Statements: All mangoes are fruits. No fruit is sweet. Conclusions: I. No mango is sweet. II. Some fruits are mangoes.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "correct_option_id": 2,
+      "explanation": "All mangoes are fruits + No fruit is sweet yields 'No mango is sweet'. 'All mangoes are fruits' yields 'Some fruits are mangoes'. Both follow."
+    },
+    {
+      "id": "3f2f68c02ecc",
+      "subject": "reasoning_gi",
+      "subtopic": "Basic Syllogism",
+      "question": "Statements: 1. All pens are books. 2. All books are pencils. Conclusions: I. All pens are pencils. II. Some pencils are pens.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Pen circle is inside Book, Book circle is inside Pencil. Thus, All pens are pencils and Some pencils are pens are both true."
+    },
+    {
+      "id": "d607767a3cc8",
+      "subject": "reasoning_gi",
+      "subtopic": "Basic Syllogism",
+      "question": "Statements: 1. Some cats are dogs. 2. All dogs are animals. Conclusions: I. Some cats are animals. II. All cats are animals.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Intersection of cats and dogs combined with 'All dogs are animals' guarantees that some cats are animals. 'All' is not definitively known."
+    },
+    {
+      "id": "81ccf131cfe7",
+      "subject": "reasoning_gi",
+      "subtopic": "Basic Syllogism",
+      "question": "Statements: 1. No flower is red. 2. All roses are flowers. Conclusions: I. No rose is red. II. Some flowers are roses.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Since all roses are flowers and no flower is red, no rose can be red (I follows). Also, roses are inside flowers, so some flowers are roses (II follows)."
+    },
+    {
+      "id": "39c4065c8159",
+      "subject": "reasoning_gi",
+      "subtopic": "Basic Syllogism",
+      "question": "Statements: 1. Some tables are chairs. 2. Some chairs are wood. Conclusions: I. Some tables are wood. II. No table is wood.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Either I or II follows",
+        "Neither conclusion I nor II follows"
+      ],
+      "correct_option_id": 2,
+      "explanation": "No direct relation is given between tables and wood, so both definite conclusions are false. However, they form a complementary pair ('Some' and 'No' for the same subjects), but wait, the comple…"
+    },
+    {
+      "id": "09df582fbc06",
+      "subject": "reasoning_gi",
+      "subtopic": "Basic Syllogism",
+      "question": "Statements: 1. All cars are vehicles. 2. No vehicle is a toy. Conclusions: I. No car is a toy. II. Some vehicles are cars.",
+      "options": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Since cars are inside vehicles and no vehicle is a toy, no car can be a toy (I). Vehicles contain cars, so some vehicles are cars (II)."
     }
   ]
 }
