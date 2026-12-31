@@ -1,285 +1,145 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "questions": [
     {
-      "id": "28f51b9e3be3",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
+      "id": "a5fa261c2f8a",
+      "subject": "computer_tier2",
+      "subtopic": "OSI Layer",
+      "question": "Which layer of the OSI model is responsible for process-to-process delivery of the entire message?",
       "options": [
-        "22",
-        "18",
-        "16",
-        "20"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (4 × 4) + 4 = 20."
-    },
-    {
-      "id": "1acf1542c0d0",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 6?",
-      "options": [
-        "6",
-        "3",
-        "4",
-        "1"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Common face 6 is at the same top position: 5↔3, 2↔1, so 6↔4. Opposite of 6 is 4."
-    },
-    {
-      "id": "75d27af9c9c5",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "46",
-        "50",
-        "48",
-        "40"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 5) + 8 = 48."
-    },
-    {
-      "id": "d02f2cff325d",
-      "subject": "reasoning_gi",
-      "subtopic": "Dice & Cubes",
-      "question": "Two positions of the same dice are shown. Which number is opposite to 1?",
-      "options": [
-        "1",
-        "5",
-        "6",
-        "2"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Common face 1 is at the same top position: 5↔3, 6↔4, so 1↔2. Opposite of 1 is 2."
-    },
-    {
-      "id": "fd2c1e06311f",
-      "subject": "reasoning_gi",
-      "subtopic": "Missing Number Matrix",
-      "question": "Find the missing number (?) in the shown 3×3 matrix.",
-      "options": [
-        "50",
-        "46",
-        "48",
-        "40"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Rule per column: (Row1 × Row2) + Row1 = Row3. Here (8 × 5) + 8 = 48."
-    },
-    {
-      "id": "6d19a139ecd6",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: All pens are books. All books are pencils. Conclusions: I. All pens are pencils. II. Some pencils are pens.",
-      "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Inner to outer 'All' gives 'All' and 'Some'. Both conclusions directly follow from the nested Venn diagram."
-    },
-    {
-      "id": "de77fa76c9d4",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: Some cats are dogs. All dogs are animals. Conclusions: I. Some cats are animals. II. All cats are animals.",
-      "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Intersection of cats and dogs combined with 'All dogs are animals' validates 'Some cats are animals'. 'All' is not certain."
-    },
-    {
-      "id": "f0e04c7daea8",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: No car is a bus. All buses are trains. Conclusions: I. No car is a train. II. Some trains are buses.",
-      "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
+        "Network Layer",
+        "Transport Layer",
+        "Data Link Layer",
+        "Session Layer"
       ],
       "correct_option_id": 1,
-      "explanation": "All buses are trains means the bus circle is inside train. Since no car is a bus, some part of train is definitely not car, but 'No car is a train' is false. Only II follows."
+      "explanation": "The Transport layer ensures complete message delivery from source to destination process using ports."
     },
     {
-      "id": "0a4a974617b5",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: All cups are plates. Some plates are spoons. Conclusions: I. Some cups are spoons. II. No cup is a spoon.",
+      "id": "5b9cea57980f",
+      "subject": "computer_tier2",
+      "subtopic": "Protocols",
+      "question": "Which network protocol is primarily used to translate human-readable domain names into IP addresses?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Either I or II follows",
-        "Neither I nor II follows"
+        "DHCP",
+        "FTP",
+        "DNS",
+        "SMTP"
       ],
       "correct_option_id": 2,
-      "explanation": "One positive and one negative statement with same terms forming a Complementary Pair (Some + No) gives 'Either I or II'."
+      "explanation": "DNS (Domain Name System) translates website names like google.com into numeric IP addresses."
     },
     {
-      "id": "f85d45136e66",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: Some flowers are roses. All roses are red. Conclusions: I. Some flowers are red. II. All red are flowers.",
+      "id": "b2e2479e1526",
+      "subject": "computer_tier2",
+      "subtopic": "OSI Layer",
+      "question": "At which layer of the OSI model do routers operate to forward packets across different networks?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
+        "Physical Layer",
+        "Data Link Layer",
+        "Network Layer",
+        "Transport Layer"
       ],
-      "correct_option_id": 0,
-      "explanation": "Connecting 'Some flowers are roses' and 'All roses are red' gives 'Some flowers are red'. Reverse 'All' is not certain."
+      "correct_option_id": 2,
+      "explanation": "Routers operate at Layer 3 (Network Layer) using logical IP addresses for routing."
     },
     {
-      "id": "ec64bae37d6f",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: All keys are locks. All locks are doors. Conclusions: I. All doors are keys. II. Some doors are keys.",
+      "id": "00c94aa1a772",
+      "subject": "computer_tier2",
+      "subtopic": "Protocols",
+      "question": "Which port number is standardly used for secure web traffic (HTTPS)?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
+        "80",
+        "443",
+        "21",
+        "25"
       ],
       "correct_option_id": 1,
-      "explanation": "Moving from outer (doors) to inner (keys) gives 'Some' relation, making II true and I false."
+      "explanation": "HTTPS uses port 443 by default, whereas standard HTTP uses port 80."
     },
     {
-      "id": "645064850b79",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: No man is mortal. All mortals are living. Conclusions: I. Some living are men. II. No man is living.",
+      "id": "82bb5acc023f",
+      "subject": "computer_tier2",
+      "subtopic": "OSI Layer",
+      "question": "Data units at the Transport layer of the OSI model are typically referred to as what?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
+        "Frames",
+        "Packets",
+        "Segments",
+        "Bits"
       ],
-      "correct_option_id": 3,
-      "explanation": "No direct definitive relation between men and living can be established to guarantee either conclusion."
+      "correct_option_id": 2,
+      "explanation": "Transport layer data units are segments (TCP) or datagrams (UDP)."
     },
     {
-      "id": "3e47ed98f2b9",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: Some tables are chairs. Some chairs are wood. Conclusions: I. Some tables are wood. II. No table is wood.",
+      "id": "99336ff99868",
+      "subject": "computer_tier2",
+      "subtopic": "Protocols",
+      "question": "Which protocol is used for transferring web pages from a server to a web browser?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Either I or II follows",
-        "Neither I nor II follows"
+        "FTP",
+        "SMTP",
+        "HTTP",
+        "SNMP"
       ],
-      "correct_option_id": 3,
-      "explanation": "No direct link between tables and wood. Although Some + No forms a complementary pair, both premises are positive, so neither follows."
+      "correct_option_id": 2,
+      "explanation": "HTTP (Hypertext Transfer Protocol) enables fetching and displaying HTML web pages."
     },
     {
-      "id": "d78c2483cb40",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: All birds are animals. Some animals are fish. Conclusions: I. Some birds are fish. II. Some fish are animals.",
+      "id": "fd0ce2355c13",
+      "subject": "computer_tier2",
+      "subtopic": "OSI Layer",
+      "question": "Encryption, compression, and translation of data formats are typically handled by which OSI layer?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
+        "Application Layer",
+        "Presentation Layer",
+        "Session Layer",
+        "Transport Layer"
       ],
       "correct_option_id": 1,
-      "explanation": "Bird and fish have no direct intersection. 'Some animals are fish' directly gives 'Some fish are animals' by simple conversion."
+      "explanation": "Layer 6 (Presentation Layer) deals with syntax, encryption, and data compression."
     },
     {
-      "id": "1127f7ecc48e",
-      "subject": "reasoning_gi",
-      "subtopic": "Syllogisms",
-      "question": "Statements: All mangoes are fruits. No fruit is sweet. Conclusions: I. No mango is sweet. II. Some fruits are mangoes.",
+      "id": "3ea6efa6cbd4",
+      "subject": "computer_tier2",
+      "subtopic": "Protocols",
+      "question": "Which file transfer protocol uses the connectionless User Datagram Protocol (UDP) for simple transfers?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both I and II follow",
-        "Neither I nor II follows"
+        "FTP",
+        "SFTP",
+        "TFTP",
+        "HTTP"
       ],
       "correct_option_id": 2,
-      "explanation": "All mangoes are fruits + No fruit is sweet yields 'No mango is sweet'. 'All mangoes are fruits' yields 'Some fruits are mangoes'. Both follow."
+      "explanation": "TFTP (Trivial File Transfer Protocol) runs over UDP and lacks security/complex features of FTP."
     },
     {
-      "id": "3f2f68c02ecc",
-      "subject": "reasoning_gi",
-      "subtopic": "Basic Syllogism",
-      "question": "Statements: 1. All pens are books. 2. All books are pencils. Conclusions: I. All pens are pencils. II. Some pencils are pens.",
+      "id": "476fee5235c0",
+      "subject": "computer_tier2",
+      "subtopic": "OSI Layer",
+      "question": "MAC addresses operate at which layer of the OSI reference model?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both conclusions I and II follow",
-        "Neither conclusion I nor II follows"
+        "Physical Layer",
+        "Data Link Layer",
+        "Network Layer",
+        "Transport Layer"
       ],
-      "correct_option_id": 2,
-      "explanation": "Pen circle is inside Book, Book circle is inside Pencil. Thus, All pens are pencils and Some pencils are pens are both true."
+      "correct_option_id": 1,
+      "explanation": "Data Link Layer (Layer 2) uses physical MAC addresses for node-to-node frame delivery."
     },
     {
-      "id": "d607767a3cc8",
-      "subject": "reasoning_gi",
-      "subtopic": "Basic Syllogism",
-      "question": "Statements: 1. Some cats are dogs. 2. All dogs are animals. Conclusions: I. Some cats are animals. II. All cats are animals.",
+      "id": "111cef277c25",
+      "subject": "computer_tier2",
+      "subtopic": "Protocols",
+      "question": "Which TCP/IP protocol dynamically assigns IP addresses to devices on a network?",
       "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both conclusions I and II follow",
-        "Neither conclusion I nor II follows"
+        "DNS",
+        "DHCP",
+        "ARP",
+        "ICMP"
       ],
-      "correct_option_id": 0,
-      "explanation": "Intersection of cats and dogs combined with 'All dogs are animals' guarantees that some cats are animals. 'All' is not definitively known."
-    },
-    {
-      "id": "81ccf131cfe7",
-      "subject": "reasoning_gi",
-      "subtopic": "Basic Syllogism",
-      "question": "Statements: 1. No flower is red. 2. All roses are flowers. Conclusions: I. No rose is red. II. Some flowers are roses.",
-      "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both conclusions I and II follow",
-        "Neither conclusion I nor II follows"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Since all roses are flowers and no flower is red, no rose can be red (I follows). Also, roses are inside flowers, so some flowers are roses (II follows)."
-    },
-    {
-      "id": "39c4065c8159",
-      "subject": "reasoning_gi",
-      "subtopic": "Basic Syllogism",
-      "question": "Statements: 1. Some tables are chairs. 2. Some chairs are wood. Conclusions: I. Some tables are wood. II. No table is wood.",
-      "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Either I or II follows",
-        "Neither conclusion I nor II follows"
-      ],
-      "correct_option_id": 2,
-      "explanation": "No direct relation is given between tables and wood, so both definite conclusions are false. However, they form a complementary pair ('Some' and 'No' for the same subjects), but wait, the comple…"
-    },
-    {
-      "id": "09df582fbc06",
-      "subject": "reasoning_gi",
-      "subtopic": "Basic Syllogism",
-      "question": "Statements: 1. All cars are vehicles. 2. No vehicle is a toy. Conclusions: I. No car is a toy. II. Some vehicles are cars.",
-      "options": [
-        "Only conclusion I follows",
-        "Only conclusion II follows",
-        "Both conclusions I and II follow",
-        "Neither conclusion I nor II follows"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Since cars are inside vehicles and no vehicle is a toy, no car can be a toy (I). Vehicles contain cars, so some vehicles are cars (II)."
+      "correct_option_id": 1,
+      "explanation": "DHCP (Dynamic Host Configuration Protocol) automatically assigns IP configurations to clients."
     }
   ]
 }
