@@ -518,6 +518,286 @@
       ],
       "correct_option_id": 0,
       "explanation": "Modal verbs ('must + V1') in active voice change to 'modal + be + V3' in passive voice. Retain the exact modal ('must')."
+    },
+    {
+      "id": "8a364400241e",
+      "subject": "quant_maths",
+      "subtopic": "Algebra",
+      "question": "If x + 1/x = 7, what is the value of x³ + 1/x³?",
+      "options": [
+        "322",
+        "337",
+        "312",
+        "342"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Formula: x³ + 1/x³ = k³ - 3k = 7³ - 3(7) = 322."
+    },
+    {
+      "id": "3cc23b957f49",
+      "subject": "quant_maths",
+      "subtopic": "Profit & Loss",
+      "question": "An article bought for ₹600 is sold at a profit of 25%. What is its selling price?",
+      "options": [
+        "₹750",
+        "₹755",
+        "₹770",
+        "₹765"
+      ],
+      "correct_option_id": 0,
+      "explanation": "SP = CP × (1 + 25/100) = ₹600 × 1.25 = ₹750."
+    },
+    {
+      "id": "30fa9ac01dd7",
+      "subject": "quant_maths",
+      "subtopic": "SI & CI",
+      "question": "Find the difference between CI and SI on ₹750 at 20% p.a. for 2 years.",
+      "options": [
+        "₹29",
+        "₹30",
+        "₹40",
+        "₹27"
+      ],
+      "correct_option_id": 1,
+      "explanation": "2-year diff = P × (R/100)² = 750 × (20/100)² = ₹30."
+    },
+    {
+      "id": "f60e37a1bf9a",
+      "subject": "quant_maths",
+      "subtopic": "Geometry",
+      "question": "In the shown right triangle ABC (∠B = 90°), AB = 20 cm and BC = 21 cm. Find AC.",
+      "options": [
+        "19 cm",
+        "30 cm",
+        "29 cm",
+        "32 cm"
+      ],
+      "correct_option_id": 2,
+      "explanation": "By Pythagoras: AC = √(20² + 21²) = √(841) = 29 cm."
+    },
+    {
+      "id": "8b770211a897",
+      "subject": "quant_maths",
+      "subtopic": "Mensuration",
+      "question": "Find the curved surface area of a right circular cylinder of radius 7 cm and height 12 cm (π = 22/7).",
+      "options": [
+        "518 cm²",
+        "528 cm²",
+        "523 cm²",
+        "513 cm²"
+      ],
+      "correct_option_id": 1,
+      "explanation": "CSA = 2πrh = 2 × (22/7) × 7 × 12 = 528 cm²."
+    },
+    {
+      "id": "67bb36b497a1",
+      "subject": "quant_maths",
+      "subtopic": "Profit & Loss",
+      "question": "An article bought for ₹1200 is sold at a profit of 10%. What is its selling price?",
+      "options": [
+        "₹1320",
+        "₹1340",
+        "₹1330",
+        "₹1300"
+      ],
+      "correct_option_id": 0,
+      "explanation": "SP = CP × (1 + 10/100) = ₹1200 × 1.1 = ₹1320."
+    },
+    {
+      "id": "1a2c7ea2845d",
+      "subject": "quant_maths",
+      "subtopic": "SI & CI",
+      "question": "Find the difference between CI and SI on ₹8000 at 5% p.a. for 2 years.",
+      "options": [
+        "₹20",
+        "₹30",
+        "₹22",
+        "₹18"
+      ],
+      "correct_option_id": 0,
+      "explanation": "2-year diff = P × (R/100)² = 8000 × (5/100)² = ₹20."
+    },
+    {
+      "id": "988376c330de",
+      "subject": "quant_maths",
+      "subtopic": "Geometry",
+      "question": "In the shown right triangle ABC (∠B = 90°), AB = 10 cm and BC = 24 cm. Find AC.",
+      "options": [
+        "16 cm",
+        "31 cm",
+        "26 cm",
+        "29 cm"
+      ],
+      "correct_option_id": 2,
+      "explanation": "By Pythagoras: AC = √(10² + 24²) = √(676) = 26 cm."
+    },
+    {
+      "id": "fe776176302f",
+      "subject": "quant_maths",
+      "subtopic": "Algebra",
+      "question": "If x + 1/x = 4, what is the value of x² + 1/x²?",
+      "options": [
+        "4",
+        "12",
+        "14",
+        "15"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Formula: x² + 1/x² = k² - 2 = 4² - 2 = 14."
+    },
+    {
+      "id": "b7348f4443dc",
+      "subject": "quant_maths",
+      "subtopic": "Profit & Loss",
+      "question": "An article bought for ₹1000 is sold at a profit of 12%. What is its selling price?",
+      "options": [
+        "₹1110",
+        "₹1125",
+        "₹1140",
+        "₹1120"
+      ],
+      "correct_option_id": 3,
+      "explanation": "SP = CP × (1 + 12/100) = ₹1000 × 1.12 = ₹1120."
+    },
+    {
+      "id": "c7004f86e389",
+      "subject": "quant_maths",
+      "subtopic": "Train Crossing a Pole",
+      "question": "A train 120 meters long is running at a speed of 54 km/h. In what time will it pass an electric pole?",
+      "options": [
+        "6 seconds",
+        "8 seconds",
+        "10 seconds",
+        "12 seconds"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Speed = 54 * (5/18) = 15 m/s. Time = Distance / Speed = 120 / 15 = 8 seconds."
+    },
+    {
+      "id": "ceee77918416",
+      "subject": "quant_maths",
+      "subtopic": "Train Crossing a Platform",
+      "question": "A train of length 150 meters crosses a platform 250 meters long in 20 seconds. What is the speed of the train in km/h?",
+      "options": [
+        "54 km/h",
+        "72 km/h",
+        "90 km/h",
+        "108 km/h"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Total distance = 150 + 250 = 400m. Speed = 400/20 = 20 m/s. In km/h: 20 * (18/5) = 72 km/h."
+    },
+    {
+      "id": "f46fd4c809da",
+      "subject": "quant_maths",
+      "subtopic": "Relative Speed (Same Direction)",
+      "question": "Two trains are moving in the same direction at 60 km/h and 40 km/h. The faster train passes a man sitting in the slower train in 18 seconds. Find the length of the faster train.",
+      "options": [
+        "80 meters",
+        "90 meters",
+        "100 meters",
+        "120 meters"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Relative speed = 60 - 40 = 20 km/h = 20 * (5/18) = 50/9 m/s. Length = Relative speed * time = (50/9) * 18 = 100 meters."
+    },
+    {
+      "id": "6c87efb97472",
+      "subject": "quant_maths",
+      "subtopic": "Relative Speed (Opposite Direction)",
+      "question": "Train A (120 m) and Train B (130 m) are running in opposite directions at 50 km/h and 40 km/h respectively. In what time will they cross each other?",
+      "options": [
+        "8 seconds",
+        "9 seconds",
+        "10 seconds",
+        "12 seconds"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Relative speed = 50 + 40 = 90 km/h = 90 * (5/18) = 25 m/s. Total distance = 120 + 130 = 250m. Time = 250 / 25 = 10s."
+    },
+    {
+      "id": "8ef1f2562dd3",
+      "subject": "quant_maths",
+      "subtopic": "Train Crossing a Bridge",
+      "question": "A 200 m long train crosses a bridge of length 300 m at a speed of 72 km/h. Find the time taken.",
+      "options": [
+        "20 seconds",
+        "25 seconds",
+        "30 seconds",
+        "35 seconds"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Speed = 72 * (5/18) = 20 m/s. Total distance = 200 + 300 = 500m. Time = 500 / 20 = 25 seconds."
+    },
+    {
+      "id": "ec878f4e12f4",
+      "subject": "quant_maths",
+      "subtopic": "Speed Calculation from Pole Crossing",
+      "question": "A train takes 15 seconds to completely pass a stationary pole. If the length of the train is 180 meters, find its speed in km/h.",
+      "options": [
+        "36 km/h",
+        "42 km/h",
+        "43.2 km/h",
+        "48 km/h"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Speed = Distance / Time = 180 / 15 = 12 m/s. In km/h = 12 * (18/5) = 43.2 km/h."
+    },
+    {
+      "id": "dd26a6bf5b94",
+      "subject": "quant_maths",
+      "subtopic": "Man Crossing Moving Train",
+      "question": "A train running at 36 km/h crosses a man walking in the opposite direction at 9 km/h in 10 seconds. Find the length of the train.",
+      "options": [
+        "100 meters",
+        "125 meters",
+        "150 meters",
+        "175 meters"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Relative speed = 36 + 9 = 45 km/h = 45 * (5/18) = 12.5 m/s. Length = 12.5 * 10 = 125 meters."
+    },
+    {
+      "id": "bb5aa07e2347",
+      "subject": "quant_maths",
+      "subtopic": "Ratio of Speeds",
+      "question": "Two trains of lengths 100 m and 120 m run on parallel tracks. When moving in the same direction, the faster train passes the slower one in 22 seconds. When moving in opposite directions, they pass each other in 6 seconds. Find the ratio of their speeds.",
+      "options": [
+        "4 : 3",
+        "7 : 4",
+        "5 : 3",
+        "9 : 5"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Let speeds be S1 and S2. (S1-S2) = 220/22 = 10 m/s; (S1+S2) = 220/6 = 110/3 m/s. Solving gives S1 = 70/3, S2 = 40/3. Ratio = 7:4."
+    },
+    {
+      "id": "c2f1af285249",
+      "subject": "quant_maths",
+      "subtopic": "Tunnel Crossing",
+      "question": "A train moving at a speed of 90 km/h crosses a tunnel in 36 seconds. If the length of the train is 300 meters, find the length of the tunnel.",
+      "options": [
+        "500 meters",
+        "600 meters",
+        "700 meters",
+        "800 meters"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Speed = 90 * (5/18) = 25 m/s. Total distance = 25 * 36 = 900m. Length of tunnel = 900 - 300 = 600 meters."
+    },
+    {
+      "id": "7e3e750b367f",
+      "subject": "quant_maths",
+      "subtopic": "Time to Cross Stationary Object",
+      "question": "A train 250 meters long is running at 72 km/h. How much time will it take to cross a platform 150 meters long?",
+      "options": [
+        "15 seconds",
+        "20 seconds",
+        "25 seconds",
+        "30 seconds"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Total distance = 250 + 150 = 400m. Speed = 72 * (5/18) = 20 m/s. Time = 400 / 20 = 20 seconds."
     }
   ]
 }
