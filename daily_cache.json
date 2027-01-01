@@ -140,6 +140,384 @@
       ],
       "correct_option_id": 1,
       "explanation": "DHCP (Dynamic Host Configuration Protocol) automatically assigns IP configurations to clients."
+    },
+    {
+      "id": "bbcf85a4e434",
+      "subject": "general_awareness",
+      "subtopic": "Mughal Empire",
+      "question": "Which Mughal Emperor is credited with the introduction of the 'Zat' and 'Sawant' (or Sawar) ranks in the Mansabdari system?",
+      "options": [
+        "Babur",
+        "Akbar",
+        "Shah Jahan",
+        "Aurangzeb"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Akbar introduced the Mansabdari system in 1595 AD, grading officials with Zat (personal rank) and Sawar (cavalry rank)."
+    },
+    {
+      "id": "202970701485",
+      "subject": "general_awareness",
+      "subtopic": "Mughal Empire",
+      "question": "During whose reign was the famous Peacock Throne built and placed in the Diwan-i-Khas at Delhi's Red Fort?",
+      "options": [
+        "Jahangir",
+        "Shah Jahan",
+        "Aurangzeb",
+        "Humayun"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Shah Jahan commissioned the magnificent Peacock Throne, crafted by Bebzi Khan, which was later looted by Nadir Shah."
+    },
+    {
+      "id": "0b7860ed4252",
+      "subject": "general_awareness",
+      "subtopic": "Bhakti & Sufi Movements",
+      "question": "Who among the following Bhakti saints was the disciple of Ramananda and is known for promoting the 'Bijak'?",
+      "options": [
+        "Surdas",
+        "Kabir",
+        "Tulsidas",
+        "Mirabai"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Kabir was a prominent 15th-century mystic poet and saint whose teachings are compiled in the scripture 'Bijak'."
+    },
+    {
+      "id": "73300187d891",
+      "subject": "general_awareness",
+      "subtopic": "Bhakti & Sufi Movements",
+      "question": "Which Sufi order was established in India by Khwaja Moinuddin Chishti, with its main center at Ajmer?",
+      "options": [
+        "Suhrawardi",
+        "Chishti",
+        "Naqshbandi",
+        "Qadiri"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Khwaja Moinuddin Chishti founded the Chishti order in India, making Ajmer Sharif a prominent pilgrimage center."
+    },
+    {
+      "id": "208400c40c7d",
+      "subject": "general_awareness",
+      "subtopic": "Mughal Architecture",
+      "question": "The famous mausoleum of Itimad-ud-Daulah, often regarded as a draft of the Taj Mahal, was built by whom?",
+      "options": [
+        "Nur Jahan",
+        "Mumtaz Mahal",
+        "Jahanara",
+        "Hamida Banu Begum"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Nur Jahan built the tomb of her father Mirza Ghiyas Beg (Itimad-ud-Daulah), pioneering extensive use of Pietra Dura."
+    },
+    {
+      "id": "cdab93c51ba1",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Economy",
+      "question": "According to recent economic data released in December, what was the approximate gross GST collection in India?",
+      "options": [
+        "₹1.50 lakh crore",
+        "₹1.85 lakh crore",
+        "₹2.16 lakh crore",
+        "₹2.50 lakh crore"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Gross Goods and Services Tax (GST) collections grew by 24% to over ₹2.16 lakh crore in December."
+    },
+    {
+      "id": "995659ab4813",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - National",
+      "question": "The Gurez sector, where the Indian Army recently airlifted dozens of people following an avalanche, is located in which region?",
+      "options": [
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Jammu and Kashmir",
+        "Ladakh"
+      ],
+      "correct_option_id": 2,
+      "explanation": "The Gurez sector lies in Jammu and Kashmir, where winter avalanches frequently require massive rescue operations by the Army."
+    },
+    {
+      "id": "4c2474f61975",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - National",
+      "question": "The Makaravilakku festival season, which involves forest route restrictions for pilgrim safety, is associated with which famous shrine?",
+      "options": [
+        "Tirupati Balaji",
+        "Sabarimala Temple",
+        "Vaishno Devi",
+        "Guruvayur Temple"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Sabarimala temple in Kerala experiences heavy pilgrim influx during the Makaravilakku season, necessitating forest route regulations."
+    },
+    {
+      "id": "4f59af979add",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Economy",
+      "question": "What is the penalty amount City Gas Distributors (CGDs) must pay for every domestic piped gas connection short of target?",
+      "options": [
+        "₹250",
+        "₹500",
+        "₹750",
+        "₹1000"
+      ],
+      "correct_option_id": 2,
+      "explanation": "CGDs are required to pay a penalty of ₹750 for each domestic piped natural gas connection failing to meet the target."
+    },
+    {
+      "id": "da45f9526f3a",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Sports",
+      "question": "Which prominent Australian cricketer recently hinted at a potential retirement from One Day Internationals (ODIs) after the World Cup?",
+      "options": [
+        "Pat Cummins",
+        "Mitchell Starc",
+        "Steve Smith",
+        "David Warner"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Fast bowler Mitchell Starc hinted at ODI retirement while expressing his keenness to further extend his Test career."
+    },
+    {
+      "id": "0ac7fd5a56e3",
+      "subject": "general_awareness",
+      "subtopic": "Mughal Empire",
+      "question": "Which Mughal Emperor is credited with the introduction of the 'Zat' and 'Sawar' ranks in the Mansabdari system?",
+      "options": [
+        "Babur",
+        "Akbar",
+        "Shah Jahan",
+        "Aurangzeb"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Akbar introduced the Mansabdari system with Zat (personal status) and Sawar (cavalrymen) ranks to organize the nobility and military."
+    },
+    {
+      "id": "5b4a55c144cd",
+      "subject": "general_awareness",
+      "subtopic": "Bhakti Movement",
+      "question": "Who among the following Bhakti saints preached 'Visishtadvaita' (Qualified Monism)?",
+      "options": [
+        "Shankara",
+        "Ramanuja",
+        "Madhva",
+        "Vallabha"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Ramanuja espoused the philosophy of Visishtadvaita in the 12th century, emphasizing devotion to Vishnu."
+    },
+    {
+      "id": "90ea16626086",
+      "subject": "general_awareness",
+      "subtopic": "Sufi Movement",
+      "question": "The Chisti order of Sufism in India was established by whom?",
+      "options": [
+        "Khwaja Moinuddin Chishti",
+        "Sheikh Nizamuddin Auliya",
+        "Baba Farid",
+        "Salim Chishti"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Khwaja Moinuddin Chishti founded the Chishti silsila in India, making Ajmer his chief center."
+    },
+    {
+      "id": "7cd24041ce6f",
+      "subject": "general_awareness",
+      "subtopic": "Current Affairs - Economy",
+      "question": "According to recent economic reports, what was the approximate Gross GST collection in December?",
+      "options": [
+        "Over ₹1.50 lakh crore",
+        "Over ₹1.80 lakh crore",
+        "Over ₹2.16 lakh crore",
+        "Over ₹2.50 lakh crore"
+      ],
+      "correct_option_id": 2,
+      "explanation": "Gross GST collections surged by 24% to over ₹2.16 lakh crore in December as per official data."
+    },
+    {
+      "id": "950f3217e18f",
+      "subject": "general_awareness",
+      "subtopic": "Mughal Empire",
+      "question": "Which Mughal Emperor is credited with the introduction of the 'Zat' and 'Sawar' ranks within the Mansabdari system?",
+      "options": [
+        "Babur",
+        "Akbar",
+        "Shah Jahan",
+        "Aurangzeb"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Akbar introduced the Mansabdari system in 1571 CE, categorizing officials through Zat (personal rank) and Sawar (cavalry rank)."
+    },
+    {
+      "id": "f867ca3888fe",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct passive form of the given sentence: 'She has completed the assignment.'",
+      "options": [
+        "The assignment has completed by her.",
+        "The assignment has been completed by her.",
+        "The assignment was completed by her.",
+        "The assignment had been completed by her."
+      ],
+      "correct_option_id": 1,
+      "explanation": "Present perfect active 'has + V3' changes to 'has/have + been + V3' in the passive voice."
+    },
+    {
+      "id": "32a6b5aff3a0",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct passive form of the given sentence: 'The mechanic will have repaired the car by tomorrow.'",
+      "options": [
+        "The car will be repaired by the mechanic by tomorrow.",
+        "The car will have repaired by the mechanic by tomorrow.",
+        "The car will have been repaired by the mechanic by tomorrow.",
+        "The car would have been repaired by the mechanic by tomorrow."
+      ],
+      "correct_option_id": 2,
+      "explanation": "Future perfect 'will have + V3' changes to 'will have been + V3' in the passive voice."
+    },
+    {
+      "id": "ccd02cab3b5a",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct passive form of the given sentence: 'You must obey the traffic rules.'",
+      "options": [
+        "The traffic rules must be obeyed by you.",
+        "The traffic rules must been obeyed by you.",
+        "The traffic rules should be obeyed by you.",
+        "The traffic rules had to be obeyed by you."
+      ],
+      "correct_option_id": 0,
+      "explanation": "Modal active 'modal + V1' changes to 'modal + be + V3' in the passive voice."
+    },
+    {
+      "id": "8bf82e1c7baf",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct active form of the given sentence: 'Let the door be shut.'",
+      "options": [
+        "Shut the door.",
+        "Let shut the door.",
+        "You are shut the door.",
+        "The door should shut."
+      ],
+      "correct_option_id": 0,
+      "explanation": "An imperative sentence in passive 'Let + object + be + V3' becomes 'V1 + object' in active."
+    },
+    {
+      "id": "a9495b37a1d6",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct passive form of the given sentence: 'Had they won the match?'",
+      "options": [
+        "Had the match been won by them?",
+        "Have the match been won by them?",
+        "Had the match won by them?",
+        "Was the match won by them?"
+      ],
+      "correct_option_id": 0,
+      "explanation": "Interrogative past perfect 'Had + subject + V3' changes to 'Had + object + been + V3'."
+    },
+    {
+      "id": "6b0fe44ace57",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct passive form of the given sentence: 'Somebody has stolen my bicycle.'",
+      "options": [
+        "My bicycle has stolen.",
+        "My bicycle has been stolen.",
+        "My bicycle had been stolen.",
+        "My bicycle was stolen."
+      ],
+      "correct_option_id": 1,
+      "explanation": "Indefinite pronouns like 'somebody' are usually dropped in the passive voice."
+    },
+    {
+      "id": "01d1662fa3be",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct passive form of the given sentence: 'We should have helped the poor.'",
+      "options": [
+        "The poor should be helped by us.",
+        "The poor should have helped by us.",
+        "The poor should have been helped by us.",
+        "The poor must have been helped by us."
+      ],
+      "correct_option_id": 2,
+      "explanation": "Modal perfect 'should have + V3' changes to 'should have been + V3' in the passive voice."
+    },
+    {
+      "id": "d2ecdd4a36fa",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct passive form of the given sentence: 'Can she lift this heavy box?'",
+      "options": [
+        "Could this heavy box be lifted by her?",
+        "Can this heavy box be lifted by her?",
+        "Can this heavy box been lifted by her?",
+        "Can this heavy box lift by her?"
+      ],
+      "correct_option_id": 1,
+      "explanation": "Modals like 'can' retain their tense in the passive: 'Can + object + be + V3'."
+    },
+    {
+      "id": "09cb47df63c7",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct active form of the given sentence: 'Let a song be sung by her.'",
+      "options": [
+        "She sings a song.",
+        "Let her sing a song.",
+        "She sang a song.",
+        "Let sing a song."
+      ],
+      "correct_option_id": 1,
+      "explanation": "Passive 'Let + obj + be + V3' with agent 'by her' converts to active 'Let + her + V1 + obj'."
+    },
+    {
+      "id": "41cce6bc2e22",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Choose the correct passive form of the given sentence: 'They have not cleared the exam.'",
+      "options": [
+        "The exam has not cleared by them.",
+        "The exam had not been cleared by them.",
+        "The exam has not been cleared by them.",
+        "The exam was not cleared by them."
+      ],
+      "correct_option_id": 2,
+      "explanation": "Negative present perfect 'have not + V3' changes to 'has/have not been + V3' in passive."
+    },
+    {
+      "id": "07981ad1c97e",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Select the correct passive form of the given sentence: \"The government has launched a new welfare scheme for farmers.\"",
+      "options": [
+        "A new welfare scheme for farmers is launched by the government.",
+        "A new welfare scheme for farmers has been launched by the government.",
+        "A new welfare scheme for farmers was launched by the government.",
+        "A new welfare scheme for farmers had been launched by the government."
+      ],
+      "correct_option_id": 1,
+      "explanation": "Present perfect active ('has + V3') changes to 'has/have + been + V3' in the passive voice. The subject and object swap places."
+    },
+    {
+      "id": "e1d758fdef1b",
+      "subject": "english_ssc",
+      "subtopic": "Active/Passive Voice",
+      "question": "Select the correct passive form of the given sentence: \"Candidates must submit their application forms before Friday.\"",
+      "options": [
+        "Their application forms must be submitted by candidates before Friday.",
+        "Their application forms must been submitted by candidates before Friday.",
+        "Their application forms had to be submitted by candidates before Friday.",
+        "Their application forms should be submitted by candidates before Friday."
+      ],
+      "correct_option_id": 0,
+      "explanation": "Modal verbs ('must + V1') in active voice change to 'modal + be + V3' in passive voice. Retain the exact modal ('must')."
     }
   ]
 }
