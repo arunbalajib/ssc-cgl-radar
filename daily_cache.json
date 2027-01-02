@@ -1,523 +1,145 @@
 {
-  "date": "2027-01-02",
+  "date": "2027-01-03",
   "questions": [
     {
-      "id": "a98a8cdb9fb8",
+      "id": "5acbee68729d",
       "subject": "computer_tier2",
-      "subtopic": "IPv4 Addressing",
-      "question": "What is the total bit length of an IPv4 address?",
+      "subtopic": "CPU/Memory",
+      "question": "Which of the following memories is extremely fast and acts as a high-speed buffer between the CPU and main memory?",
       "options": [
-        "32 bits",
-        "64 bits",
-        "128 bits",
-        "256 bits"
+        "ROM",
+        "Cache Memory",
+        "Hard Disk",
+        "Virtual Memory"
       ],
-      "correct_option_id": 0,
-      "explanation": "An IPv4 address consists of 32 bits, typically divided into four 8-bit octets separated by dots."
+      "correct_option_id": 1,
+      "explanation": "Cache memory is a small, ultra-fast volatile memory located close to the CPU to speed up data access."
     },
     {
-      "id": "fcfafcd7ad0e",
+      "id": "c26fa9d13ecd",
       "subject": "computer_tier2",
-      "subtopic": "IPv6 Addressing",
-      "question": "How many bits are used in an IPv6 address?",
+      "subtopic": "Cyber Security",
+      "question": "What type of malicious software disguises itself as a desirable or useful program to trick users into installing it?",
       "options": [
-        "32 bits",
-        "64 bits",
-        "128 bits",
-        "256 bits"
+        "Worm",
+        "Trojan Horse",
+        "Adware",
+        "Spyware"
+      ],
+      "correct_option_id": 1,
+      "explanation": "A Trojan Horse appears legitimate but contains malicious code to compromise system security once executed."
+    },
+    {
+      "id": "779ff5d84a34",
+      "subject": "computer_tier2",
+      "subtopic": "MS Word/Excel",
+      "question": "In MS Excel, which function is used to find the largest value in a given range of numeric cells?",
+      "options": [
+        "COUNT",
+        "MIN",
+        "MAX",
+        "AVERAGE"
       ],
       "correct_option_id": 2,
-      "explanation": "IPv6 uses 128 bits to provide a vastly larger pool of unique IP addresses compared to IPv4."
+      "explanation": "The MAX function evaluates a range and returns the highest numerical value present in it."
     },
     {
-      "id": "1c40f761a336",
+      "id": "4d48e04e7250",
       "subject": "computer_tier2",
-      "subtopic": "MAC Address",
-      "question": "What is the standard size and format of a MAC address?",
+      "subtopic": "Shortcuts",
+      "question": "Which keyboard shortcut is universally used in MS Windows to undo the last performed action?",
       "options": [
-        "32 bits, decimal",
-        "48 bits, hexadecimal",
-        "64 bits, binary",
-        "128 bits, hexadecimal"
+        "Ctrl + Y",
+        "Ctrl + Z",
+        "Ctrl + X",
+        "Ctrl + C"
       ],
       "correct_option_id": 1,
-      "explanation": "A MAC (Media Access Control) address is a 48-bit unique identifier usually expressed in hexadecimal format."
+      "explanation": "Ctrl + Z is the standard shortcut for Undo, while Ctrl + Y is used for Redo."
     },
     {
-      "id": "34a32fe9c7b3",
+      "id": "8d9f1cbd7b68",
       "subject": "computer_tier2",
-      "subtopic": "Network Ports",
-      "question": "Which port number is standard for HTTP (Hypertext Transfer Protocol)?",
+      "subtopic": "Email/Internet",
+      "question": "When sending an email, what does the BCC field stand for and achieve?",
       "options": [
-        "Port 21",
-        "Port 25",
-        "Port 80",
-        "Port 443"
+        "Bold Carbon Copy",
+        "Blind Carbon Copy",
+        "Basic Computer Control",
+        "Backup Carbon Copy"
+      ],
+      "correct_option_id": 1,
+      "explanation": "BCC hides the recipient's email address from other recipients listed in the To and CC fields."
+    },
+    {
+      "id": "22669854dfe8",
+      "subject": "computer_tier2",
+      "subtopic": "Networking/Protocols",
+      "question": "What does IP stand for in the context of computer networking protocols?",
+      "options": [
+        "Information Provider",
+        "Internet Protocol",
+        "Internal Program",
+        "Interchange Port"
+      ],
+      "correct_option_id": 1,
+      "explanation": "IP stands for Internet Protocol, which governs the routing of packets across interconnected networks."
+    },
+    {
+      "id": "0be2a496b2a4",
+      "subject": "computer_tier2",
+      "subtopic": "MS Word/Excel",
+      "question": "In MS Word, what is the default file extension for documents created in versions 2007 and later?",
+      "options": [
+        ".doc",
+        ".txt",
+        ".docx",
+        ".pdf"
       ],
       "correct_option_id": 2,
-      "explanation": "Port 80 is the default port for standard unencrypted web traffic using HTTP."
+      "explanation": ".docx is the standard XML-based file format used by Microsoft Word from version 2007 onwards."
     },
     {
-      "id": "3bef1241e56c",
+      "id": "e2c02c84e664",
       "subject": "computer_tier2",
-      "subtopic": "Network Ports",
-      "question": "Which protocol and standard port are used for secure web browsing (HTTPS)?",
+      "subtopic": "Cyber Security",
+      "question": "What security practice involves scrambling plain text into ciphertext so that only authorized parties can read it?",
       "options": [
-        "Port 22",
-        "Port 80",
-        "Port 110",
-        "Port 443"
+        "Phishing",
+        "Encryption",
+        "Spamming",
+        "Hashing"
       ],
-      "correct_option_id": 3,
-      "explanation": "Port 443 is assigned to HTTPS for secure, encrypted communication over computer networks."
+      "correct_option_id": 1,
+      "explanation": "Encryption transforms readable data into unreadable ciphertext using algorithms and secret keys."
     },
     {
-      "id": "bc6d39bce985",
+      "id": "78c6af986b3f",
       "subject": "computer_tier2",
-      "subtopic": "IPv4 Addressing",
-      "question": "In IPv4 addressing, which class of IP addresses is reserved for large-scale networks?",
+      "subtopic": "Networking Protocols",
+      "question": "Which network protocol is primarily used to securely log into remote systems and execute commands over an unsecured network?",
       "options": [
-        "Class A",
-        "Class B",
-        "Class C",
-        "Class D"
+        "FTP",
+        "SSH",
+        "HTTP",
+        "SMTP"
       ],
-      "correct_option_id": 0,
-      "explanation": "Class A IPv4 addresses use the first octet for network ID and the remaining three for hosts, ideal for large networks."
+      "correct_option_id": 1,
+      "explanation": "SSH (Secure Shell) provides a secure channel over an unsecured network by using cryptographic encryption."
     },
     {
-      "id": "8d07962b1684",
+      "id": "55f499d40c9d",
       "subject": "computer_tier2",
-      "subtopic": "Network Ports",
-      "question": "Which well-known port number is dedicated to File Transfer Protocol (FTP) control connection?",
+      "subtopic": "MS Excel Formulas",
+      "question": "What is the correct syntax in MS Excel to find the highest value in a range of cells from A1 to A10?",
       "options": [
-        "Port 21",
-        "Port 23",
-        "Port 53",
-        "Port 123"
+        "=MAX(A1:A10)",
+        "=HIGHEST(A1:A10)",
+        "=TOP(A1:A10)",
+        "=LARGE(A1:A10)"
       ],
       "correct_option_id": 0,
-      "explanation": "FTP uses Port 21 for establishing the control connection and Port 20 for data transfer."
-    },
-    {
-      "id": "18a6f5f20339",
-      "subject": "computer_tier2",
-      "subtopic": "MAC Address",
-      "question": "A MAC address is burned permanently into which hardware component?",
-      "options": [
-        "RAM",
-        "CPU",
-        "NIC",
-        "Hard Disk Drive"
-      ],
-      "correct_option_id": 2,
-      "explanation": "A MAC address is physically assigned to the Network Interface Card (NIC) by the manufacturer."
-    },
-    {
-      "id": "ccf018f297b0",
-      "subject": "computer_tier2",
-      "subtopic": "Network Ports",
-      "question": "Which network port is used by DNS (Domain Name System) for resolving queries?",
-      "options": [
-        "Port 25",
-        "Port 53",
-        "Port 80",
-        "Port 110"
-      ],
-      "correct_option_id": 1,
-      "explanation": "DNS services operate primarily on Port 53 for both UDP and TCP requests."
-    },
-    {
-      "id": "3835379d997a",
-      "subject": "computer_tier2",
-      "subtopic": "IPv6 Addressing",
-      "question": "How are the blocks of an IPv6 address separated in its standard written notation?",
-      "options": [
-        "Dots (.)",
-        "Colons (:)",
-        "Hyphens (-)",
-        "Slashes (/)"
-      ],
-      "correct_option_id": 1,
-      "explanation": "IPv6 addresses are represented as eight groups of four hexadecimal digits separated by colons (:)."
-    },
-    {
-      "id": "dd457fbecc26",
-      "subject": "general_awareness",
-      "subtopic": "1857 Revolt Leaders",
-      "question": "Who led the 1857 revolt in the city of Kanpur?",
-      "options": [
-        "Begum Hazrat Mahal",
-        "Nana Saheb",
-        "Khan Bahadur Khan",
-        "Kunwar Singh"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Nana Saheb led the revolt in Kanpur, assisted by his able commander Tantia Tope."
-    },
-    {
-      "id": "fcf4ef1d5d48",
-      "subject": "general_awareness",
-      "subtopic": "Social Reform Movements",
-      "question": "Who founded the Brahmo Samaj in 1828?",
-      "options": [
-        "Swami Vivekananda",
-        "Dayanand Saraswati",
-        "Raja Ram Mohan Roy",
-        "Atmaram Pandurang"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Raja Ram Mohan Roy founded Brahmo Samaj in Calcutta in 1828 to reform Hindu society."
-    },
-    {
-      "id": "6664a13f6c07",
-      "subject": "general_awareness",
-      "subtopic": "1857 Revolt Centers",
-      "question": "The famous slogan 'Inquilab Zindabad' was popularized by whom, though it was originally penned by Mohani?",
-      "options": [
-        "Bhagat Singh",
-        "Subhash Chandra Bose",
-        "Mahatma Gandhi",
-        "Chandrashekhar Azad"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Bhagat Singh and his associates popularized 'Inquilab Zindabad' in the legislative assembly."
-    },
-    {
-      "id": "ef7d91f64203",
-      "subject": "general_awareness",
-      "subtopic": "Social Reform Movements",
-      "question": "Who established the Satyashodhak Samaj in 1873 to uplift the lower castes?",
-      "options": [
-        "Jyotirao Phule",
-        "B.R. Ambedkar",
-        "E.V. Ramasamy",
-        "Gopal Hari Deshmukh"
-      ],
-      "correct_option_id": 0,
-      "explanation": "Jyotirao Phule founded Satyashodhak Samaj in Maharashtra to fight caste discrimination."
-    },
-    {
-      "id": "7be7b0402471",
-      "subject": "general_awareness",
-      "subtopic": "1857 Revolt Governor General",
-      "question": "Who was the Governor-General of India during the Revolt of 1857?",
-      "options": [
-        "Lord Dalhousie",
-        "Lord Canning",
-        "Lord Curzon",
-        "Lord William Bentinck"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Lord Canning served as the Governor-General of India during the 1857 uprising."
-    },
-    {
-      "id": "ff5d6d96d4d5",
-      "subject": "general_awareness",
-      "subtopic": "Social Reform Movements",
-      "question": "The Arya Samaj was founded by Dayanand Saraswati in which year?",
-      "options": [
-        "1865",
-        "1875",
-        "1885",
-        "1895"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Dayanand Saraswati founded Arya Samaj in Bombay in 1875 with the motto 'Back to the Vedas'."
-    },
-    {
-      "id": "1a3700272c08",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs Economy",
-      "question": "According to recent economic data, India's Gross GST collections grew by what percentage to reach ₹2.16 lakh crore in December?",
-      "options": [
-        "15%",
-        "18%",
-        "21%",
-        "24%"
-      ],
-      "correct_option_id": 3,
-      "explanation": "Gross GST collections registered a robust growth of 24% to touch ₹2.16 lakh crore in December."
-    },
-    {
-      "id": "6e42003ec267",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs Economy",
-      "question": "Which public sector enterprise recently reported that its iron ore output rose by 19.5% to 44 MT up to Q3?",
-      "options": [
-        "SAIL",
-        "NMDC",
-        "NTPC",
-        "ONGC"
-      ],
-      "correct_option_id": 1,
-      "explanation": "NMDC announced a 19.5% increase in iron ore production reaching 44 MT up to the third quarter."
-    },
-    {
-      "id": "4ab9664f58ec",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs Economy",
-      "question": "The Reserve Bank of India announced that it would issue ₹10 and ₹20 denomination notes with enhanced what?",
-      "options": [
-        "Size dimensions",
-        "Security features",
-        "Floral motifs",
-        "Braille symbols"
-      ],
-      "correct_option_id": 1,
-      "explanation": "RBI is issuing ₹10 and ₹20 currency notes equipped with enhanced security features to deter counterfeiting."
-    },
-    {
-      "id": "b980922030fb",
-      "subject": "general_awareness",
-      "subtopic": "Current Affairs State",
-      "question": "RV Karnan was recently appointed as the new Managing Director of which civic water board in a major IAS reshuffle?",
-      "options": [
-        "Chennai Water Board",
-        "Hyderabad Water Board",
-        "Bengaluru Water Board",
-        "Mumbai Water Board"
-      ],
-      "correct_option_id": 1,
-      "explanation": "In a Telangana IAS reshuffle, RV Karnan took charge as the new MD of the Hyderabad Water Board."
-    },
-    {
-      "id": "b7e3e95ca027",
-      "subject": "general_awareness",
-      "subtopic": "Revolt of 1857",
-      "question": "Who led the 1857 Revolt from the city of Kanpur, declaring himself the Peshwa?",
-      "options": [
-        "Begum Hazrat Mahal",
-        "Nana Saheb",
-        "Kunwar Singh",
-        "Khan Bahadur"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Nana Saheb, adopted son of Peshwa Baji Rao II, led the revolt in Kanpur."
-    },
-    {
-      "id": "a6b9e21b0a25",
-      "subject": "general_awareness",
-      "subtopic": "Social Reform Movements",
-      "question": "Who founded the 'Atmiya Sabha' in 1815 as a precursor to the Brahmo Samaj?",
-      "options": [
-        "Swami Vivekananda",
-        "Dayanand Saraswati",
-        "Raja Ram Mohan Roy",
-        "Atmaram Pandurang"
-      ],
-      "correct_option_id": 2,
-      "explanation": "Raja Ram Mohan Roy founded Atmiya Sabha in 1815 to propagate monotheistic ideals."
-    },
-    {
-      "id": "2bdd6ce2694c",
-      "subject": "general_awareness",
-      "subtopic": "Social Reform Movements",
-      "question": "The Prarthana Samaj was established in Bombay in 1867 with the primary objective of:",
-      "options": [
-        "Promoting Western education exclusively",
-        "Social and religious reform",
-        "Armed rebellion against British rule",
-        "Reviving Vedic rituals and sacrifices"
-      ],
-      "correct_option_id": 1,
-      "explanation": "Prarthana Samaj focused on social reforms like caste equality and widow remarriage."
-    },
-    {
-      "id": "6f5c77c89909",
-      "subject": "general_awareness",
-      "subtopic": "Revolt of 1857",
-      "question": "Which British official captured Delhi back from the rebels during the 1857 Revolt?",
-      "options": [
-        "Sir Colin Campbell",
-        "General Havelock",
-        "John Nicholson",
-        "Sir Hugh Rose"
-      ],
-      "correct_option_id": 2,
-      "explanation": "John Nicholson played a pivotal role in recapturing Delhi, though he was mortally wounded."
-    },
-    {
-      "id": "656567dd17c7",
-      "subject": "general_awareness",
-      "subtopic": "1857 Revolt",
-      "question": "Who among the following was declared as the leader of the Revolt of 1857 by the rebel sepoys in Delhi?",
-      "options": [
-        "Bahadur Shah II",
-        "Nana Saheb",
-        "Birjis Qadir",
-        "Kunwar Singh"
-      ],
-      "correct_option_id": 0,
-      "explanation": "The rebellious sepoys marched to Delhi and proclaimed the Mughal emperor Bahadur Shah II as the Shahenshah-e-Hindustan."
-    },
-    {
-      "id": "b94654e429b2",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "He said to me, \"Where are you going?\"",
-      "options": [
-        "He asked me where I was going.",
-        "He told me where you are going.",
-        "He asked me that where was I going.",
-        "He inquired me where I am going."
-      ],
-      "correct_option_id": 0,
-      "explanation": "Change reporting verb 'said to' into 'asked'. Retain the 'wh-' word as a conjunction and change the tense to past."
-    },
-    {
-      "id": "d5f107c8c190",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "She asked him, \"Do you know the way home?\"",
-      "options": [
-        "She asked him that if he knew the way home.",
-        "She asked him if he knew the way home.",
-        "She asked him if does he know the way home.",
-        "She told him whether he knows the way home."
-      ],
-      "correct_option_id": 1,
-      "explanation": "For yes/no questions, use 'if' or 'whether'. Do not use 'that' before 'if'. Change present tense to past."
-    },
-    {
-      "id": "2d560428da8f",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "The teacher said to the student, \"Why are you late today?\"",
-      "options": [
-        "The student asked the teacher why he was late that day.",
-        "The teacher asked the student why he is late today.",
-        "The teacher asked the student why he was late that day.",
-        "The teacher told the student why was he late that day."
-      ],
-      "correct_option_id": 2,
-      "explanation": "Change 'today' to 'that day' and 'are you late' to 'he was late' (Subject + Verb order)."
-    },
-    {
-      "id": "9a551c08b238",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "Ram said to Sita, \"Will you help me with this project?\"",
-      "options": [
-        "Ram asked Sita if she would help him with that project.",
-        "Ram asked Sita that she will help him with this project.",
-        "Ram asked Sita would she help him with that project.",
-        "Ram told Sita if she will help him with this project."
-      ],
-      "correct_option_id": 0,
-      "explanation": "Use 'if', change 'will' to 'would', and 'this' to 'that'. Ensure assertive word order after 'if'."
-    },
-    {
-      "id": "269ac4e34cdd",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "He said to me, \"Can you solve this puzzle?\"",
-      "options": [
-        "He asked me that I can solve this puzzle.",
-        "He asked me if I could solve that puzzle.",
-        "He asked me could I solve that puzzle.",
-        "He told me if can I solve that puzzle."
-      ],
-      "correct_option_id": 1,
-      "explanation": "Modal 'can' changes to 'could'. 'This' becomes 'that'. Question structure turns into statement structure."
-    },
-    {
-      "id": "d21d18ad73fe",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "She said, \"Who is the author of this book?\"",
-      "options": [
-        "She asked who the author of that book was.",
-        "She asked that who was the author of this book.",
-        "She inquired who is the author of that book.",
-        "She asked who was the author of that book."
-      ],
-      "correct_option_id": 0,
-      "explanation": "'Who' acts as the connector. Verb 'is' shifts to the end as 'was', and 'this' changes to 'that'."
-    },
-    {
-      "id": "0959b8c7ff17",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "The policeman said to the stranger, \"What is your name?\"",
-      "options": [
-        "The policeman told the stranger what his name was.",
-        "The policeman asked the stranger what his name is.",
-        "The policeman asked the stranger what was his name.",
-        "The policeman asked the stranger what his name was."
-      ],
-      "correct_option_id": 3,
-      "explanation": "Reporting verb becomes 'asked'. 'Your' changes to 'his'. Verb 'is' becomes 'was' placed after the subject."
-    },
-    {
-      "id": "4d5270f93690",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "Rahul said to me, \"Have you finished your work?\"",
-      "options": [
-        "Rahul asked me if I had finished my work.",
-        "Rahul asked me if I have finished my work.",
-        "Rahul told me that I had finished my work.",
-        "Rahul asked me had I finished my work."
-      ],
-      "correct_option_id": 0,
-      "explanation": "Present perfect ('have finished') changes to past perfect ('had finished'). Use 'if' for yes/no questions."
-    },
-    {
-      "id": "b4953d96130d",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "Anita said to her brother, \"When will the train arrive?\"",
-      "options": [
-        "Anita asked her brother when will the train arrive.",
-        "Anita asked her brother when the train would arrive.",
-        "Anita told her brother when the train will arrive.",
-        "Anita inquired her brother when would the train arrive."
-      ],
-      "correct_option_id": 1,
-      "explanation": "'When' is retained. 'will' changes to 'would', and the subject 'the train' precedes the modal 'would'."
-    },
-    {
-      "id": "5f7467288aed",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "The mother said to her son, \"Did you lock the door?\"",
-      "options": [
-        "The mother asked her son if he locked the door.",
-        "The mother asked her son whether he had locked the door.",
-        "The mother told her son if he has locked the door.",
-        "The mother asked her son did he lock the door."
-      ],
-      "correct_option_id": 1,
-      "explanation": "Simple past ('did lock') changes to past perfect ('had locked') in indirect speech."
-    },
-    {
-      "id": "996d91f68b57",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "She said to him, \"Do you know the way home?\"",
-      "options": [
-        "She asked him that he knew the way home.",
-        "She asked him if he knew the way home.",
-        "She told him whether did he know the way home.",
-        "She asked him if you know the way home."
-      ],
-      "correct_option_id": 1,
-      "explanation": "For yes/no interrogatives, use 'if' or 'whether'. Change present indefinite 'know' to past indefinite 'knew' and shift pronouns appropriately."
-    },
-    {
-      "id": "3c69c7135797",
-      "subject": "english_ssc",
-      "subtopic": "Direct/Indirect Narration",
-      "question": "Choose the correct indirect form of the given sentence: He said to me, \"Where are you going?\"",
-      "options": [
-        "He asked me where I am going.",
-        "He asked me where was I going.",
-        "He asked me where I was going.",
-        "He told me that where I was going."
-      ],
-      "correct_option_id": 2,
-      "explanation": "Change reporting verb to 'asked'. Use the same interrogative word 'where' as a connector, change present continuous to past continuous, and follow subject-verb order."
+      "explanation": "The MAX function is used in Excel to return the largest value in a set of numeric values."
     }
   ]
 }
